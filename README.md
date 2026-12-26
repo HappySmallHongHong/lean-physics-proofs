@@ -1,2 +1,48 @@
-# lean-physics-proofs
-Student-led AI-assisted Lean 4 formalization of sourced physics exercises, explicit idealized models, verified local corrections, and reproducible audits.
+# Lean Physics Proofs — Pilot 01
+
+**A student-led AI-assisted learning experiment / 学生发起的 AI 辅助物理形式化学习尝试**
+
+This project encodes source-specific physics exercises in Lean 4 and checks the mathematical deductions **conditional on an explicit idealized physical model**. It does not prove empirical physics laws from pure logic, experimentally validate the models, or claim a global first formalization. Sources are attributed; only independently authored formal statements and proofs are included, not source exam scans or solutions.
+
+首批选择美国物理教师协会 AAPT 2025 PhysicsBowl 的4个公开问题，并对官方解答中的2个局部问题单独验证。定理不从纯数学推出物理规律本身，而是把理想条件、守恒定律、动力学关系写成明确假设，验证推导与计算。公开查重有范围限制，不宣称全球首次；物理原理的现实适用性仍需要实验与专业审核。
+
+## Catalogue / 总清单
+
+[CATALOG.csv](CATALOG.csv) lists the exact question, mathematical scope, source, proof module, verification state and hash. Main exercises and source-local corrections are distinct.
+
+| Source | Module | Conditional result |
+|---|---|---|
+| [2025 Q27, p.7](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=7) | [PB2025Q27](PhysicsPilot/PB2025Q27.lean) | Positive kinetic friction and return to bottom: upward acceleration magnitude is larger and travel time shorter. |
+| [2025 Q29, p.7](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=7) | [PB2025Q29](PhysicsPilot/PB2025Q29.lean) | Momentum and energy laws for the fully released ideal spring yield v=5 m/s and compression 1/3 m; witness model. |
+| [2025 Q34, p.8](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=8) | [PB2025Q34](PhysicsPilot/PB2025Q34.lean) | Quadrupling string density with unchanged tension, length and frequency doubles the positive standing-wave mode number: 4 to 8. |
+| [2025 Q36, p.9](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=9) | [PB2025Q36](PhysicsPilot/PB2025Q36.lean) | Derive translational share I/(I+MR²) from the nonzero tangential impulse model. |
+| [2025 solution Q28, p.2](https://aapt.org/Programs/PhysicsBowl/upload/PB25-Answers-solutions_v2.pdf#page=2) | [PB2025Q28Erratum](PhysicsPilot/PB2025Q28Erratum.lean) | Floating fraction unchanged; buoyant force rises by 10% during the stated steady upward acceleration. |
+| [2025 solution Q42, p.3](https://aapt.org/Programs/PhysicsBowl/upload/PB25-Answers-solutions_v2.pdf#page=3) | [PB2025Q42Erratum](PhysicsPilot/PB2025Q42Erratum.lean) | Right-handed cross-product sign corrected: (−y)×(+x)=+z. Correct answer unchanged. |
+
+[ERRATA.md](ERRATA.md) distinguishes these independently checked local observations from confirmed official corrigenda; neither correction is counted as a new physics result.
+
+## Verification / 复验
+
+Lean 4.19.0 (compiler commit 6caaee842e94) and Mathlib pinned at c44e0c8ee63ca166450922a373c7409c5d26b00b. All individual files were compiled with warnings treated as errors. The full project was successfully built; only standard Lean logical axioms appear in the actual audits. No `sorry`, `admit`, added global axiom or `native_decide`.
+
+```bash
+lake exe cache get Mathlib.Tactic
+lake build
+bash check.sh
+```
+
+- [Actual verification logs and file checksums](VERIFICATION.txt)
+- [Bounded prior-art screening](PRIOR_ART.md)
+- [Machine-readable screening counts](PRIOR_SCREEN.txt)
+- [Independent lightweight review](LIGHT_REVIEW.md)
+
+## Related public projects and possible next directions
+
+- [Physlib](https://github.com/leanprover-community/physlib) merges PhysLean/HepLean and QuantumInfo, with a separate lower-review PhyslibAlpha area. Its general mathematical physics results are valuable prior art, not candidates to reimplement for novelty.
+- [HepLean paper](https://doi.org/10.1016/j.cpc.2024.109457) describes high-energy physics digitalisation.
+- [Lean4Physics](https://github.com/ShirleyLIYuxin/Lean4PHYS) / [ICLR 2026 paper](https://openreview.net/pdf?id=wQ2jyFz18H) includes 200 college-level physics formal problem statements; exact matches are excluded even if unfinished.
+- [FormalScience](https://github.com/jmeadows17/formal-science) and [QuantumLean-Bench](https://github.com/lean-dojo/QuantumLean-Bench) provide additional public material to screen.
+
+A further tranche should prioritize source-specific thermodynamics, optics, circuit theory, and nontrivial mathematical-physics results that have not already been directly covered by a public Lean theorem. Starting from explicit assumptions and dimension-checked models is more useful than collecting algebraic restatements of existing results.
+
+Licensing: Apache-2.0 only to the extent the contributors hold rights to independently created contributions. Source materials are not redistributed or relicensed. See [NOTICE](NOTICE).

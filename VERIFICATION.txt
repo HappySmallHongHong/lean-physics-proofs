@@ -1,0 +1,40 @@
+Lean 4.19.0 / Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Six individually checked files; 9 audited declarations; standard dependencies only.
+
+=== PhysicsPilot/PB2025Q27.lean ===
+SHA256 a21b53e6fb34b5b80da5644f3a027abb37c769e3a4676f61858df66308b77dad
+'PhysicsPilot.PB2025Q27.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/PB2025Q28Erratum.lean ===
+SHA256 b97094ca376c3d253b5907dfe9b213f44c52b6c89eb73cd1713b522d238f8854
+'PhysicsPilot.PB2025Q28.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/PB2025Q29.lean ===
+SHA256 14372ac64d92a569870daf9abe93c15210b50a994ec6fee26170f0f5c07bde12
+'PhysicsPilot.PB2025Q29.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.PB2025Q29.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/PB2025Q34.lean ===
+SHA256 cbcf2a6c06cceb51aab385e1d7f5af0f01258906278bff83e30539db9db506de
+'PhysicsPilot.PB2025Q34.modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.PB2025Q34.contest' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/PB2025Q36.lean ===
+SHA256 8621bffba188b169faba8120a26c3f20d0cbce2e957a120a2104b2f91e47559f
+'PhysicsPilot.PB2025Q36.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/PB2025Q42Erratum.lean ===
+SHA256 f1d366c48f35393d377ac724e16a148b22816e7ee4092a1a3dfa71d0428d5c13
+'PhysicsPilot.PB2025Q42.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.PB2025Q42.fieldDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+Integrated build:
+✔ [2799/2800] Built PhysicsPilot
+Build completed successfully.
+EXIT=0
