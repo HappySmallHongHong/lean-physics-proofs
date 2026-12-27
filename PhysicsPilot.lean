@@ -178,3 +178,24 @@ import PhysicsPilot.Batch09.PB2018Q36
 import PhysicsPilot.Batch09.PB2018Q41
 import PhysicsPilot.Batch09.PB2018Q42
 import PhysicsPilot.Batch09.VFTGlassShift
+
+import PhysicsPilot.Batch10.AnastomosingRiverShape
+import PhysicsPilot.Batch10.BrixSugarSpecificGravity
+import PhysicsPilot.Batch10.DebyeElectronicPhonon
+import PhysicsPilot.Batch10.FrenkelEshelbyNeck
+import PhysicsPilot.Batch10.HelmholtzVolumePair
+import PhysicsPilot.Batch10.HendersonPalmKernel
+import PhysicsPilot.Batch10.MalusLEGOComplementary
+import PhysicsPilot.Batch10.OceanEuphoticPhotosynthesis
+import PhysicsPilot.Batch10.PB2017Q11Q12
+import PhysicsPilot.Batch10.PB2017Q20
+import PhysicsPilot.Batch10.PB2017Q25
+import PhysicsPilot.Batch10.PB2017Q30
+import PhysicsPilot.Batch10.PB2017Q34
+import PhysicsPilot.Batch10.PB2017Q36
+import PhysicsPilot.Batch10.PB2017Q39
+import PhysicsPilot.Batch10.PB2017Q40
+import PhysicsPilot.Batch10.PB2017Q42
+import PhysicsPilot.Batch10.PB2017Q46
+import PhysicsPilot.Batch10.RayleighAerogelTransmission
+import PhysicsPilot.Batch10.SessileDropHalfAngle
