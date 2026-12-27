@@ -1,0 +1,164 @@
+Batch03: Lean 4.19.0 and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b. 22 strict files including 20 main and 2 correction companions, 54 audited theorem declarations; all 49 project source modules built, EXIT=0.
+
+=== PhysicsPilot/Batch03/AlJaberStepwiseCapacitor.lean ===
+SHA256 15fb60c9bddcbc5d02c7217f278bbb8cdf201b8a391bd21a569d4d527a39f1b8
+'PhysicsBatch03.AlJaberStepwiseCapacitor.loss_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.AlJaberStepwiseCapacitor.input_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.AlJaberStepwiseCapacitor.final_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.AlJaberStepwiseCapacitor.more_steps_less_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/FaderoLITETiltMonotonic.lean ===
+SHA256 ae88d469ac4a5eafc93dbe938b9448c14ab60d8d2044a5ccdf5b6b3921d255bb
+'FaderoLITETiltMonotonic.width_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaderoLITETiltMonotonic.tilt_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/GaussianSparrowResolution.lean ===
+SHA256 8bedaab5ccdf6c64277700fb20360c755b569edf0d3381098d907e0dd5ac560b
+'PhysicsBatch03.GaussianSparrowResolution.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.GaussianSparrowResolution.midpoint_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.GaussianSparrowResolution.sparrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/JohalLowDissipationContactOptimum.lean ===
+SHA256 8fa4c33166730408b2862d52b0923f4f78bb7cac49f0dd57d700dc9f21955359
+'PhysicsBatch03.JohalLowDissipationContactOptimum.dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsBatch03.JohalLowDissipationContactOptimum.maxPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.JohalLowDissipationContactOptimum.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/KimTriangularFinResistance.lean ===
+SHA256 6ce9c1845379d83b2cb7d8f5976bebdcd172eb2ad835a957fa61919b77e4fbf0
+'KimTriangularFinResistance.added_fin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/MaCameraSNRCrossover.lean ===
+SHA256 8ea98bf4e0fd204ed9b0da43c0100796a284366d3266c16d3919d0beab950b52
+'MaCameraSNRCrossover.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/MadridWolffLightSheetScaling.lean ===
+SHA256 a47e89c529768d28b9fe03bf8e442f30608b3716dbf8837e64e6a91b504ac584
+'MadridWolffLightSheetScaling.height_waist_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MadridWolffLightSheetScaling.expander_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2025Q08.lean ===
+SHA256 b70269fd4b10a618510973068d523c7f56e930d330e9beec45222a998c37fa97
+'PhysicsBatch03.PB2025Q08.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2025Q08.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2025Q08.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2025Q08.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2025Q12.lean ===
+SHA256 cdb12f9644001aae7a9e80a47e962f4caaf99137b0cf377a69e6d30e36c80b88
+'PhysicsBatch03.PB2025Q12.sourceAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2025Q12.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2025Q12.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q08.lean ===
+SHA256 af26f89768ca8083450a00a3cd21e7bc8796d768023e80df07202fb3bc02fbdb
+'PhysicsBatch03.PB2026Q08.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q08.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q12.lean ===
+SHA256 a51283e9c2cbd79cab144892c5fd31b49b19abc246a76cbbe888063af6ac2247
+'PhysicsBatch03.PB2026Q12.closedForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q12.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q30.lean ===
+SHA256 7309aa53dbe651f1760b23ad8e0920aee398617c053e828648ada47f1dc7a3c6
+'PhysicsBatch03.PB2026Q30.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q30.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q31Erratum.lean ===
+SHA256 c10c11c66943b58b2a4616f1d006b92ff7efd85c916f1157f2b52f4830e3ccda
+'PhysicsBatch03.PB2026Q31Erratum.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q32.lean ===
+SHA256 614dbdf39fef6028945c94940e12783f1829ded75d7b927c82ab466d1ed3343d
+'PhysicsBatch03.PB2026Q32.addParallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q32.addGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q41.lean ===
+SHA256 61dfee15a732ed10c98dfaebabbcb89cc7752c02ce67f923a42066d4732aa8b7
+'PhysicsBatch03.PB2026Q41.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q41.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q42.lean ===
+SHA256 69d20a9610de55636a3701ac7cbcbedaceb1d98e762faab18f07c0e7d24b63fd
+'PhysicsBatch03.PB2026Q42.torque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q42.accel' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q44.lean ===
+SHA256 b3a9f7e4b9879719d18fa949bc8b131761b2c4ae05cb59ba4ecb4bf94d5cd71e
+'PhysicsBatch03.PB2026Q44.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q44.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q46.lean ===
+SHA256 3edbb6553396879b892b22d09bc33a614f8dfbf420ce63283eebdd095095630b
+'PhysicsBatch03.PB2026Q46.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.PB2026Q46.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/PB2026Q49Erratum.lean ===
+SHA256 31ee216934d65995053a381bfe9c412521c4b7f788a7b8a616ce287bb27c3299
+'PhysicsBatch03.PB2026Q49Erratum.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/RufeilFioriDrivenTwoStateRelaxation.lean ===
+SHA256 3ee6ec29a556227229b490e9b1414ed20b3d72d70518f7f7b3712dcbd5cac072
+'PhysicsBatch03.RufeilFioriDrivenTwoStateRelaxation.rate_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsBatch03.RufeilFioriDrivenTwoStateRelaxation.simplified_master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsBatch03.RufeilFioriDrivenTwoStateRelaxation.relaxation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsBatch03.RufeilFioriDrivenTwoStateRelaxation.absolute_relaxation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/SciamandaCapacitorSharing.lean ===
+SHA256 7d31ebfd2473f65e4601cd8def0c2efb0a53753b41f91a1f8a961cf7bd3bc76c
+'PhysicsBatch03.SciamandaCapacitorSharing.common_voltage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.SciamandaCapacitorSharing.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.SciamandaCapacitorSharing.dissipative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch03.SciamandaCapacitorSharing.initially_uncharged_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch03/WangPCMResistanceEffectiveness.lean ===
+SHA256 21fc4267dffdb95e4495f1e52f1a4fa0a9250664f1c219f43dd53f3ddc563528
+'WangPCMResistanceEffectiveness.radius_from_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WangPCMResistanceEffectiveness.radius_strict_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WangPCMResistanceEffectiveness.resistance_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WangPCMResistanceEffectiveness.effectiveness_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WangPCMResistanceEffectiveness.effectiveness_liquid_fraction_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+Full build summary:
+✔ [2866/2867] Built PhysicsPilot
+Build completed successfully.
+EXIT=0
