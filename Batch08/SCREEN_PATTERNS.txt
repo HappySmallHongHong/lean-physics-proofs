@@ -1,0 +1,20 @@
+PB2019Q08: thin.?lens|lens.{0,55}(focal|unique|position)|focal.{0,55}(72|18 cm)
+PB2019Q12: spring.{0,100}(centripetal|rotating|angular|radial)|centripetal.{0,80}spring
+PB2019Q16: water.{0,50}(jet|momentum|flow.{0,20}force)|jet.{0,80}(momentum|force)
+PB2019Q17: sphere.{0,60}(volume.{0,20}error|uncertainty)|uncertainty.{0,60}(sphere|radius)
+PB2019Q23: air.{0,25}resistance.{0,80}(work|30 N|energy)|work.{0,50}air.{0,12}resistance
+PB2019Q24Q25: capacitor.{0,80}(bridge|midpoint|uncharged)|bridge.{0,80}capacitor
+PB2019Q31: decibel|inverse.square.{0,60}(sound|intensity)
+PB2019Q32: float.{0,60}(stack|blocks|displac)|buoyanc.{0,80}(stack|blocks)
+PB2019Q39: (two|pair).{0,15}speaker|speaker.{0,80}(interference|minimum)|680.{0,30}Hz
+PB2019Q40: thermometer.{0,80}(expansion|mercury)|mercury.{0,80}thermometer
+WilliamsonHallHydroxyapatite: williamson.{0,10}hall|williamsonHall
+MicroscopicSESchmidt: stokes.{0,10}einstein|Schmidt.{0,25}(number|diffusion)
+KozenyCarmanGrain: kozeny|carman.{0,20}kozeny
+PhotoCompensationNonrect: nonrectangular.{0,20}hyperbola|photo.{0,40}compensat|photosynth.{0,45}compensat
+HargreavesDailyRange: hargreaves
+KelvinSilicaHysteresis: kelvin.{0,20}equation|kelvinEquation|kelvin.{0,25}(radius|condensation)
+MarkHouwinkRelativeViscosity: mark.{0,5}houwink|markHouwink
+HugginsKraemerIntercept: huggins.{0,50}(viscos|kraemer)|kraemer
+PriestleyTaylorEnergy: priestley.{0,10}taylor|priestleyTaylor
+AbbeDispersionScale: abbe.{0,30}(number|dispersion)|abbeNumber

@@ -65,3 +65,7 @@ The preprint wording says the positive reciprocal-resistance Fibonacci sequence 
 - Q33 linked explanation clarification (not counted as a separate file): identical uniform rods alone do not imply equal periods about different pivots. The diagram gives 12 equal divisions, pivots offset L/3 and L/4 from the centroid; the product L²/12 yields equal small-angle physical-pendulum periods via the parallel-axis relation. [Formal deduction](PhysicsPilot/Batch07/PB2021Q33.lean). Answer A remains correct.
 
 These are independently proven source-local observations, not organizer-issued corrigenda or claims of novel physical laws.
+
+## Batch08 — linked 2019 source observation (not separately counted)
+
+- AAPT 2019 Q24 [exam p6](https://www.aapt.org/Programs/PhysicsBowl/upload/2019-PhysicsBowl-Exam.pdf#page=6) and [official p2](https://www.aapt.org/Programs/PhysicsBowl/upload/2019-PhysicsBowl-Answers-with-solutions_Revised-2.pdf#page=2): bottom-right 36mA is associated with the 200Ω resistor, not the 400Ω upper resistor mistakenly repeated in the explanation. The diagram, KCL and Ohm-law derivation yield correct answer B. [Lean model](PhysicsPilot/Batch08/PB2019Q24Q25.lean). Not an organizer-issued correction.

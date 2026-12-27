@@ -136,3 +136,24 @@ import PhysicsPilot.Batch07.SellmeierSpectrometerBranch
 import PhysicsPilot.Batch07.SipsHydrogelOdds
 import PhysicsPilot.Batch07.TaucPolymerBandgap
 import PhysicsPilot.Batch07.WLFShiftInverse
+
+import PhysicsPilot.Batch08.AbbeDispersionScale
+import PhysicsPilot.Batch08.HargreavesDailyRange
+import PhysicsPilot.Batch08.HugginsKraemerIntercept
+import PhysicsPilot.Batch08.KelvinSilicaHysteresis
+import PhysicsPilot.Batch08.KozenyCarmanGrain
+import PhysicsPilot.Batch08.MarkHouwinkRelativeViscosity
+import PhysicsPilot.Batch08.MicroscopicSESchmidt
+import PhysicsPilot.Batch08.PB2019Q08
+import PhysicsPilot.Batch08.PB2019Q12
+import PhysicsPilot.Batch08.PB2019Q16
+import PhysicsPilot.Batch08.PB2019Q17
+import PhysicsPilot.Batch08.PB2019Q23
+import PhysicsPilot.Batch08.PB2019Q24Q25
+import PhysicsPilot.Batch08.PB2019Q31
+import PhysicsPilot.Batch08.PB2019Q32
+import PhysicsPilot.Batch08.PB2019Q39
+import PhysicsPilot.Batch08.PB2019Q40
+import PhysicsPilot.Batch08.PhotoCompensationNonrect
+import PhysicsPilot.Batch08.PriestleyTaylorEnergy
+import PhysicsPilot.Batch08.WilliamsonHallHydroxyapatite
