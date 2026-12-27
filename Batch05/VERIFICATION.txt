@@ -1,0 +1,126 @@
+Batch05 independent root verification: Lean 4.19.0 and pinned Mathlib; each exact source strictly checked; all 56 declarations standard axioms only.
+=== PhysicsPilot/Batch05/FBGTemperatureCompensation.lean
+7ea24ef3b0553869a65fadab4277729f3131d8f44ff7f3371188bbca6c5ca1d8  PhysicsPilot/Batch05/FBGTemperatureCompensation.lean
+'FBGTemperatureCompensation.compensation_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FBGTemperatureCompensation.exact_compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FBGTemperatureCompensation.identify_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/GABMoistureIsotherm.lean
+e1e052b2969952381978c6b9b770df92ef46d475fb9e34753ec766e0fafa764d  PhysicsPilot/Batch05/GABMoistureIsotherm.lean
+'GABMoistureIsotherm.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GABMoistureIsotherm.strict_moisture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GABMoistureIsotherm.zero_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/GABPolynomialErratum.lean
+7e48bab1bfb9c4089e941b38d4852106ebcc51cc8439e41fffc441c400252124  PhysicsPilot/Batch05/GABPolynomialErratum.lean
+'GABPolynomialErratum.corrected_linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GABPolynomialErratum.corrected_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GABPolynomialErratum.printed_denominator_and_root_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GABPolynomialErratum.printed_C_recovery_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/HamiltonCrosserConductivity.lean
+46bba6ffe9d916a6e36488ae9c674efd69dfe69569edd63b0528db284c2db3b9  PhysicsPilot/Batch05/HamiltonCrosserConductivity.lean
+'HamiltonCrosserConductivity.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HamiltonCrosserConductivity.fraction_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HamiltonCrosserConductivity.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/IsotropicSkyGroundTilt.lean
+e612206341da545d6c4fe2554ad54015e6bb767c375732f71805d26cb82e6bb6  PhysicsPilot/Batch05/IsotropicSkyGroundTilt.lean
+'IsotropicSkyGroundTilt.view_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsotropicSkyGroundTilt.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsotropicSkyGroundTilt.tilt_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsotropicSkyGroundTilt.constant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/MFIUFCakeFiltration.lean
+14ea62c5258e821c54219de5a60fdd39803bde5f527bfce45b5a1373721d5702  PhysicsPilot/Batch05/MFIUFCakeFiltration.lean
+'MFIUFCakeFiltration.slope_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MFIUFCakeFiltration.normalized_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MFIUFCakeFiltration.concentration_identifiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/NTCBetaCalibration.lean
+c3fb982473ce9260545a61ee52a43a2e7186f852256506bb98ebd2f10f290d3d  PhysicsPilot/Batch05/NTCBetaCalibration.lean
+'NTCBetaCalibration.resistance_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NTCBetaCalibration.log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NTCBetaCalibration.recover_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q17.lean
+84ea15e21e093237d7820dcdb4bb3af219ee0d0fda733ee2cca86560f9d316be  PhysicsPilot/Batch05/PB2023Q17.lean
+'PhysicsBatch05.PB2023Q17.shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q17.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q18.lean
+2115012830c3cef177f9b4c741925dd9185aa3121b925db20f60726a6917103f  PhysicsPilot/Batch05/PB2023Q18.lean
+'PhysicsBatch05.PB2023Q18.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q20.lean
+241ad27e28aa1c417d768507aed034209b454b2b9a71faaeaf4efacb543e5c87  PhysicsPilot/Batch05/PB2023Q20.lean
+'PhysicsBatch05.PB2023Q20.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q23.lean
+f36c7bfad072675b505923bf809e3e31e6bf79a49bead69eefd94d74c1a29bb6  PhysicsPilot/Batch05/PB2023Q23.lean
+'PhysicsBatch05.PB2023Q23.period_at_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q23.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q26.lean
+67686b76ffc9fc4a37ba4f3d81f852d7d0d5a39a6266cc8f1cbf0ac7a3b6330f  PhysicsPilot/Batch05/PB2023Q26.lean
+'PhysicsBatch05.PB2023Q26.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q26.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q27.lean
+03f3d6a1d61b067702efde4f0ba22fca70e51a1e254d544e2ea3feba764c3ad0  PhysicsPilot/Batch05/PB2023Q27.lean
+'PhysicsBatch05.PB2023Q27.tension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q27.maximum_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q27.bottom_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q29.lean
+f41cdac8a3dee7057c7d662f4bae7d2145a0750211ecb2569473e026699c9ad7  PhysicsPilot/Batch05/PB2023Q29.lean
+'PhysicsBatch05.PB2023Q29.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q31.lean
+3261f6567c521e2025c5c4bf2ee48f63e444829d000e26caa85e85a94cbb5fd4  PhysicsPilot/Batch05/PB2023Q31.lean
+'PhysicsBatch05.PB2023Q31.speed_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q31.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q33Erratum.lean
+6fe20728e7431fc71fd167387ef541480024eb3f63a504ce575eedf3d7478c9c  PhysicsPilot/Batch05/PB2023Q33Erratum.lean
+'PhysicsBatch05.PB2023Q33Erratum.literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q33Erratum.intended' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q39.lean
+b7fffbdc89d930f42d14f365da34a6941d31499d8b28d1107737d9ff2b5cdb6a  PhysicsPilot/Batch05/PB2023Q39.lean
+'PhysicsBatch05.PB2023Q39.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q39.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PB2023Q49.lean
+684b930ff778167f6cebb0964a8e9ea3b17f47e2efddf15b2e324356afad0b3d  PhysicsPilot/Batch05/PB2023Q49.lean
+'PhysicsBatch05.PB2023Q49.phase_and_inductive_reactance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q49.reactance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch05.PB2023Q49.regime' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PassiveAcousticAbsorption.lean
+7b71c619604edf11dccb1ba437599e99270351f4168a2388de353fa75d524b9a  PhysicsPilot/Batch05/PassiveAcousticAbsorption.lean
+'PassiveAcousticAbsorption.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassiveAcousticAbsorption.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassiveAcousticAbsorption.perfect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/PhotodetectorShotNoise.lean
+9507c2753984b42f654bc89f19c80e8ff542a69dde8d4d6423a665fd3d10c0d8  PhysicsPilot/Batch05/PhotodetectorShotNoise.lean
+'PhotodetectorShotNoise.density_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotodetectorShotNoise.squared_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotodetectorShotNoise.equal_area_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotodetectorShotNoise.dark_density_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/QCMDensityViscosity.lean
+7fe9ef7cbfd2927ef344744dfff6ee963856fb71dabc6e1a1f7fb7e5687d10a0  PhysicsPilot/Batch05/QCMDensityViscosity.lean
+'QCMDensityViscosity.product_identifiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCMDensityViscosity.distinct_indistinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+=== PhysicsPilot/Batch05/SternVolmerWineOxygen.lean
+e4aa4f701bf6848aa099cfb4734b723993bf0b80f495947672799678ab674e4d  PhysicsPilot/Batch05/SternVolmerWineOxygen.lean
+'SternVolmerWineOxygen.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SternVolmerWineOxygen.decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SternVolmerWineOxygen.two_point_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+Integrated lake build: 2916 jobs, EXIT=0
+✔ [2915/2916] Built PhysicsPilot
+Build completed successfully.
