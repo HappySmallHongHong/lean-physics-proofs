@@ -1,0 +1,22 @@
+Pinned Lean 4.19.0; Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+SOURCE PhysicsPilot/Batch02/AnjosFibonacciNetworkDuality.lean SHA256 de03fffe591f6e79390ea9da75644c4999e226e3a09e7edeb7958153bd6b4510
+TEMP COPY SHA256 228f5d2b436aa49582f6c3d750e71c1f541bb7ac66ffa50c1409e9d0af3411f4; only inserted print lines, reversible to exact original
+PREPARED ONLY; kernel not run
+
+SOURCE PhysicsPilot/Batch03/AlJaberStepwiseCapacitor.lean SHA256 15fb60c9bddcbc5d02c7217f278bbb8cdf201b8a391bd21a569d4d527a39f1b8
+TEMP COPY SHA256 0a820880ed0e21ba1a58fe98c620cfc610f6b09c083a7d23fb2141a790c3644b; only inserted print lines, reversible to exact original
+PREPARED ONLY; kernel not run
+
+SOURCE PhysicsPilot/Batch03/FaderoLITETiltMonotonic.lean SHA256 ae88d469ac4a5eafc93dbe938b9448c14ab60d8d2044a5ccdf5b6b3921d255bb
+TEMP COPY SHA256 a00898fe2ccad0d860ab52303f0d738df0eb31008e81bf368c684fc43f9b30d0; only inserted print lines, reversible to exact original
+PREPARED ONLY; kernel not run
+
+SOURCE PhysicsPilot/Batch03/GaussianSparrowResolution.lean SHA256 8bedaab5ccdf6c64277700fb20360c755b569edf0d3381098d907e0dd5ac560b
+TEMP COPY SHA256 1042ac434b33cc5f837f74762cfba8e5a71c1dc148c441f9c6379f6bc85cba62; only inserted print lines, reversible to exact original
+PREPARED ONLY; kernel not run
+
+SOURCE PhysicsPilot/Batch05/PB2023Q20.lean SHA256 241ad27e28aa1c417d768507aed034209b454b2b9a71faaeaf4efacb543e5c87
+TEMP COPY SHA256 e0333f4fb47dd7e57c522e6fc05ba9e9a3d009f1efe4c194fa43df61de7fbd95; only inserted print lines, reversible to exact original
+PREPARED ONLY; kernel not run
+ACTUAL NEW DIRECT AUDITS: 0/11

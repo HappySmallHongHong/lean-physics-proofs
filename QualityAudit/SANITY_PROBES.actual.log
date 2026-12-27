@@ -1,0 +1,25 @@
+PASS 01 buoyancy exact: constant fraction, effective weight increases
+PASS 02 right-handed cross product exact
+PASS 03 near/far exact thresholds and focus
+PASS 04 arcsin endpoint and monotonicity float
+PASS 05 affine kinetic integral exact, mass addition
+PASS 06 regime a
+PASS 06 regime b
+PASS 06 regime c
+PASS 07 rational maximum exact fixed parameters
+PASS 08 ideal fall threshold float
+PASS 09 ideal diode endpoints/interior float
+PASS 10 RTD branch coefficient exact
+PASS 11 GAB valid branch, zero and monotonic exact
+PASS 12 passive absorption endpoints exact
+PASS 13 ticker arithmetic exact
+PASS 14 wetting valid cosine, strict exact
+PASS 15 Wien bias sign float
+PASS 16 WLF exact inverse, ref, monotonic
+PASS 17 photosynthesis exact nonvacuity
+PASS 18 VFT approximation residual exact
+PASS 19 isolated sphere charge exact
+PASS 20 Brix valid calibration rational round-trip
+PASS DOMAIN probe Johal M>H gives negative output in extension
+PASS DOMAIN probe negative travel sum not speed
+PASS DOMAIN probe RTD negative T outside positive-temperature source range
