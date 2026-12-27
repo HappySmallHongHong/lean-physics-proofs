@@ -1,0 +1,57 @@
+lean_workbook.json 1 eligible files
+Workbook entries: 140214
+quantumlean 68 eligible files
+MicroscopicSESchmidt QuantumLean/BenchmarkData/InfoTheory/mitocw_6.845.json
+MicroscopicSESchmidt QuantumLean/BenchmarkData/InfoTheory/mitocw_MAS.865J.json
+PB2019Q32 QuantumLean/BenchmarkData/QML/qml_100_problems.json
+PB2019Q12 QuantumLean/BenchmarkData/Chemistry/mitocw_5.61.json
+lean4phys 36 eligible files
+compfiles 686 eligible files
+ProofNet 226 eligible files
+formal-science 143 eligible files
+englib 5013 eligible files
+MicroscopicSESchmidt CHANGELOG.md
+PB2019Q16 docs/advanced-checks.md
+PB2019Q16 docs/examples-by-problem.md
+PB2019Q31 docs/fields/environmental.md
+PB2019Q31 docs/fields/communications.md
+PB2019Q31 docs/fields/mechanical.md
+MicroscopicSESchmidt docs/fields/environmental-biotech.md
+PB2019Q31 docs/kinds/unit-consistency.md
+MicroscopicSESchmidt docs/kinds/particle-diffusion.md
+PB2019Q31 docs/kinds/eirp-limit.md
+PB2019Q31 Englib/Communications/Antenna.lean
+MicroscopicSESchmidt Englib/EnvironmentalBiotech/NanoDiffusion.lean
+PB2019Q31 Englib/Environmental/River.lean
+PB2019Q31 Englib/Mechanical/Acoustics.lean
+PB2019Q08 Englib/Geomatic/Photogrammetry.lean
+PB2019Q32 Englib/Maritime/Floating.lean
+PB2019Q31 Englib/Core/Elementary/Exp.lean
+PB2019Q31 Englib/Core/UnitCheck/Defs.lean
+PB2019Q31 Englib/Cert/Communications/Eirp.lean
+MicroscopicSESchmidt Englib/Cert/EnvironmentalBiotech/ParticleDiffusion.lean
+miniF2F 494 eligible files
+physlib 2075 eligible files
+PB2019Q12 Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean
+PB2019Q17 PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean
+Pinned Mathlib 0 eligible files
+Historical physics 185 eligible files
+PB2019Q08 CATALOG.csv
+PB2019Q24Q25 CATALOG.csv
+PB2019Q24Q25 Batch03/JOURNAL_SOURCES.md
+PB2019Q08 Batch03/LIGHT_REVIEW.md
+PB2019Q24Q25 Batch03/LIGHT_REVIEW.md
+PB2019Q08 Batch03/CONTEST_SOURCES.md
+PB2019Q24Q25 Batch03/VERIFICATION.txt
+PB2019Q08 Batch02/PRIOR_ART.md
+PB2019Q08 Topics/README.md
+PB2019Q24Q25 Topics/README.md
+PB2019Q08 Batch06/LIGHT_REVIEW.md
+PB2019Q08 Batch06/SCREEN_PATTERNS.txt
+PB2019Q08 Batch06/PRIOR_ART.md
+PB2019Q08 Batch06/README.md
+PB2019Q08 PhysicsPilot/Batch03/PB2026Q41.lean
+PB2019Q08 PhysicsPilot/Batch02/PB2025Q43.lean
+PB2019Q08 PhysicsPilot/Batch02/ThurowDepthOfField.lean
+Historical mathematics B22 checkpoint 1681 eligible files
+Pinned Mathlib 6310 eligible files
