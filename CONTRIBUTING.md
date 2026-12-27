@@ -22,3 +22,7 @@ Provide the original source and page, the particular claim, the problem with it 
 The repository's Apache-2.0 license applies to original contributions covered by that license, not to external papers, problems, images, or source datasets. Credit the original authors and link to the source. Do not present AI-assisted work as independently human-authored or peer-reviewed.
 
 中文：先查源和查重，再形式化、严格编译、核对公理及独立轻审，最后更新总清单和复现记录。只计入已完成且通过有界公开查重的独立主项；勘误另列。
+
+## Topic navigation / 学科分类
+
+After adding a catalogue entry, assign its primary subject in `Topics/assignments.csv`, run `python3 generate_topics.py .` and `python3 generate_topics.py . --check`. Every actual Lean file has exactly one subject; distinguish main models from correction companions.

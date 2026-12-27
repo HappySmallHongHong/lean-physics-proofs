@@ -6,6 +6,19 @@ This project encodes source-specific physics exercises in Lean 4 and checks the 
 
 首批选择美国物理教师协会 AAPT 2025 PhysicsBowl 的4个公开问题，并对官方解答中的2个局部问题单独验证。定理不从纯数学推出物理规律本身，而是把理想条件、守恒定律、动力学关系写成明确假设，验证推导与计算。公开查重有范围限制，不宣称全球首次；物理原理的现实适用性仍需要实验与专业审核。
 
+## 学科导航 / Browse by subject
+
+[物理分类总表 / Subject index](Topics/README.md) · [机器可读主题总表 / Topic CSV](Topics/TOPICS.csv)
+
+- [力学与流体 / Mechanics & fluids](Topics/README.md#mechanics-fluids)
+- [振动与波动 / Oscillations & waves](Topics/README.md#waves)
+- [热学、热力学与传热 / Thermodynamics](Topics/README.md#thermodynamics)
+- [电磁学与电路 / Electromagnetism & circuits](Topics/README.md#electromagnetism)
+- [光学与成像 / Optics & imaging](Topics/README.md#optics-imaging)
+- [测量与误差 / Measurement](Topics/README.md#measurement)
+
+按学科主题找代码；原始竞赛/期刊出处和批次继续保留，独立勘误不重复计入主项。源码路径和验证哈希保持不变。
+
 ## Catalogue / 总清单
 
 [CATALOG.csv](CATALOG.csv) lists the exact question, mathematical scope, source, proof module, verification state and hash. Main exercises and source-local corrections are distinct.
