@@ -13,6 +13,8 @@ PB2024Q48,electromagnetism,电磁学与电路,Electromagnetism & circuits,竞赛
 PB2023Q33Erratum,electromagnetism,电磁学与电路,Electromagnetism & circuits,独立勘误 / Correction,Batch 05,correction - not counted,PhysicsPilot/Batch05/PB2023Q33Erratum.lean,6fe20728e7431fc71fd167387ef541480024eb3f63a504ce575eedf3d7478c9c
 PB2023Q49,electromagnetism,电磁学与电路,Electromagnetism & circuits,竞赛 / Contest,Batch 05,main,PhysicsPilot/Batch05/PB2023Q49.lean,684b930ff778167f6cebb0964a8e9ea3b17f47e2efddf15b2e324356afad0b3d
 DebyeGlycerolLossGeometry,electromagnetism,电磁学与电路,Electromagnetism & circuits,期刊 / Journal,Batch 06,main,PhysicsPilot/Batch06/DebyeGlycerolLossGeometry.lean,141017d4260fe50b3a69f66b8eb66f41d49a4175e661ecd275c048499fddb885
+PB2021Q21,electromagnetism,电磁学与电路,Electromagnetism & circuits,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q21.lean,53c060247a315a78fa2b53bf9ac24c20bc4ccefc158c47229e0e57024e091126
+PB2021Q37,electromagnetism,电磁学与电路,Electromagnetism & circuits,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q37.lean,a53dbea69aded710bf3e54176e6b2abc8a95e1c1eaf89081d76a9d5c51008585
 PB2025Q07,measurement,测量、误差与数学模型,Measurement & model uncertainty,竞赛 / Contest,Batch 02,main,PhysicsPilot/Batch02/PB2025Q07.lean,b7e7ef9f7986a25879b232de728236e31677abb4b7d083d72ef886f4f6658a05
 CapillaryPressureResolution,measurement,测量、误差与数学模型,Measurement & model uncertainty,期刊 / Journal,Batch 04,main,PhysicsPilot/Batch04/CapillaryPressureResolution.lean,efeaec17c60ef6d6dc16dacfdc187cf8bd32f719d1db3d0bfd4bcdf11dad72ab
 MathurProstheticThermalLog,measurement,测量、误差与数学模型,Measurement & model uncertainty,期刊 / Journal,Batch 04,main,PhysicsPilot/Batch04/MathurProstheticThermalLog.lean,34f0bfbbdf4207cd1c6995d3ccc2e56e02f960e853454e7ba99a1a1d00423bcc
@@ -29,6 +31,9 @@ PB2022Q29Erratum,measurement,测量、误差与数学模型,Measurement & model 
 PB2022Q30,measurement,测量、误差与数学模型,Measurement & model uncertainty,竞赛 / Contest,Batch 06,main,PhysicsPilot/Batch06/PB2022Q30.lean,aa11b56f529676705663dd29a243974710d449cfebb17a0df26096409d9ac5c4
 PB2022Q44,measurement,测量、误差与数学模型,Measurement & model uncertainty,竞赛 / Contest,Batch 06,main,PhysicsPilot/Batch06/PB2022Q44.lean,9929b5de414d15988b5e4efe19982999857c922416e6c1ca9a1c7f279a2fdc3b
 WienRatioEmissivityBias,measurement,测量、误差与数学模型,Measurement & model uncertainty,期刊 / Journal,Batch 06,main,PhysicsPilot/Batch06/WienRatioEmissivityBias.lean,0141460a68fba0b1cd522adf4141e826a48cd3cce408aa40bda071cf7be1582b
+ArchieAquiferRatio,measurement,测量、误差与数学模型,Measurement & model uncertainty,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/ArchieAquiferRatio.lean,89f5f096cbb3b184100d7233716584837cacef04ddd09f19b38ba656c21cbbd0
+PB2021Q29,measurement,测量、误差与数学模型,Measurement & model uncertainty,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q29.lean,4b4ad62aa7718b432825edc6cda6201a8c5bd565957fb89a8fa0d32efe38976d
+PB2021Q30Erratum,measurement,测量、误差与数学模型,Measurement & model uncertainty,独立勘误 / Correction,Batch 07,correction - not counted,PhysicsPilot/Batch07/PB2021Q30Erratum.lean,90f2c4f6fd726873b18cdcdb548966c86273ab68976188e2cf5cc7100f0366de
 PB2025Q27,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 01,main,PhysicsPilot/PB2025Q27.lean,a21b53e6fb34b5b80da5644f3a027abb37c769e3a4676f61858df66308b77dad
 PB2025Q28Erratum,mechanics-fluids,力学与流体,Mechanics & fluids,独立勘误 / Correction,Batch 01,correction - not counted,PhysicsPilot/PB2025Q28Erratum.lean,b97094ca376c3d253b5907dfe9b213f44c52b6c89eb73cd1713b522d238f8854
 PB2025Q29,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 01,main,PhysicsPilot/PB2025Q29.lean,14372ac64d92a569870daf9abe93c15210b50a994ec6fee26170f0f5c07bde12
@@ -66,6 +71,14 @@ PB2022Q28,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,B
 PB2022Q31,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 06,main,PhysicsPilot/Batch06/PB2022Q31.lean,9f44ca1e480ad1cc06fa6ff37ba237036f72a74b625e07660f1f09065973f6a9
 PB2022Q37,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 06,main,PhysicsPilot/Batch06/PB2022Q37.lean,4440d6f87d748b42e249b4c1671bc1e7a29738de1462aff97a7ecb048575573b
 VanGenuchtenRetention,mechanics-fluids,力学与流体,Mechanics & fluids,期刊 / Journal,Batch 06,main,PhysicsPilot/Batch06/VanGenuchtenRetention.lean,ff1e8687f62508745ced86c155df4b01bc29404f0135e67d4a531e9c391d2684
+CrossHydrogelShear,mechanics-fluids,力学与流体,Mechanics & fluids,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/CrossHydrogelShear.lean,0185a832f17d7ce1acba136a7dc09375c46b43ce2f9ffb917fa4d3dc1f3cf004
+GreenAmptInfiltration,mechanics-fluids,力学与流体,Mechanics & fluids,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/GreenAmptInfiltration.lean,e05065dd5eabbedce2ccf715adb0b76174d05bdb2a8e31f81daa8209136722e1
+PB2021Q07,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q07.lean,e55713c2ae1e2df863a6a21622c4f5c18e2ce7d3b9a05bccdeb06f6dfa7cfff9
+PB2021Q16,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q16.lean,c6796d6c0280df1267a2fec9c00b61f0d31df3acae04e2d3bd29eaa877e30758
+PB2021Q30,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q30.lean,9b456de9d6f5f81554eff2f1bc5a9e6f85e8e011ec8bdd0357c2b773c0026615
+PB2021Q32,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q32.lean,9a326a5acc684244069cd8bc4e5d6f7554c9d598233a9bed1c728caf8c6a145d
+PB2021Q35,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q35.lean,488d22009040838863fb651b25b5a5d0be67b24adeb81d7d28b8afb97a45e181
+PB2021Q38,mechanics-fluids,力学与流体,Mechanics & fluids,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q38.lean,50903c55df73a5bbe576eaf792b90e948f01c2d424992db88e63a6463c82c43b
 PB2025Q43,optics-imaging,光学与成像,Optics & imaging,竞赛 / Contest,Batch 02,main,PhysicsPilot/Batch02/PB2025Q43.lean,8c56ecbc60fe2bcb96e1c979808212a77833fcd2fa06ddcb5b79fdde7904c7cb
 ThurowDepthOfField,optics-imaging,光学与成像,Optics & imaging,期刊 / Journal,Batch 02,main,PhysicsPilot/Batch02/ThurowDepthOfField.lean,33f920aa5d427941220ea18a1289cca405bfd9daa688a645db4e19d2dbb82824
 FaderoLITETiltMonotonic,optics-imaging,光学与成像,Optics & imaging,期刊 / Journal,Batch 03,main,PhysicsPilot/Batch03/FaderoLITETiltMonotonic.lean,ae88d469ac4a5eafc93dbe938b9448c14ab60d8d2044a5ccdf5b6b3921d255bb
@@ -79,6 +92,8 @@ CauchyPolymerTwoPoint,optics-imaging,光学与成像,Optics & imaging,期刊 / J
 KubelkaMunkPigmentReflectance,optics-imaging,光学与成像,Optics & imaging,期刊 / Journal,Batch 06,main,PhysicsPilot/Batch06/KubelkaMunkPigmentReflectance.lean,fe5fc382e63a30cf07d9b437d78ccde9d2d31b139774261e089e8249d8572574
 LorentzLorenzBinaryIndex,optics-imaging,光学与成像,Optics & imaging,期刊 / Journal,Batch 06,main,PhysicsPilot/Batch06/LorentzLorenzBinaryIndex.lean,935b529671982c279de268b4551758ff67b075e6141053762540b21b6a4dfc3d
 PB2022Q35,optics-imaging,光学与成像,Optics & imaging,竞赛 / Contest,Batch 06,main,PhysicsPilot/Batch06/PB2022Q35.lean,cccf1b92bf158ce7b4429858102ffeb8251269ff4ac50362c4ab27dfafccc1b3
+SellmeierSpectrometerBranch,optics-imaging,光学与成像,Optics & imaging,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/SellmeierSpectrometerBranch.lean,a44b4c998251600dc0cef1fae8ccc1fa691970029ee860b42e11b89da9bb810c
+TaucPolymerBandgap,optics-imaging,光学与成像,Optics & imaging,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/TaucPolymerBandgap.lean,f7cfa36b57f692e7a839787eed1bd6c2a42b8eeb4d49780ff99308c298779ccc
 ApertetNortonLoadOptimum,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 02,main,PhysicsPilot/Batch02/ApertetNortonLoadOptimum.lean,ae61c2b009d93fe137ca8309bfc4e5e1ccce9d74f6644422664ab3496291ab00
 BrandnerOnsagerEfficiency,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 02,main,PhysicsPilot/Batch02/BrandnerOnsagerEfficiency.lean,43a776606b994122b5804e31f87fc38f715eb279af283211694a31a93f0fba2a
 JohalFiniteSystemWorkComparison,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 02,main,PhysicsPilot/Batch02/JohalFiniteSystemWorkComparison.lean,16bd1ca7c94f1aa7c10fb67272595be4bce773920182361149b6f9e8a39923a6
@@ -105,6 +120,12 @@ CassieWenzelCosine,thermodynamics,热学、热力学与传热,Thermodynamics & h
 GordonTaylorTransition,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 06,main,PhysicsPilot/Batch06/GordonTaylorTransition.lean,ac798a9d74ca58141e34baace0b1eef16b7cea9380dcc3859b01ef3274a2ff9a
 PB2022Q41,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,竞赛 / Contest,Batch 06,main,PhysicsPilot/Batch06/PB2022Q41.lean,ef9ae07c79eab221fb265c672f6a1876f2f454ed165ce1e8dab9100f8b3e0bd3
 PB2022Q50Erratum,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,独立勘误 / Correction,Batch 06,correction - not counted,PhysicsPilot/Batch06/PB2022Q50Erratum.lean,b8df928e88cf55d1dd64defce06f53afc8b7d0af08a4415c101fc2837405d31f
+AvramiECTFEHalfTime,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/AvramiECTFEHalfTime.lean,ce4b6740517e382c68f31b05c1472e1c5597bdecc145a833497fbdcf35e44ecc
+BruggemanAlNThermal,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/BruggemanAlNThermal.lean,40568233270808b365c4cca6a95e7cb00229b19b81413bbdd74b8f31c67c900c
+PB2021Q46Erratum,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,独立勘误 / Correction,Batch 07,correction - not counted,PhysicsPilot/Batch07/PB2021Q46Erratum.lean,a1814f17d2ede49136d41d420c7441ff1d9bf21a8aec2dde0bc3883d6ddd8ab7
+PelegLentilHalfUptake,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/PelegLentilHalfUptake.lean,f8a28d97a85fab3a9b8fa10a3b16b74a82f283980b10ca3c34cbd1fd02320349
+SipsHydrogelOdds,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/SipsHydrogelOdds.lean,da15c533ccf56fda22e3bb9dd7e58fc877ba6a589b35c19b784dbfbd1bb604c9
+WLFShiftInverse,thermodynamics,热学、热力学与传热,Thermodynamics & heat transfer,期刊 / Journal,Batch 07,main,PhysicsPilot/Batch07/WLFShiftInverse.lean,18e4d4078e30ddb12779d1f971cfa8f4e51b776e1a822d49da338d627a093054
 PB2025Q34,waves,振动与波动,Oscillations & waves,竞赛 / Contest,Batch 01,main,PhysicsPilot/PB2025Q34.lean,cbcf2a6c06cceb51aab385e1d7f5af0f01258906278bff83e30539db9db506de
 CastellanosTuningForkModes,waves,振动与波动,Oscillations & waves,期刊 / Journal,Batch 02,main,PhysicsPilot/Batch02/CastellanosTuningForkModes.lean,d1db077c983cbd59dda8e7be3fbaa7061855ba30d008de441ff3657d351e8afd
 PB2025Q50,waves,振动与波动,Oscillations & waves,竞赛 / Contest,Batch 02,main,PhysicsPilot/Batch02/PB2025Q50.lean,e9942fd5dade39f3055d28a834d723733821a5f07d72964dd701926e2abc5fbf
@@ -114,3 +135,4 @@ PB2023Q26,waves,振动与波动,Oscillations & waves,竞赛 / Contest,Batch 05,m
 PassiveAcousticAbsorption,waves,振动与波动,Oscillations & waves,期刊 / Journal,Batch 05,main,PhysicsPilot/Batch05/PassiveAcousticAbsorption.lean,7b71c619604edf11dccb1ba437599e99270351f4168a2388de353fa75d524b9a
 EyringSabineComparison,waves,振动与波动,Oscillations & waves,期刊 / Journal,Batch 06,main,PhysicsPilot/Batch06/EyringSabineComparison.lean,8a165e07098128ba7777fdb6b099647afe1baf67ee309d985d3db190ee8dcf97
 PB2022Q15,waves,振动与波动,Oscillations & waves,竞赛 / Contest,Batch 06,main,PhysicsPilot/Batch06/PB2022Q15.lean,d77f4a949cc0c8cbc13f8ae03b53fa4f35fae8fa51a9715e04f4916195171a84
+PB2021Q33,waves,振动与波动,Oscillations & waves,竞赛 / Contest,Batch 07,main,PhysicsPilot/Batch07/PB2021Q33.lean,54f7d44304ffdd38677a390d2975cedc0f57628e8d3fe08f7c30fe5bafc1d9ad

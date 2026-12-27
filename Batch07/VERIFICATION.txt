@@ -1,0 +1,101 @@
+# Batch07 actual individual Lean verification. Lean 4.19.0 compiler 6caaee842e94; Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
+All exact final sources individually executed via lake env lean -DwarningAsError=true <file>; EXIT=0. Standard axioms only. Source SHA-256 and actual output follows.
+
+=== PB2021Q07: SHA256 e55713c2ae1e2df863a6a21622c4f5c18e2ce7d3b9a05bccdeb06f6dfa7cfff9 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q07.equal_work_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q07.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q16: SHA256 c6796d6c0280df1267a2fec9c00b61f0d31df3acae04e2d3bd29eaa877e30758 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q16.face_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q16.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q21: SHA256 53c060247a315a78fa2b53bf9ac24c20bc4ccefc158c47229e0e57024e091126 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q21.magnitude_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q21.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q29: SHA256 4b4ad62aa7718b432825edc6cda6201a8c5bd565957fb89a8fa0d32efe38976d | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q29.radial_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q29.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q30: SHA256 9b456de9d6f5f81554eff2f1bc5a9e6f85e8e011ec8bdd0357c2b773c0026615 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q30.unique_fall_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q30.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q32: SHA256 9a326a5acc684244069cd8bc4e5d6f7554c9d598233a9bed1c728caf8c6a145d | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q32.mass_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q32.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q33: SHA256 54f7d44304ffdd38677a390d2975cedc0f57628e8d3fe08f7c30fe5bafc1d9ad | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q33.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q33.diagram_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q35: SHA256 488d22009040838863fb651b25b5a5d0be67b24adeb81d7d28b8afb97a45e181 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q35.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q35.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q37: SHA256 a53dbea69aded710bf3e54176e6b2abc8a95e1c1eaf89081d76a9d5c51008585 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q37.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q37.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q38: SHA256 50903c55df73a5bbe576eaf792b90e948f01c2d424992db88e63a6463c82c43b | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q38.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q38.energy_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q30Erratum: SHA256 90f2c4f6fd726873b18cdcdb548966c86273ab68976188e2cf5cc7100f0366de | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q30Erratum.printed_time_not_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q30Erratum.sound_time_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2021Q46Erratum: SHA256 a1814f17d2ede49136d41d420c7441ff1d9bf21a8aec2dde0bc3883d6ddd8ab7 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.PB2021Q46Erratum.intended_temperature_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PB2021Q46Erratum.exact_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== AvramiECTFEHalfTime: SHA256 ce4b6740517e382c68f31b05c1472e1c5597bdecc145a833497fbdcf35e44ecc | STRICT EXIT=0 | 3 audits ===
+'PhysicsBatch07.AvramiECTFEHalfTime.strict_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.AvramiECTFEHalfTime.log_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.AvramiECTFEHalfTime.half_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== WLFShiftInverse: SHA256 18e4d4078e30ddb12779d1f971cfa8f4e51b776e1a822d49da338d627a093054 | STRICT EXIT=0 | 4 audits ===
+'PhysicsBatch07.WLFShiftInverse.zero_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.WLFShiftInverse.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.WLFShiftInverse.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.WLFShiftInverse.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PelegLentilHalfUptake: SHA256 f8a28d97a85fab3a9b8fa10a3b16b74a82f283980b10ca3c34cbd1fd02320349 | STRICT EXIT=0 | 3 audits ===
+'PhysicsBatch07.PelegLentilHalfUptake.saturation_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PelegLentilHalfUptake.monotone_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.PelegLentilHalfUptake.half_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== BruggemanAlNThermal: SHA256 40568233270808b365c4cca6a95e7cb00229b19b81413bbdd74b8f31c67c900c | STRICT EXIT=0 | 3 audits ===
+'PhysicsBatch07.BruggemanAlNThermal.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.BruggemanAlNThermal.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.BruggemanAlNThermal.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== CrossHydrogelShear: SHA256 0185a832f17d7ce1acba136a7dc09375c46b43ce2f9ffb917fa4d3dc1f3cf004 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.CrossHydrogelShear.endpoints_and_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.CrossHydrogelShear.strict_shear_thinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ArchieAquiferRatio: SHA256 89f5f096cbb3b184100d7233716584837cacef04ddd09f19b38ba656c21cbbd0 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.ArchieAquiferRatio.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.ArchieAquiferRatio.saturated_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== GreenAmptInfiltration: SHA256 e05065dd5eabbedce2ccf715adb0b76174d05bdb2a8e31f81daa8209136722e1 | STRICT EXIT=0 | 3 audits ===
+'PhysicsBatch07.GreenAmptInfiltration.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.GreenAmptInfiltration.unique_infiltration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.GreenAmptInfiltration.time_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SipsHydrogelOdds: SHA256 da15c533ccf56fda22e3bb9dd7e58fc877ba6a589b35c19b784dbfbd1bb604c9 | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.SipsHydrogelOdds.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.SipsHydrogelOdds.odds_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== TaucPolymerBandgap: SHA256 f7cfa36b57f692e7a839787eed1bd6c2a42b8eeb4d49780ff99308c298779ccc | STRICT EXIT=0 | 2 audits ===
+'PhysicsBatch07.TaucPolymerBandgap.recover_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.TaucPolymerBandgap.squared_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SellmeierSpectrometerBranch: SHA256 a44b4c998251600dc0cef1fae8ccc1fa691970029ee860b42e11b89da9bb810c | STRICT EXIT=0 | 3 audits ===
+'PhysicsBatch07.SellmeierSpectrometerBranch.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch07.SellmeierSpectrometerBranch.decreasing_same_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsBatch07.SellmeierSpectrometerBranch.full_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Integrated exact cumulative verification: taskset -c 6-8 lake build with LEAN_NUM_THREADS=2, same pinned Lean and Mathlib dependencies. EXIT=0; 2960 jobs; Build completed successfully. All 137 PhysicsPilot source module .olean outputs plus aggregate PhysicsPilot.olean present. No error/warning/sorryAx in integrated output. Prior 115 Lean source bytes matched exact published B06 archive. Catalog 124 main +13 standalone corrections; topic index 137 and both checks pass. Exact source-manifest digest for 22 new modules (sorted sha256sum *.lean | sha256sum): 03ed90e2ce39abf444ec9301a71285037f0d76207fad517333144b4ea4bdd4dc.

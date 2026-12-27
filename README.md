@@ -56,6 +56,10 @@ This project encodes source-specific physics exercises in Lean 4 and checks the 
 
 [20 additional independently sourced model deductions](Batch06/README.md) (10 contest and 10 journal studies), with two separate source-local correction companions. Cumulative 104 main models +11 standalone correction companions (115 Lean source files). The earlier linked correction note remains.
 
+## Batch 07 / 第七批
+
+[20 source-specific model deductions](Batch07/README.md) (10 contest and 10 journal equations), with 2 separate correction companions. Cumulative 124 main models and 13 independently counted correction companions (137 Lean source files). Prior linked observations persist; no empirical validation or global priority claimed.
+
 ## Verification / 复验
 
 Lean 4.19.0 (compiler commit 6caaee842e94) and Mathlib pinned at c44e0c8ee63ca166450922a373c7409c5d26b00b. All individual files were compiled with warnings treated as errors. The full project was successfully built; only standard Lean logical axioms appear in the actual audits. No `sorry`, `admit`, added global axiom or `native_decide`.
@@ -66,7 +70,7 @@ lake build
 bash check.sh
 ```
 
-- [Actual verification logs and file checksums](VERIFICATION.txt) · [Batch 02](Batch02/VERIFICATION.txt) · [Batch 03](Batch03/VERIFICATION.txt) · [Batch 04](Batch04/VERIFICATION.txt) · [Batch 05](Batch05/VERIFICATION.txt) · [Batch 06](Batch06/VERIFICATION.txt)
+- [Actual verification logs and file checksums](VERIFICATION.txt) · [Batch 02](Batch02/VERIFICATION.txt) · [Batch 03](Batch03/VERIFICATION.txt) · [Batch 04](Batch04/VERIFICATION.txt) · [Batch 05](Batch05/VERIFICATION.txt) · [Batch 06](Batch06/VERIFICATION.txt) · [Batch 07](Batch07/VERIFICATION.txt)
 - [Bounded prior-art screening](PRIOR_ART.md)
 - [Machine-readable screening counts](PRIOR_SCREEN.txt)
 - [Independent lightweight review](LIGHT_REVIEW.md)

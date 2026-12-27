@@ -1,0 +1,35 @@
+Canonical Workbook+Plus: 140214 entries/files
+
+ProofNet-509ad79710ed4f46ff5c282ed5640c1aa9ac3f30: 226 entries/files
+
+compfiles-3bea83daec5469bae39cb4db5e2b2143347548c2: 686 entries/files
+PelegLentilHalfUptake | 1 | Compfiles/Imo2025P3.lean
+
+miniF2F-lean4-5746b7d6c47855ce1294bed87329618ff7f1bc31: 494 entries/files
+
+englib: 5013 entries/files
+CrossHydrogelShear | 6 | docs/fields/fluid-thermal.md | Englib/FluidThermal/Fluid/PowerLaw.lean | Englib/Cert/Environmental/RecyclingCap.lean | examples/certificates/invalid_mealy_crossing_bug.json | examples/certificates/valid_mealy_crossing_fault_conforms.json | examples/certificates/valid_mealy_crossing_generated.json
+PB2021Q46Erratum | 17 | Englib/Core/Water/Defs.lean | examples/certificates/invalid_invariant_ellipsoid_payload_too_heavy.json | examples/certificates/valid_tri_angle_torsion_corner.json | examples/certificates/valid_elastic_cantilever.json | examples/certificates/invalid_tri_angle_torsion_coarse_corner_five.json | examples/certificates/invalid_trajectory_suspension_tight.json | examples/certificates/invalid_tri_angle_torsion_zz_ten_percent.json | examples/certificates/valid_tri_angle_torsion_zz.json | examples/certificates/valid_response_time_motor.json | examples/certificates/invalid_relu_equivalence_batch_norm_changed.json | examples/certificates/invalid_elastic_cantilever_half.json | examples/certificates/valid_trajectory_suspension.json | examples/certificates/valid_elastic_zz_plate_25mm.json | examples/certificates/invalid_response_time_motor_other_gain.json | examples/certificates/valid_relu_equivalence_batch_norm_fused.json | examples/certificates/invalid_response_time_motor_slower_task.json | examples/certificates/valid_invariant_ellipsoid_cart_payload.json
+PB2021Q07 | 2 | examples/certificates/valid_radio_geostationary.json | examples/certificates/invalid_radio_geostationary_fast.json
+
+formal-science: 143 entries/files
+
+lean4phys: 36 entries/files
+
+physlib: 2075 entries/files
+PB2021Q33 | 2 | Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean | Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/PhysicalSpace.lean
+CrossHydrogelShear | 1 | PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean
+
+quantumlean: 68 entries/files
+CrossHydrogelShear | 1 | QuantumLean/BenchmarkData/QML/qml_100_problems.json
+PB2021Q46Erratum | 1 | QuantumLean/BenchmarkData/Chemistry/qm7_problems.json
+
+Historical math verified+pending: 1340 entries/files
+CrossHydrogelShear | 2 | LeanMathProofs/Batch11/SequentialEffectAlgebra.lean | CATALOG.csv
+
+Pinned Mathlib: 6310 entries/files
+
+Historical physics B06: 117 entries/files
+CrossHydrogelShear | 1 | PhysicsPilot/Batch05/HamiltonCrosserConductivity.lean
+
+Record units: canonical JSON entries; other counts are eligible files. Current Mathlib count from corrected follow-up scan, no matching fingerprint. All matched paths checked; source snippets not redistributed.
