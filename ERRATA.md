@@ -32,3 +32,13 @@ Correction of local published explanation, not answer key letter E, not new coun
 ### Anjos–Oliveira–Azevedo, author preprint arXiv:2409.00229v1, p.4
 
 The preprint wording says the positive reciprocal-resistance Fibonacci sequence tends to zero, although its next line and reciprocal relationship imply the opposite. Under positive initial values, the [checked module](PhysicsPilot/Batch02/AnjosFibonacciNetworkDuality.lean) proves growth at least linear and divergence to positive infinity, consistent with the stated positive recurrence. This addresses the arXiv v1 text as inspected, not the final journal edition and not a claim about full infinite networks. This note links an already counted main module and is not counted twice.
+
+
+## Batch03 — two locally checked correction companions
+
+# Two scoped AAPT 2026 corrections (not counted as new main modules)
+
+- Q31, [official solution p2](https://aapt.org/Programs/PhysicsBowl/upload/2026-Answers-solutions.pdf#page=2): correctly identifies the submerged fraction halves. In the newly equilibrated floating block, actual buoyant force is unchanged, equal to mg; the printed explanation says it doubles, which would hold only if submerged volume were held fixed. PB2026Q31Erratum verifies equilibrium, half volume and ratio. No assertion that official answer B is wrong.
+- Q49, [official solution p3](https://aapt.org/Programs/PhysicsBowl/upload/2026-Answers-solutions.pdf#page=3): the official solutions explicitly acknowledge the sign switch in option C. PB2026Q49Erratum independently verifies P1−P2=ρv1²((A1/A2)²−1)/2 positive for narrowing with positive flux. This is not a newly discovered source error. These are conditioned mathematical deductions, not experimental validation.
+
+[Q31 Lean](PhysicsPilot/Batch03/PB2026Q31Erratum.lean) · [Q49 Lean](PhysicsPilot/Batch03/PB2026Q49Erratum.lean).

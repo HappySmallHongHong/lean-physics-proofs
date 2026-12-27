@@ -27,6 +27,10 @@ This project encodes source-specific physics exercises in Lean 4 and checks the 
 
 新的维护资料：[贡献规范](CONTRIBUTING.md)、[发布与恢复清单](RELEASE_CHECKLIST.md)、总清单一致性检查 `python3 check_catalog.py`，快速查重 `python3 search_catalog.py <term>`。
 
+## Batch 03 / 第三批
+
+[20 more source-specific models and 2 separate correction companions](Batch03/README.md) with independent light review, strict Lean checking, bounded public-source screening and model-scope notes. Cumulative: 44 main modules, 5 standalone correction companions, and 1 separately linked note (49 actual Lean files).
+
 ## Verification / 复验
 
 Lean 4.19.0 (compiler commit 6caaee842e94) and Mathlib pinned at c44e0c8ee63ca166450922a373c7409c5d26b00b. All individual files were compiled with warnings treated as errors. The full project was successfully built; only standard Lean logical axioms appear in the actual audits. No `sorry`, `admit`, added global axiom or `native_decide`.
@@ -37,7 +41,7 @@ lake build
 bash check.sh
 ```
 
-- [Actual verification logs and file checksums](VERIFICATION.txt)
+- [Actual verification logs and file checksums](VERIFICATION.txt) · [Batch 02](Batch02/VERIFICATION.txt) · [Batch 03](Batch03/VERIFICATION.txt)
 - [Bounded prior-art screening](PRIOR_ART.md)
 - [Machine-readable screening counts](PRIOR_SCREEN.txt)
 - [Independent lightweight review](LIGHT_REVIEW.md)
