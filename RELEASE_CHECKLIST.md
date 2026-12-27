@@ -39,3 +39,5 @@ Batch06 checklist addition: audit every named substantive theorem with explicit 
 Batch07: require physical domain and equation-specific conventions (e.g. logarithm base, actual bracket exponent, branch poles), identify related stronger or supporting public Lean lemmas, and distinguish exact numeric proof from rounded multiple-choice answers. Source-local typos and linked explanation clarifications are separately labeled.
 
 Batch08: visually check dimensions and diagrams, link minor source-local observations without double counting, and distinguish public generic model relations from the specific certified numerical enclosure.
+
+Batch09: a direct earlier overlap found during independent review is excluded before final lock; reverify replacement, aggregate, catalog, topic index, source correspondence and full project. Keep excluded draft separate from accepted counts and public tree.

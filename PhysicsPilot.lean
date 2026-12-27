@@ -157,3 +157,24 @@ import PhysicsPilot.Batch08.PB2019Q40
 import PhysicsPilot.Batch08.PhotoCompensationNonrect
 import PhysicsPilot.Batch08.PriestleyTaylorEnergy
 import PhysicsPilot.Batch08.WilliamsonHallHydroxyapatite
+
+import PhysicsPilot.Batch09.AntoinePatilSaline
+import PhysicsPilot.Batch09.ArrheniusBananaDrying
+import PhysicsPilot.Batch09.CIEYogurtIndices
+import PhysicsPilot.Batch09.EotvosWaterSurface
+import PhysicsPilot.Batch09.FloryFoxPVP
+import PhysicsPilot.Batch09.HollomonAl319
+import PhysicsPilot.Batch09.KriegerMooneyStarch
+import PhysicsPilot.Batch09.UrbachZnOReflectanceSlope
+import PhysicsPilot.Batch09.OwensWendtFiberSurface
+import PhysicsPilot.Batch09.PB2018Q12
+import PhysicsPilot.Batch09.PB2018Q14
+import PhysicsPilot.Batch09.PB2018Q17
+import PhysicsPilot.Batch09.PB2018Q20
+import PhysicsPilot.Batch09.PB2018Q28
+import PhysicsPilot.Batch09.PB2018Q29
+import PhysicsPilot.Batch09.PB2018Q35
+import PhysicsPilot.Batch09.PB2018Q36
+import PhysicsPilot.Batch09.PB2018Q41
+import PhysicsPilot.Batch09.PB2018Q42
+import PhysicsPilot.Batch09.VFTGlassShift
