@@ -9,6 +9,8 @@ on:
       - 'lakefile.toml'
       - 'lake-manifest.json'
       - 'check.sh'
+      - 'check_catalog.py'
+      - 'CATALOG.csv'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
 permissions:
