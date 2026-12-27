@@ -47,3 +47,8 @@ The preprint wording says the positive reciprocal-resistance Fibonacci sequence 
 
 - [PB2024Q37Erratum](PhysicsPilot/Batch04/PB2024Q37Erratum.lean) — v²=TLs²/m, v=s√(TL/m), v<√(TLs/m) for 0<s<1; [primary source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=8) and [precise source account](Batch04/PRIOR_ART.md).
 - [MathurThermalSlopeErratum](PhysicsPilot/Batch04/MathurThermalSlopeErratum.lean) — After correct Eq.(9) the published prose calls slope τ; actual slope is −1/τ, never equals positive τ; proof and τ=2 counterexample. Not counted.; [primary source](https://strathprints.strath.ac.uk/55367/1/Mathur_Glesk_Buis_IETHTL2016_thermal_time_constant_optimizing_the_skin_temperature_predictive_modelling.pdf#page=3) and [precise source account](Batch04/PRIOR_ART.md).
+
+## Batch 05 independently checked corrections
+
+- [PB2023Q33Erratum](PhysicsPilot/Batch05/PB2023Q33Erratum.lean) — Printed baseline digits 104 kW differ from official solution interpretation 10⁴ kW. Derived percentages 0.02184% and 2.1% in the same ideal model; see [local source account](Batch05/PRIOR_ART.md).
+- [GABPolynomialErratum](PhysicsPilot/Batch05/GABPolynomialErratum.lean) — Foods 13:197 p.9 Eq. (17) and subsequent recovery equations do not follow from Eq. (16). Exact correction and two counterexamples; see [local source account](Batch05/PRIOR_ART.md). No claim about empirical fit or author intent.

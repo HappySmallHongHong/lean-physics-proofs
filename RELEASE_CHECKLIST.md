@@ -10,7 +10,7 @@ The committed source files and their checked digests are the source of truth; ba
 | Integrate | Aggregate import covers every accepted module; `lake build` succeeds with pinned toolchain and manifest |
 | Index | Update batch README, source/screen/exclusion records, verification log, independent review, main catalogue, and separate errata |
 | Validate catalogue | `python3 check_catalog.py`; reconcile category totals and qualifying count |
-| Publish | Commit exact reviewed bytes to the public repository; compare downloaded commit archive against local intended files |
+| Publish | Commit exact reviewed bytes on a dedicated integration branch; compare downloaded branch archive against local intended files before opening/merging a pull request to main; never push a partial catalogue to main |
 | Verify remote | Check GitHub Actions for that exact commit; record success or pending/failure accurately |
 | Back up | Keep full source archive, SHA-256 and release commit identifier locally; exclude build caches, raw source PDFs, private materials and credentials |
 | Continue | Use published checked baseline and the catalogue to select the next batch; distinguish incomplete drafts and reserves from accepted modules |
