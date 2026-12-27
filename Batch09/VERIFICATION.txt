@@ -1,0 +1,70 @@
+Batch09 actual per-file execution: Lean4.19.0 commit6caaee842e94; Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b. Command lake env lean -DwarningAsError=true FILE. Strict exit 0; standard axioms or none only.
+
+=== PB2018Q12: SHA256 488492abf651aa5b8a6cb6182a4d245f0d9f5521fa20b2d73c021e3f97ce544e | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q12.circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q14: SHA256 ef6e54c280292f85651f84cf6604c375134e672667fbfcb67aafa662b758c502 | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q14.race' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q17: SHA256 8fdfa009bd2571fd420f93f400561b6af736db753f0f8016c519ad3dafd946db | STRICT EXIT=0 | 2 audits ===
+'PhysicsPilot.Batch09.PB2018Q17.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Batch09.PB2018Q17.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q20: SHA256 5aa02577459970debd8ad89c3a6e98b06eb93e2916b24f84032839af4cf015ad | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q20.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q28: SHA256 220ea596bc39ca34a9c855b0103924adf2b5cb6134d60b53b15aa7a9bc635b3f | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q28.relative_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q29: SHA256 6aa328521c8d49ea7b0f01d34d7404845517b10e0febab8fb16e072bd1d2319c | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q29.focal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q35: SHA256 9bc547c5db5d92d3a258dacb4cfd388cbe08fccf167817d29c0ee3ebad78e368 | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q35.emf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q36: SHA256 5721382e884e4cdbfe5b7705ebd9d69e356111243f9dcb8add7a2a0007ca43ef | STRICT EXIT=0 | 2 audits ===
+'PhysicsPilot.Batch09.PB2018Q36.period_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Batch09.PB2018Q36.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q41: SHA256 ed0d7d6c5c42ffc2fab81b059c7a2324f229bdf3efc0dbebf4c942ca788395d1 | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q41.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2018Q42: SHA256 ef760c847ed482e20e8f1fcf3541d322c5bdc04595466090ba6423df2014d91c | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.PB2018Q42.heat_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== OwensWendtFiberSurface: SHA256 7671aee6dcdb237ccdae7344f03c05e566be483f5b9f1a363cbaa20759d8ec45 | STRICT EXIT=0 | 2 audits ===
+'PhysicsPilot.Batch09.OwensWendtFiberSurface.distinct_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Batch09.OwensWendtFiberSurface.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== UrbachZnOReflectanceSlope: SHA256 86a1877f052d5cee4447990632ef495bfe20a7e02e9609599662926c3002ce8c | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.UrbachZnOReflectanceSlope.tail_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FloryFoxPVP: SHA256 ee68d9ca2ca4e78ef21ed003919a3f823007fc212745260d195c0140fe7be085 | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.FloryFoxPVP.gap_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== KriegerMooneyStarch: SHA256 0f1da3b8d452274a16bf869a098eebb780a44eb1b89c04dd3d621f567c807eee | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.KriegerMooneyStarch.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== AntoinePatilSaline: SHA256 87a58cd618e86a90b0a4bd904a0320376e41642e7919dfd3219cacb9a804221a | STRICT EXIT=0 | 2 audits ===
+'PhysicsPilot.Batch09.AntoinePatilSaline.antoine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Batch09.AntoinePatilSaline.patil_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== HollomonAl319: SHA256 a53423c531a26cdf54bfa9b492e57c536f7948a4238bb39111f830217d84f516 | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.HollomonAl319.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ArrheniusBananaDrying: SHA256 229cdd0a94ed61d2b9ee731d5c1e82c0cd11e40f8754cf69f8126760c3d6bd3f | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.ArrheniusBananaDrying.two_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== EotvosWaterSurface: SHA256 8e5bb576587fa704fc07bb267b6a3945800755d2892b7f2d11557d40fab5441a | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.EotvosWaterSurface.temperature_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== VFTGlassShift: SHA256 473c5c0b2d525227129af1ee8001c37a1f0fead77ecd76754c969fe8918a3386 | STRICT EXIT=0 | 2 audits ===
+'PhysicsPilot.Batch09.VFTGlassShift.parameter_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Batch09.VFTGlassShift.approximation_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== CIEYogurtIndices: SHA256 8594fc3e5f01635bafea61dc3d72e46d2af62cfd61d14a3ca23a9a6d36985db3 | STRICT EXIT=0 | 1 audits ===
+'PhysicsPilot.Batch09.CIEYogurtIndices.compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Total exact audited theorem statements: 25
+
+Second strict invocation on every final exact source: EXIT=0 for all 20, byte-identical logs, standard axioms only. Initial cumulative build started before independent screen excluded draft and appropriately failed on removed source. Final revised cumulative actual lake build EXIT=0, 3000 jobs, 177 source oleans plus aggregate, no errors/warnings/sorryAx. Integrated final log SHA256 f92d81b673431136d9b6b318e068a2ed41faeac5b0589eea30695ac51c1db63f. Final output: Build completed successfully.

@@ -1,0 +1,144 @@
+ProofNet 226 eligible files
+compfiles 686 eligible files
+englib 5013 eligible files
+PB2018Q12 Englib/Electronics/ESeries/Defs.lean
+PB2018Q28 examples/certificates/valid_tri_angle_torsion_corner.json
+PB2018Q28 examples/certificates/valid_elastic_cantilever.json
+PB2018Q12 examples/certificates/valid_brick_source_block_refined.json
+PB2018Q28 examples/certificates/valid_brick_source_block_refined.json
+PB2018Q42 examples/certificates/valid_relu_float_bounds_e4m3_out.json
+PB2018Q12 examples/certificates/valid_tri_angle_torsion_coarse.json
+PB2018Q28 examples/certificates/valid_tri_angle_torsion_coarse.json
+PB2018Q42 examples/certificates/invalid_elastic_block_half.json
+PB2018Q12 examples/certificates/invalid_tri_angle_torsion_coarse_corner_five.json
+PB2018Q28 examples/certificates/invalid_tri_angle_torsion_coarse_corner_five.json
+PB2018Q42 examples/certificates/valid_quantized_net_gap_int8.json
+PB2018Q12 examples/certificates/valid_logic_arithmetic_fast_multiplier.json
+PB2018Q12 examples/certificates/invalid_elastic_zz_plate_narrow.json
+PB2018Q28 examples/certificates/invalid_elastic_zz_plate_narrow.json
+PB2018Q12 examples/certificates/valid_elastic_zz_plate_50mm.json
+PB2018Q28 examples/certificates/valid_elastic_zz_plate_50mm.json
+PB2018Q42 examples/certificates/valid_mode_residuals_cantilever.json
+PB2018Q12 examples/certificates/invalid_logic_arithmetic_fast_multiplier_wrong_adder.json
+PB2018Q12 examples/certificates/invalid_small_gain_low_claim.json
+PB2018Q12 examples/certificates/invalid_space_frame_support.json
+PB2018Q12 examples/certificates/invalid_tri_angle_torsion_zz_ten_percent.json
+PB2018Q28 examples/certificates/invalid_tri_angle_torsion_zz_ten_percent.json
+PB2018Q12 examples/certificates/valid_small_gain_lag_02.json
+PB2018Q42 examples/certificates/invalid_relu_float_bounds_tensor_core_tight.json
+PB2018Q12 examples/certificates/valid_space_frame_fixed.json
+PB2018Q42 examples/certificates/valid_relu_float_bounds_binary16.json
+PB2018Q42 examples/certificates/valid_relu_float_bounds_tensor_core.json
+PB2018Q12 examples/certificates/invalid_space_frame_bound.json
+PB2018Q12 examples/certificates/invalid_space_frame_orient.json
+PB2018Q28 examples/certificates/valid_cohort_convergence_profile.json
+PB2018Q12 examples/certificates/valid_tri_angle_torsion_zz.json
+PB2018Q28 examples/certificates/valid_tri_angle_torsion_zz.json
+PB2018Q42 examples/certificates/invalid_quantized_net_gap_int8_tight.json
+PB2018Q28 examples/certificates/valid_brick_source_block_coarse.json
+PB2018Q42 examples/certificates/valid_brick_source_block_coarse.json
+PB2018Q42 examples/certificates/valid_elastic_block.json
+PB2018Q42 examples/certificates/valid_plate_error_reflector_average.json
+PB2018Q28 examples/certificates/invalid_cardiac_bath_convergence_cells.json
+PB2018Q28 examples/certificates/valid_tri_angle_torsion_fine.json
+PB2018Q28 examples/certificates/invalid_elastic_cantilever_half.json
+PB2018Q42 examples/certificates/invalid_relu_float_bounds_binary16_exact.json
+PB2018Q12 examples/certificates/valid_elastic_zz_plate_25mm.json
+PB2018Q42 examples/certificates/valid_elastic_zz_plate_25mm.json
+PB2018Q12 examples/certificates/invalid_space_frame_moment.json
+PB2018Q28 examples/certificates/valid_cardiac_bath_convergence_shifted.json
+PB2018Q42 examples/certificates/invalid_plate_error_reflector_average_narrow.json
+PB2018Q12 examples/certificates/invalid_tri_angle_torsion_coarse_twenty_percent.json
+PB2018Q28 examples/certificates/invalid_tri_angle_torsion_coarse_twenty_percent.json
+PB2018Q42 examples/certificates/invalid_relu_float_bounds_e4m3_sums.json
+PB2018Q12 examples/certificates/invalid_small_gain_shapes.json
+PB2018Q12 examples/certificates/invalid_small_gain_unit_error.json
+PB2018Q12 examples/certificates/valid_space_frame_from_forces.json
+PB2018Q42 examples/certificates/valid_relu_float_bounds_binary32.json
+PB2018Q12 examples/certificates/valid_small_gain_lag_08.json
+PB2018Q42 examples/certificates/invalid_relu_float_bounds_binary16_overflow.json
+PB2018Q12 examples/certificates/invalid_space_frame_weak_beams.json
+PB2018Q28 examples/certificates/valid_plate_rod_channel.json
+PB2018Q42 examples/certificates/valid_plate_rod_channel.json
+PB2018Q28 examples/certificates/invalid_plate_rod_channel_ignores_rod.json
+PB2018Q42 examples/certificates/invalid_plate_rod_channel_ignores_rod.json
+PB2018Q28 examples/certificates/invalid_brick_source_block_coarse_ten_percent.json
+PB2018Q42 examples/certificates/invalid_brick_source_block_coarse_ten_percent.json
+formal-science 143 eligible files
+PB2018Q12 data/FormalPhysics.json
+lean4phys 36 eligible files
+PB2018Q12 LeanPhysBench/LeanPhysBench_v0.json
+PB2018Q14 LeanPhysBench/LeanPhysBench_v0.json
+PB2018Q36 LeanPhysBench/LeanPhysBench_v0.json
+lean_workbook.json 1 eligible files
+Workbook entries: 140214 SHA256: 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c
+PB2018Q12 Workbook records 8 [14142, 14403, 41768, 70023, 91136, 115705, 120572, 126734]
+PB2018Q42 Workbook records 1 [77603]
+miniF2F 494 eligible files
+physlib 2075 eligible files
+CIEYogurtIndices Physlib/CondensedMatter/Crystal/Symmetry/Species.lean
+CIEYogurtIndices Physlib/Relativity/Tensors/Conjugation/Basic.lean
+CIEYogurtIndices scripts/github/autolabel.lean
+CIEYogurtIndices PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean
+CIEYogurtIndices PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean
+CIEYogurtIndices PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean
+quantumlean 68 eligible files
+CIEYogurtIndices QuantumLean/BenchmarkData/Physics/mitocw_5.73.json
+CIEYogurtIndices QuantumLean/BenchmarkData/QML/qml_100_problems.json
+PB2018Q12 QuantumLean/BenchmarkData/Chemistry/qm7_problems.json
+PB2018Q42 QuantumLean/BenchmarkData/Chemistry/qm7_problems.json
+PB2018Q12 QuantumLean/BenchmarkData/Chemistry/mitocw_5.61.json
+Pinned Mathlib 6310 eligible files
+Historical physics B08 211 eligible files
+OwensWendtFiberSurface PhysicsPilot.lean
+KubelkaMunkZnOReflectance PhysicsPilot.lean
+FloryFoxPVP PhysicsPilot.lean
+KriegerMooneyStarch PhysicsPilot.lean
+HollomonAl319 PhysicsPilot.lean
+ArrheniusBananaDrying PhysicsPilot.lean
+EotvosWaterSurface PhysicsPilot.lean
+PB2018Q20 CATALOG.csv
+PB2018Q41 CATALOG.csv
+KubelkaMunkZnOReflectance CATALOG.csv
+PB2018Q12 Batch04/PRIOR_ART.md
+PB2018Q41 Batch04/PRIOR_ART.md
+PB2018Q41 Batch03/LIGHT_REVIEW.md
+PB2018Q20 Batch03/CONTEST_SOURCES.md
+PB2018Q41 Batch03/CONTEST_SOURCES.md
+KubelkaMunkZnOReflectance Topics/TOPICS.csv
+KubelkaMunkZnOReflectance Topics/assignments.csv
+PB2018Q20 Topics/README.md
+PB2018Q41 Topics/README.md
+KubelkaMunkZnOReflectance Topics/README.md
+KubelkaMunkZnOReflectance Batch06/LIGHT_REVIEW.md
+KubelkaMunkZnOReflectance Batch06/SCREEN_RESULTS.txt
+KubelkaMunkZnOReflectance Batch06/SCREEN_PATTERNS.txt
+KubelkaMunkZnOReflectance Batch06/PRIOR_ART.md
+KubelkaMunkZnOReflectance Batch06/README.md
+KubelkaMunkZnOReflectance Batch06/VERIFICATION.txt
+PB2018Q41 PhysicsPilot/Batch03/PB2025Q12.lean
+KubelkaMunkZnOReflectance PhysicsPilot/Batch06/KubelkaMunkPigmentReflectance.lean
+Historical mathematics 1681 eligible files
+PB2018Q12 CATALOG.csv
+PB2018Q12 Batch10/analysis-sources.md
+PB2018Q12 LeanMathProofs/Batch21/Liu2014SixPolynomialSigns.lean
+
+Replacement-specific Urbach screen; previous KubelkaMunkZnOReflectance hits apply to excluded draft.
+ProofNet 226 eligible files
+compfiles 686 eligible files
+englib 5013 eligible files
+formal-science 143 eligible files
+lean4phys 36 eligible files
+lean_workbook.json 1 eligible files
+Workbook Urbach matches []
+miniF2F 494 eligible files
+physlib 2075 eligible files
+quantumlean 68 eligible files
+Pinned Mathlib 6310 eligible files
+Historical physics B08 211 eligible files
+UrbachZnOReflectanceSlope PhysicsPilot.lean
+UrbachZnOReflectanceSlope CATALOG.csv
+UrbachZnOReflectanceSlope Topics/TOPICS.csv
+UrbachZnOReflectanceSlope Topics/assignments.csv
+UrbachZnOReflectanceSlope Topics/README.md
+Historical mathematics 1681 eligible files
