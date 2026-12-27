@@ -1,13 +1,13 @@
 # 物理学科分类 / Browse physics
 
-64 main models; 7 separate correction companions. All verify exact conditional deductions under stated idealized hypotheses, not empirical physical laws. Source paths and hashes stay unchanged. [Full CATALOG](../CATALOG.csv) · [Errata](../ERRATA.md).
+84 main models; 9 separate correction companions. All verify exact conditional deductions under stated idealized hypotheses, not empirical physical laws. Source paths and hashes stay unchanged. [Full CATALOG](../CATALOG.csv) · [Errata](../ERRATA.md).
 
-- [力学与流体 / Mechanics & fluids](#mechanics-fluids) — 25 files
-- [振动与波动 / Oscillations & waves](#waves) — 5 files
-- [热学、热力学与传热 / Thermodynamics & heat transfer](#thermodynamics) — 17 files
-- [电磁学与电路 / Electromagnetism & circuits](#electromagnetism) — 11 files
-- [光学与成像 / Optics & imaging](#optics-imaging) — 7 files
-- [测量、误差与数学模型 / Measurement & model uncertainty](#measurement) — 6 files
+- [力学与流体 / Mechanics & fluids](#mechanics-fluids) — 30 files
+- [振动与波动 / Oscillations & waves](#waves) — 7 files
+- [热学、热力学与传热 / Thermodynamics & heat transfer](#thermodynamics) — 22 files
+- [电磁学与电路 / Electromagnetism & circuits](#electromagnetism) — 13 files
+- [光学与成像 / Optics & imaging](#optics-imaging) — 9 files
+- [测量、误差与数学模型 / Measurement & model uncertainty](#measurement) — 12 files
 
 <a id="mechanics-fluids"></a>
 
@@ -36,6 +36,11 @@
 | [PB2024Q33](../PhysicsPilot/Batch04/PB2024Q33.lean) | 竞赛 / Contest | Batch 04 | v²=9398 and 96.85<v<96.95 | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=7) |
 | [PB2024Q38](../PhysicsPilot/Batch04/PB2024Q38.lean) | 竞赛 / Contest | Batch 04 | d₂/d₁=4/5 | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=8) |
 | [ThickWallCompliantFlow](../PhysicsPilot/Batch04/ThickWallCompliantFlow.lean) | 期刊 / Journal | Batch 04 | Eq.(4.5) quartic model strictly increasing in positive pressure; rigid limit and positive compliant flow gain; reduced pressure at fixed flow. | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6894534/) |
+| [MFIUFCakeFiltration](../PhysicsPilot/Batch05/MFIUFCakeFiltration.lean) | 期刊 / Journal | Batch 05 | Eqs. (1)–(6): recover cake-phase fouling index from pressure slope; normalized formula and concentration identifiability at fixed properties. | [Source](https://www.mdpi.com/2077-0375/13/5/535) |
+| [PB2023Q18](../PhysicsPilot/Batch05/PB2023Q18.lean) | 竞赛 / Contest | Batch 05 | Unique ideal air time1s, entry speed10, water time4s, depth40m | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=5) |
+| [PB2023Q20](../PhysicsPilot/Batch05/PB2023Q20.lean) | 竞赛 / Contest | Batch 05 | Exact trig components from diagram; 9.54<a<9.64, nearest9.59m/s² | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=5) |
+| [PB2023Q27](../PhysicsPilot/Batch05/PB2023Q27.lean) | 竞赛 / Contest | Batch 05 | T=10m(3c-1), all c in ⟦1/2,1⟧ satisfy T≤20 iff m≤1, witness | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=6) |
+| [PB2023Q31](../PhysicsPilot/Batch05/PB2023Q31.lean) | 竞赛 / Contest | Batch 05 | v²=(k−1)gr, source v²=150 and 12.2<v<12.3, nearest12.3 | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=6) |
 | [PB2025Q28Erratum](../PhysicsPilot/PB2025Q28Erratum.lean) | 独立勘误 / Correction | Batch 01 | 50% submerged unchanged; buoyant force increases by 10%. | [Source](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=7) |
 | [PB2026Q31Erratum](../PhysicsPilot/Batch03/PB2026Q31Erratum.lean) | 独立勘误 / Correction | Batch 03 | At new floating equilibrium buoyant force equals mg and is unchanged; submerged volume halves. Correct option B unchanged. | [Source](https://aapt.org/Programs/PhysicsBowl/upload/2026-Answers-solutions.pdf#page=2) |
 | [PB2026Q49Erratum](../PhysicsPilot/Batch03/PB2026Q49Erratum.lean) | 独立勘误 / Correction | Batch 03 | Sign of pressure difference in ideal narrowing positive-flux flow; official solution already acknowledges the sign error; not a novel correction. | [Source](https://aapt.org/Programs/PhysicsBowl/upload/2026-Answers-solutions.pdf#page=3) |
@@ -52,6 +57,8 @@
 | [PB2025Q50](../PhysicsPilot/Batch02/PB2025Q50.lean) | 竞赛 / Contest | Batch 02 | Stationary water-air interface, monochromatic sound with fixed boundary phase offset (cycles). t=0,1 yield equal frequencies; from v=fλ and empirical ordinary-water speed>air speed conclude λwater>λair (B). Solution example 1481 and 340 m/s, verify w… | [Source](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=12) |
 | [PB2026Q44](../PhysicsPilot/Batch03/PB2026Q44.lean) | 竞赛 / Contest | Batch 03 | Ideal spring and small-angle pendulum same Earth period; given g Earth10 and Moon1.6, lunar pendulum period factor5/2 and fewer cycles/min, C&D. | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-2026.pdf#page=10) |
 | [PB2024Q18](../PhysicsPilot/Batch04/PB2024Q18.lean) | 竞赛 / Contest | Batch 04 | Unique listed mode 1080 Hz | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=5) |
+| [PB2023Q26](../PhysicsPilot/Batch05/PB2023Q26.lean) | 竞赛 / Contest | Batch 05 | Attained maximum 2πfA, source 137.5<vmax<138.5 m/s | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=6) |
+| [PassiveAcousticAbsorption](../PhysicsPilot/Batch05/PassiveAcousticAbsorption.lean) | 期刊 / Journal | Batch 05 | Eq. (8): absorption between zero and one, exact energy shortfall, unity iff matched real impedance and zero reactance. | [Source](https://www.mdpi.com/1996-1944/12/13/2099) |
 
 <a id="thermodynamics"></a>
 
@@ -76,6 +83,11 @@
 | [PB2024Q31](../PhysicsPilot/Batch04/PB2024Q31.lean) | 竞赛 / Contest | Batch 04 | P=500 W, doubling thickness halves P | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=7) |
 | [RooftopRadiativeEquilibrium](../PhysicsPilot/Batch04/RooftopRadiativeEquilibrium.lean) | 期刊 / Journal | Batch 04 | Source adiabatic fourth-power balance has unique nonnegative equilibrium, area-fraction mixture of absorptance/emissivity yields cooling ordering under explicit optical-ratio condition. Eq.(1)–(3),(9),(10). | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10404751/) |
 | [SolarCollectorRemovalBound](../PhysicsPilot/Batch04/SolarCollectorRemovalBound.lean) | 期刊 / Journal | Batch 04 | Eq.(1),(2) positive heat-removal factor strictly below ideal collector correction factor; positive useful heat gain bounded above under a positive gain bracket. | [Source](https://www.mdpi.com/2071-1050/12/20/8686/pdf?version=1603184449#page=6) |
+| [GABMoistureIsotherm](../PhysicsPilot/Batch05/GABMoistureIsotherm.lean) | 期刊 / Journal | Batch 05 | Eq. (16): GAB equilibrium moisture strict monotonicity on positive denominator branch; zero activity and denominator positivity. | [Source](https://www.mdpi.com/2304-8158/13/2/197) |
+| [HamiltonCrosserConductivity](../PhysicsPilot/Batch05/HamiltonCrosserConductivity.lean) | 期刊 / Journal | Batch 05 | Eq. (3): positive denominator, increasing particulate fraction at higher particle conductivity, algebraic endpoint identities. | [Source](https://www.mdpi.com/1996-1944/12/24/4217) |
+| [IsotropicSkyGroundTilt](../PhysicsPilot/Batch05/IsotropicSkyGroundTilt.lean) | 期刊 / Journal | Batch 05 | Eqs. (1),(4)–(7): exact complementary view factors, nondirect irradiance bounds and angle-independence criterion. | [Source](https://www.mdpi.com/1996-1073/17/14/3444) |
+| [PB2023Q39](../PhysicsPilot/Batch05/PB2023Q39.lean) | 竞赛 / Contest | Batch 05 | General partial pressure relation P=p₁V₁/V₂+p₂; source .8atm | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=8) |
+| [GABPolynomialErratum](../PhysicsPilot/Batch05/GABPolynomialErratum.lean) | 独立勘误 / Correction | Batch 05 | Eq. (17) and following recovery formulas mismatch Eq. (16); corrected polynomial and parameter identities proved with exact counterexamples. Source p.9 visually checked. Not counted as main. | [Source](https://mdpi-res.com/d_attachment/foods/foods-13-00197/article_deploy/foods-13-00197.pdf?version=1704695781#page=9) |
 
 <a id="electromagnetism"></a>
 
@@ -92,8 +104,10 @@
 | [SciamandaCapacitorSharing](../PhysicsPilot/Batch03/SciamandaCapacitorSharing.lean) | 期刊 / Journal | Batch 03 | Robert J. Sciamanda, “Mandated energy dissipation—e pluribus unum,” AJP 64 (1996), 1291–1293, DOI 10.1119/1.18373, author copy, Fig.1. Fig.1 starts with one charged capacitor and one uncharged; charge conservation, common equilibrium voltage, loss fr… | [Source](https://doi.org/10.1119/1.18373) |
 | [IdealSolarCellFillFactor](../PhysicsPilot/Batch04/IdealSolarCellFillFactor.lean) | 期刊 / Journal | Batch 04 | Exact logarithmic open-circuit voltage, strict output power bound and attained maximum with 0<FF<1 from the model. Eq.(3),(4). | [Source](https://link.springer.com/article/10.1007/s40820-019-0287-8) |
 | [PB2024Q48](../PhysicsPilot/Batch04/PB2024Q48.lean) | 竞赛 / Contest | Batch 04 | Radius and potential bracket 0.01425<V<0.01435 | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=11) |
+| [PB2023Q49](../PhysicsPilot/Batch05/PB2023Q49.lean) | 竞赛 / Contest | Batch 05 | Increasing net reactance, phase angle and inductive reactance; decreasing current implies larger impedance, positive final reactance and lower resistive power | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=10) |
 | [PB2025Q42Erratum](../PhysicsPilot/PB2025Q42Erratum.lean) | 独立勘误 / Correction | Batch 01 | Cross product yields +z; final multiple-choice answer −y unchanged. | [Source](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=10) |
 | [PB2025Q49Erratum](../PhysicsPilot/Batch02/PB2025Q49Erratum.lean) | 独立勘误 / Correction | Batch 02 | Electric field points along negative x and potential zero; source explanation sign/cancellation corrected; answer E unchanged. | [Source](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=12) |
+| [PB2023Q33Erratum](../PhysicsPilot/Batch05/PB2023Q33Erratum.lean) | 独立勘误 / Correction | Batch 05 | Literal104kW yields 0.02184%; intended10^4 kW yields2.1% in source ideal model | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=7) |
 
 <a id="optics-imaging"></a>
 
@@ -108,6 +122,8 @@
 | [MaCameraSNRCrossover](../PhysicsPilot/Batch03/MaCameraSNRCrossover.lean) | 期刊 / Journal | Batch 03 | Their photon/read-noise formula with excess parameter 1 for EMCCD and 0 otherwise; as in source, dark-current noise neglected. For equal positive incident photon signal s and positive efficiencies qc,qe, the strict model crossover iff qe² rc²−qc² re²… | [Source](https://www.nature.com/articles/s41598-017-01606-6) |
 | [MadridWolffLightSheetScaling](../PhysicsPilot/Batch03/MadridWolffLightSheetScaling.lean) | 期刊 / Journal | Batch 03 | Exact sheet height, effective NA, half-waist and Rayleigh-length model. In the unclipped-beam regime, algebraic height×half-waist invariant and scaling by factor k of long focal-length magnitude: height ×k, half-waist /k, Rayleigh length /k². Formal … | [Source](https://www.mdpi.com/2409-9279/2/3/56) |
 | [PB2026Q41](../PhysicsPilot/Batch03/PB2026Q41.lean) | 竞赛 / Contest | Batch 03 | Fixed object-screen distance, distinct paraxial thin-lens focus positions, conjugate x+y=L and f=xy/(x+y), for x20,y30 cm yields L50,f12 cm, D. | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-2026.pdf#page=9) |
+| [PB2023Q17](../PhysicsPilot/Batch05/PB2023Q17.lean) | 竞赛 / Contest | Batch 05 | Similar-triangle velocity relation v=Hu/(H-h); source v=10 m/s | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=5) |
+| [PhotodetectorShotNoise](../PhysicsPilot/Batch05/PhotodetectorShotNoise.lean) | 期刊 / Journal | Batch 05 | §2.3 p.3: exact detectivity square, area independence at fixed dark current density and strict decrease with density. | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10707280/) |
 
 <a id="measurement"></a>
 
@@ -120,6 +136,12 @@
 | [MathurProstheticThermalLog](../PhysicsPilot/Batch04/MathurProstheticThermalLog.lean) | 期刊 / Journal | Batch 04 | Eq.(8),(9) positive exponential response exact logarithmic slope −1/τ and unique positive time constant from two ordered times. No empirical or clinical claim. | [Source](https://strathprints.strath.ac.uk/55367/1/Mathur_Glesk_Buis_IETHTL2016_thermal_time_constant_optimizing_the_skin_temperature_predictive_modelling.pdf#page=3) |
 | [PB2024Q50](../PhysicsPilot/Batch04/PB2024Q50.lean) | 竞赛 / Contest | Batch 04 | t=τ log(1+exp(-1)), 1/4<t/τ<3/8 | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=11) |
 | [RTDQuadraticCalibration](../PhysicsPilot/Batch04/RTDQuadraticCalibration.lean) | 期刊 / Journal | Batch 04 | Exact source square-root inverse and strict branch monotonicity, numeric coefficient branch bound through 850°C. Eq.(1),(2). | [Source](https://www.mdpi.com/1424-8220/25/11/3374) |
+| [FBGTemperatureCompensation](../PhysicsPilot/Batch05/FBGTemperatureCompensation.lean) | 期刊 / Journal | Batch 05 | Eqs. (7)–(9): exact compensated strain, mismatch error and identifiability of strain/temperature under nondegenerate calibration. | [Source](https://www.mdpi.com/1424-8220/23/14/6499) |
+| [NTCBetaCalibration](../PhysicsPilot/Batch05/NTCBetaCalibration.lean) | 期刊 / Journal | Batch 05 | Eqs. (3),(6): temperature increase reduces resistance; exact log-ratio and beta recovery from two samples. | [Source](https://www.mdpi.com/2079-9292/12/10/2188) |
+| [PB2023Q23](../PhysicsPilot/Batch05/PB2023Q23.lean) | 竞赛 / Contest | Batch 05 | Exact T=20001/20000s; lag=86400/20001s in (4.315,4.325) | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=5) |
+| [PB2023Q29](../PhysicsPilot/Batch05/PB2023Q29.lean) | 竞赛 / Contest | Batch 05 | Mean mass-equivalent reading M=147v/1000 between .825 and .835kg | [Source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-J-2023-2.pdf#page=6) |
+| [QCMDensityViscosity](../PhysicsPilot/Batch05/QCMDensityViscosity.lean) | 期刊 / Journal | Batch 05 | Eq. (2): equal measured frequency shift iff equal viscosity-density product; physically positive distinct indistinguishable pairs. | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9672453/) |
+| [SternVolmerWineOxygen](../PhysicsPilot/Batch05/SternVolmerWineOxygen.lean) | 期刊 / Journal | Batch 05 | Eq. (12): exact concentration inverse, decreasing lifetime, and two-point Stern–Volmer coefficient recovery. | [Source](https://www.mdpi.com/1424-8220/18/4/1130) |
 | [MathurThermalSlopeErratum](../PhysicsPilot/Batch04/MathurThermalSlopeErratum.lean) | 独立勘误 / Correction | Batch 04 | After correct Eq.(9) the published prose calls slope τ; actual slope is −1/τ, never equals positive τ; proof and τ=2 counterexample. Not counted. | [Source](https://strathprints.strath.ac.uk/55367/1/Mathur_Glesk_Buis_IETHTL2016_thermal_time_constant_optimizing_the_skin_temperature_predictive_modelling.pdf#page=3) |
 
 [Machine-readable topics](TOPICS.csv) · [Curated assignments](assignments.csv). After catalogue additions update assignments, run `python3 generate_topics.py .`, then `--check`.
