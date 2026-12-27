@@ -1,4 +1,4 @@
-# Lean Physics Proofs — Pilot 01
+# Lean Physics Proofs
 
 **A student-led AI-assisted learning experiment / 学生发起的 AI 辅助物理形式化学习尝试**
 
@@ -20,6 +20,12 @@ This project encodes source-specific physics exercises in Lean 4 and checks the 
 | [2025 solution Q42, p.3](https://aapt.org/Programs/PhysicsBowl/upload/PB25-Answers-solutions_v2.pdf#page=3) | [PB2025Q42Erratum](PhysicsPilot/PB2025Q42Erratum.lean) | Right-handed cross-product sign corrected: (−y)×(+x)=+z. Correct answer unchanged. |
 
 [ERRATA.md](ERRATA.md) distinguishes these independently checked local observations from confirmed official corrigenda; neither correction is counted as a new physics result.
+
+## Batch 02 / 第二批
+
+[Twenty new source-specific modules and one standalone companion](Batch02/README.md): 10 competition exercises, 10 journal model deductions. Published Hashin–Shtrikman candidate conservatively excluded because of directly covering public Lean evidence and replaced by a source-specific symmetric-spring effective-mass result. Total: 24 main modules, 3 standalone correction companions, 1 separate note linked to a main proof. No double counting.
+
+新的维护资料：[贡献规范](CONTRIBUTING.md)、[发布与恢复清单](RELEASE_CHECKLIST.md)、总清单一致性检查 `python3 check_catalog.py`，快速查重 `python3 search_catalog.py <term>`。
 
 ## Verification / 复验
 

@@ -17,3 +17,18 @@ The supplied explanation's assertion that the buoyant force stays unchanged is i
 The answer −y is correct. The intermediate Cartesian cross product printed in the explanation has the wrong sign. In right-handed coordinates, y×x=−z, hence (−y)×x=+z, consistent with +z propagation. With B=(B,0,0), B>0, a transverse E=(0,E,0) has cross-product z component −EB; positive energy flow along +z therefore implies E<0. The correction relies on the stated right-handed convention and plane-wave model.
 
 [Formal verification](PhysicsPilot/PB2025Q42Erratum.lean) proves the sign and direction implication. General cross-product laws and electromagnetic plane-wave results already exist in Mathlib/Physlib; this is specifically an editorial correction, not a novelty claim.
+
+## Batch02 — local corrections
+
+# AAPT 2025 PhysicsBowl Q49 — official explanation contradicts correct answer
+
+Source: [official exam p.12](https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Exam-25.pdf#page=12) and [official solutions p.4](https://aapt.org/Programs/PhysicsBowl/upload/PB25-Answers-solutions_v2.pdf#page=4), version v2. Checked primary PDF and visually verified explanation paragraph. Answer E is correct: net electric field along negative x and total potential zero. Solution text nevertheless claims the fields have opposite directions and cancel, yielding zero net field.
+
+In the source +q at x=d, −q at x=−d, q,d>0. At x=0 both fields point along negative x (away from positive charge and toward negative charge). Signed sum −2kq/d² is strictly negative; scalar potentials kq/d and −kq/d cancel. Lean companion defines signed on-axis point-charge field kQ(x−a)/|x−a|³ and potential kQ/|x−a| and proves both signed contributions, net field and potential. SI units and positivity explicit in source.
+
+Correction of local published explanation, not answer key letter E, not new counted exercise, not new physical law. No official acknowledgement or corrigendum claimed. Visual evidence independently confirmed rather than relying on OCR. No source page images redistributed.
+
+
+### Anjos–Oliveira–Azevedo, author preprint arXiv:2409.00229v1, p.4
+
+The preprint wording says the positive reciprocal-resistance Fibonacci sequence tends to zero, although its next line and reciprocal relationship imply the opposite. Under positive initial values, the [checked module](PhysicsPilot/Batch02/AnjosFibonacciNetworkDuality.lean) proves growth at least linear and divergence to positive infinity, consistent with the stated positive recurrence. This addresses the arXiv v1 text as inspected, not the final journal edition and not a claim about full infinite networks. This note links an already counted main module and is not counted twice.
