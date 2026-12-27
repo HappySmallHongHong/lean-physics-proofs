@@ -91,3 +91,26 @@ import PhysicsPilot.Batch05.PassiveAcousticAbsorption
 import PhysicsPilot.Batch05.PhotodetectorShotNoise
 import PhysicsPilot.Batch05.QCMDensityViscosity
 import PhysicsPilot.Batch05.SternVolmerWineOxygen
+
+import PhysicsPilot.Batch06.CassieWenzelCosine
+import PhysicsPilot.Batch06.CauchyPolymerTwoPoint
+import PhysicsPilot.Batch06.DebyeGlycerolLossGeometry
+import PhysicsPilot.Batch06.EyringSabineComparison
+import PhysicsPilot.Batch06.GordonTaylorTransition
+import PhysicsPilot.Batch06.HerschelBulkleyGeometricSamples
+import PhysicsPilot.Batch06.KubelkaMunkPigmentReflectance
+import PhysicsPilot.Batch06.LorentzLorenzBinaryIndex
+import PhysicsPilot.Batch06.PB2022Q15
+import PhysicsPilot.Batch06.PB2022Q18
+import PhysicsPilot.Batch06.PB2022Q22
+import PhysicsPilot.Batch06.PB2022Q28
+import PhysicsPilot.Batch06.PB2022Q29Erratum
+import PhysicsPilot.Batch06.PB2022Q30
+import PhysicsPilot.Batch06.PB2022Q31
+import PhysicsPilot.Batch06.PB2022Q35
+import PhysicsPilot.Batch06.PB2022Q37
+import PhysicsPilot.Batch06.PB2022Q41
+import PhysicsPilot.Batch06.PB2022Q44
+import PhysicsPilot.Batch06.PB2022Q50Erratum
+import PhysicsPilot.Batch06.VanGenuchtenRetention
+import PhysicsPilot.Batch06.WienRatioEmissivityBias
