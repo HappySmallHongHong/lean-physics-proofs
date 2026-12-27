@@ -1,0 +1,1 @@
+-- Batch 03 staging; exact checked file follows.
