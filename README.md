@@ -44,6 +44,10 @@ This project encodes source-specific physics exercises in Lean 4 and checks the 
 
 [20 more source-specific models and 2 separate correction companions](Batch03/README.md) with independent light review, strict Lean checking, bounded public-source screening and model-scope notes. Cumulative: 44 main modules, 5 standalone correction companions, and 1 separately linked note (49 actual Lean files).
 
+## Batch 04 / 第四批
+
+[20 more checked model deductions](Batch04/README.md) and separate local corrections. Cumulative 64 main modules and 7 standalone correction companions; the earlier linked note is retained.
+
 ## Verification / 复验
 
 Lean 4.19.0 (compiler commit 6caaee842e94) and Mathlib pinned at c44e0c8ee63ca166450922a373c7409c5d26b00b. All individual files were compiled with warnings treated as errors. The full project was successfully built; only standard Lean logical axioms appear in the actual audits. No `sorry`, `admit`, added global axiom or `native_decide`.
@@ -54,7 +58,7 @@ lake build
 bash check.sh
 ```
 
-- [Actual verification logs and file checksums](VERIFICATION.txt) · [Batch 02](Batch02/VERIFICATION.txt) · [Batch 03](Batch03/VERIFICATION.txt)
+- [Actual verification logs and file checksums](VERIFICATION.txt) · [Batch 02](Batch02/VERIFICATION.txt) · [Batch 03](Batch03/VERIFICATION.txt) · [Batch 04](Batch04/VERIFICATION.txt)
 - [Bounded prior-art screening](PRIOR_ART.md)
 - [Machine-readable screening counts](PRIOR_SCREEN.txt)
 - [Independent lightweight review](LIGHT_REVIEW.md)
@@ -64,6 +68,7 @@ bash check.sh
 - [Physlib](https://github.com/leanprover-community/physlib) merges PhysLean/HepLean and QuantumInfo, with a separate lower-review PhyslibAlpha area. Its general mathematical physics results are valuable prior art, not candidates to reimplement for novelty.
 - [HepLean paper](https://doi.org/10.1016/j.cpc.2024.109457) describes high-energy physics digitalisation.
 - [Lean4Physics](https://github.com/ShirleyLIYuxin/Lean4PHYS) / [ICLR 2026 paper](https://openreview.net/pdf?id=wQ2jyFz18H) includes 200 college-level physics formal problem statements; exact matches are excluded even if unfinished.
+- [Englib](https://github.com/englib-community/Englib) is additional public engineering prior art; source-specific results are screened against its exact statements.
 - [FormalScience](https://github.com/jmeadows17/formal-science) and [QuantumLean-Bench](https://github.com/lean-dojo/QuantumLean-Bench) provide additional public material to screen.
 
 A further tranche should prioritize source-specific thermodynamics, optics, circuit theory, and nontrivial mathematical-physics results that have not already been directly covered by a public Lean theorem. Starting from explicit assumptions and dimension-checked models is more useful than collecting algebraic restatements of existing results.
