@@ -1,0 +1,3 @@
+# Independent light review
+
+Reviewer accepted source-lock SHA 78874ce872da718139251bccb0148a9772946b4dd6ee35864092ddebe4a7be79, 20 exact module sources and 31 direct report names: standard-only; no code changes requested. Source scope verified; source wording caveats for Perrin η, Gibbs–Thomson inverse Eq5–6, Q48 comparison explicitly included in SOURCES.md. Separate root strict replay: all 20 exact files EXIT=0 with 31 standard-only direct reports, SHA-256 of independent replay output 44a40b937dc654f1ed6f97ee4bf865cfcbdfa67dd5beb1f12a3a1d908d9bbc5a. Final integrated verification separately documented in VERIFICATION.txt.
