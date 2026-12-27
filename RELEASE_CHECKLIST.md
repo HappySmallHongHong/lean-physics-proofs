@@ -43,3 +43,5 @@ Batch08: visually check dimensions and diagrams, link minor source-local observa
 Batch09: a direct earlier overlap found during independent review is excluded before final lock; reverify replacement, aggregate, catalog, topic index, source correspondence and full project. Keep excluded draft separate from accepted counts and public tree.
 
 Batch10: distinguish a source-specific combined nonlinear deduction from already formalized generic threshold or model relations; keep numerical source-local arithmetic observations linked without double count. B10 is based on the verified B09 archive, not represented as public until both releases are verified sequentially.
+
+Batch11: every named theorem/helper gets direct kernel axiom output; retain nondegenerate arithmetic witnesses and explicitly distinguish domain-limited physical interpretation from algebraic extension, exact symbolics from approximate numbers, and necessary relations from existence. Conservative prior-art overlaps excluded before final.

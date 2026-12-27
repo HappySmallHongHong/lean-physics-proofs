@@ -1,0 +1,118 @@
+prior-physics excluded PhysicsPilot.lean
+prior-physics collision_mass CATALOG.csv
+prior-physics rod_tilt CATALOG.csv
+prior-physics excluded CATALOG.csv
+prior-physics excluded Batch07/SCREEN_RESULTS.txt
+prior-physics excluded Batch07/PRIOR_ART.md
+prior-physics excluded QualityAudit/STATIC_INVENTORY.csv
+prior-physics excluded Batch05/LIGHT_REVIEW.md
+prior-physics excluded Batch05/PRIOR_ART.md
+prior-physics excluded Batch05/README.md
+prior-physics excluded Batch05/VERIFICATION.txt
+prior-physics excluded Batch10/PRIOR_ART.md
+prior-physics rod_tilt Batch10/README.md
+prior-physics excluded Topics/TOPICS.csv
+prior-physics excluded Topics/assignments.csv
+prior-physics collision_mass Topics/README.md
+prior-physics rod_tilt Topics/README.md
+prior-physics excluded Topics/README.md
+prior-physics collision_mass Batch09/README.md
+prior-physics excluded PhysicsPilot/Batch05/HamiltonCrosserConductivity.lean
+prior-physics eligible_files 268 hit_totals {'excluded': 14, 'collision_mass': 3, 'rod_tilt': 3}
+prior-math-B24 topp CATALOG.csv
+prior-math-B24 perrin Batch05/LIGHT_REVIEW.md
+prior-math-B24 perrin Batch05/axiom-excluded.md
+prior-math-B24 eligible_files 1929 hit_totals {'topp': 1, 'perrin': 2}
+Pinned-Mathlib eligible_files 6310 hit_totals {}
+Physlib center_mass Physlib/ClassicalMechanics/RigidBody/API-map.md
+Physlib center_mass Physlib/ClassicalMechanics/RigidBody/AngularVelocity.lean
+Physlib center_mass Physlib/ClassicalMechanics/RigidBody/KineticEnergy.lean
+Physlib center_mass Physlib/ClassicalMechanics/RigidBody/Motion.lean
+Physlib center_mass Physlib/ClassicalMechanics/RigidBody/Basic.lean
+Physlib plank_shift Physlib/ClassicalMechanics/Pendulum/SimplePendulum/LiftInvariance.lean
+Physlib center_mass Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean
+Physlib center_mass Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/API-map.md
+Physlib center_mass Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/KineticEnergy.lean
+Physlib wiedemann Physlib/CondensedMatter/Thermoelectric/Basic.lean
+Physlib angular_quarter Physlib/CondensedMatter/Crystal/Symmetry/Basic.lean
+Physlib rel_clock Physlib/ClassicalFieldTheory/KleinGordon/API-map.md
+Physlib rel_clock Physlib/Relativity/Special/ProperTime.lean
+Physlib rel_clock Physlib/Relativity/Tensors/RealTensor/Velocity/Deriv.lean
+Physlib rel_clock Physlib/Relativity/Special/TwinParadox/Smooth.lean
+Physlib rel_clock Physlib/Relativity/Special/TwinParadox/Basic.lean
+Physlib rel_clock PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean
+Physlib angular_quarter PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Adjoint.lean
+Physlib angular_quarter PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/LeviCivita.lean
+Physlib angular_quarter PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Basic.lean
+Physlib angular_quarter PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/LeviCivitaPairing.lean
+Physlib rel_clock PhyslibAlpha/Relativity/Special/Worldline/Basic.lean
+Physlib rel_clock PhyslibAlpha/Relativity/Special/ChargedParticle/FourVelocity.lean
+Physlib eligible_files 2075 hit_totals {'center_mass': 8, 'plank_shift': 1, 'wiedemann': 1, 'angular_quarter': 5, 'rel_clock': 8}
+Englib excluded CHANGELOG.md
+Englib magnus docs/advanced-checks.md
+Englib magnus docs/roadmap.md
+Englib magnus docs/examples-by-problem.md
+Englib geometry_resistor schemas/cables.schema.json
+Englib angular_quarter Tests/SurveyChecks.lean
+Englib excluded docs/fields/manufacturing.md
+Englib race_cap docs/fields/control.md
+Englib bet docs/kinds/specific-surface.md
+Englib excluded docs/kinds/casting-riser.md
+Englib geometry_resistor docs/kinds/cables.md
+Englib race_cap Englib/Control/DiffDrive.lean
+Englib excluded Englib/Manufacturing/Casting.lean
+Englib excluded Englib/Manufacturing/Casting/Defs.lean
+Englib geometry_resistor Englib/Electrical/Cable/VoltageDrop.lean
+Englib geometry_resistor Englib/Electrical/Cable/VoltageDrop/Defs.lean
+Englib excluded Englib/Cert/Manufacturing/CastingRiser.lean
+Englib geometry_resistor Englib/Cert/Electrical/Cable/VoltageDrop.lean
+Englib geometry_resistor examples/certificates/invalid_cables_thin.json
+Englib geometry_resistor examples/certificates/invalid_cables_zero.json
+Englib geometry_resistor examples/certificates/valid_cables.json
+Englib eligible_files 5009 hit_totals {'excluded': 6, 'magnus': 3, 'geometry_resistor': 8, 'angular_quarter': 1, 'race_cap': 2, 'bet': 1}
+Lean4PHYS center_mass LeanPhysBench/LeanPhysBench_v0.json
+Lean4PHYS eligible_files 36 hit_totals {'center_mass': 1}
+FormalScience eligible_files 143 hit_totals {}
+QuantumLean-Bench fabry QuantumLean/BenchmarkData/Physics/mitocw_5.73.json
+QuantumLean-Bench angular_quarter QuantumLean/BenchmarkData/Chemistry/mitocw_5.61.json
+QuantumLean-Bench rel_clock QuantumLean/BenchmarkData/Chemistry/mitocw_5.61.json
+QuantumLean-Bench eligible_files 68 hit_totals {'fabry': 1, 'angular_quarter': 1, 'rel_clock': 1}
+miniF2F eligible_files 494 hit_totals {}
+ProofNet angular_quarter benchmark/valid.jsonl
+ProofNet angular_quarter eval/results/valid_retrieval/out.jsonl
+ProofNet angular_quarter eval/results/valid_codex_12shot_formalize/out.jsonl
+ProofNet eligible_files 210 hit_totals {'angular_quarter': 3}
+compfiles angular_quarter Compfiles/Imo1967P4.lean
+compfiles eligible_files 686 hit_totals {'angular_quarter': 1}
+Workbook entries 140214 SHA256 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c
+Workbook geometry_resistor hits 1 [91032]
+Workbook angular_quarter hits 0 []
+Workbook plank_shift hits 0 []
+Workbook center_mass hits 0 []
+Workbook lamps_open hits 0 []
+Workbook race_cap hits 0 []
+Workbook wave_buoyancy hits 0 []
+Workbook circle_55 hits 0 []
+Workbook ideal_heat hits 0 []
+Workbook rel_clock hits 0 []
+Workbook bet hits 0 []
+Workbook magnus hits 0 []
+Workbook jurin hits 0 []
+Workbook fabry hits 0 []
+Workbook topp hits 0 []
+Workbook perrin hits 0 []
+Workbook bosanquet hits 0 []
+Workbook gibbs_thomson hits 0 []
+Workbook sutherland hits 0 []
+Workbook wiedemann hits 0 []
+Workbook collision_mass hits 0 []
+Workbook rod_tilt hits 0 []
+Workbook kasten hits 0 []
+Workbook excluded hits 0 []
+Corpus archive provenance:
+Physlib leanprover-community/physlib 2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429 2124 4788b7654d19f263853665443fca9f2e52e9c21b26c405ad08f1db4b2db0d4e3
+Englib englib-community/Englib 6422d04391face52323d3e211e4766f60bc4eeef 5772 3b9c1045fddc1ba9e1d6dabc55885942a19288b133afccd70986091c9166e510
+Lean4PHYS ShirleyLIYuxin/Lean4PHYS cae90192085dda428a47af46766f7c738d9624f2 57 d709e21bfb822eba90843ec07a0126bc4857ab89954eef52944f4df40db8152d
+FormalScience jmeadows17/formal-science 89b1e0ee60a346039107279dd109d00dfe8e8252 11177 d01883dc3758278bf1c2add37ddc73ed891f43ca645e469873d73cbee64284eb
+QuantumLean-Bench lean-dojo/QuantumLean-Bench dac8c9da3ccdbb0319b8e9dc76b94c11f7dcf39b 100 e3ff6c04ae951d3dc4f45f71e729db9b223cb9f3586e4517e5fc89adaf64834b
+
