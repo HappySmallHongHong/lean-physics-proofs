@@ -52,3 +52,8 @@ The preprint wording says the positive reciprocal-resistance Fibonacci sequence 
 
 - [PB2023Q33Erratum](PhysicsPilot/Batch05/PB2023Q33Erratum.lean) — Printed baseline digits 104 kW differ from official solution interpretation 10⁴ kW. Derived percentages 0.02184% and 2.1% in the same ideal model; see [local source account](Batch05/PRIOR_ART.md).
 - [GABPolynomialErratum](PhysicsPilot/Batch05/GABPolynomialErratum.lean) — Foods 13:197 p.9 Eq. (17) and subsequent recovery equations do not follow from Eq. (16). Exact correction and two counterexamples; see [local source account](Batch05/PRIOR_ART.md). No claim about empirical fit or author intent.
+
+## Batch 06 independent scope/sign corrections (not counted)
+
+- [PB2022Q29Erratum](PhysicsPilot/Batch06/PB2022Q29Erratum.lean) — The given bicycle translational speed and total power identify equivalent translational force, not unique mean force along the pedal motion. Two distinct pedal-force/velocity pairs provide an exact counterexample under the constant mean tangential model. Source-local scope clarification, not confirmed official erratum.
+- [PB2022Q50Erratum](PhysicsPilot/Batch06/PB2022Q50Erratum.lean) — Isobaric compression at positive pressure: −101300 J work by gas, +101300 J work on gas, whereas source choices all negative. Official choice C gives the former. See [exact source details and scope](Batch06/PRIOR_ART.md). No claim about empirical data or formal official acknowledgement.

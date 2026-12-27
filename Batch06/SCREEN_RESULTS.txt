@@ -1,0 +1,37 @@
+Canonical Workbook+Plus records 140214
+CassieWenzelCosine | 1 | 115812
+
+ProofNet-509ad79710ed4f46ff5c282ed5640c1aa9ac3f30 records 189
+KubelkaMunkPigmentReflectance | 18 | benchmark/valid.jsonl | benchmark/test.jsonl | eval/results/retrieval/out.jsonl | eval/results/pythia-1.4b_6shot_informalize/out.jsonl | eval/results/proofgpt-1.3b_6shot_formalize/out.jsonl | eval/results/gpt4_12shot_formalize/out.jsonl | eval/results/codex_12shot_informalize/out.jsonl | eval/results/pythia_backtranslate/out.jsonl | eval/results/proofgpt-6.7b_6shot_formalize/out.jsonl | eval/results/proofgpt-6.7b_6shot_informalize/out.jsonl | eval/results/codex_12shot_formalize/out.jsonl | eval/results/pythia-6.9b_6shot_formalize/out.jsonl | eval/results/proofgpt-1.3b_6shot_informalize/out.jsonl | eval/results/pythia-6.9b_6shot_informalize/out.jsonl | eval/results/valid_retrieval/out.jsonl
+
+compfiles-3bea83daec5469bae39cb4db5e2b2143347548c2 records 684
+
+miniF2F-lean4-5746b7d6c47855ce1294bed87329618ff7f1bc31 records 493
+
+quantumlean records 22
+
+lean4phys records 31
+PB2022Q28 | 1 | LeanPhysBench/LeanPhysBench_v0.json
+PB2022Q37 | 1 | LeanPhysBench/LeanPhysBench_v0.json
+
+formal-science records 22
+
+englib records 4436
+PB2022Q28 | 1 | Englib/Mechanical/Machine/Parts.lean
+PB2022Q37 | 5 | Englib/Automotive/Following.lean | Englib/Cert/Fields.lean | Englib/Cert/Automotive/Braking.lean | Englib/Cert/Automotive/Following.lean | Englib/Cert/Automotive/Following/Meaning.lean
+WienRatioEmissivityBias | 2 | docs/classification.json | Englib/Resources/Ellingham.lean
+EyringSabineComparison | 4 | Englib/Building/Reverberation.lean | Englib/Building/Reverberation/Defs.lean | Englib/Cert/Building/Reverberation.lean | Englib/Cert/Building/Reverberation/Meaning.lean
+ExcludedQ16 | 12 | Englib.lean | schemas/englib-certificate.schema.json | schemas/stretch-resistance.schema.json | Tests/SolidChecks.lean | Englib/Materials/Stretchable.lean | Englib/Cert/Registry.lean | Englib/Cert/Fields.lean | Englib/Materials/Stretchable/Defs.lean | Englib/Cert/Materials/StretchResistance.lean | Englib/Cert/Materials/StretchResistance/Meaning.lean | examples/certificates/invalid_solid_trace_overstretched.json | examples/certificates/valid_solid_trace.json
+
+physlib records 1984
+
+public math main records 1222
+
+public math errata records 122
+
+pinned Mathlib records 6305
+
+Physics B05 records 93
+
+
+Record-unit clarification: Canonical Workbook+Plus count is 140214 JSON entries. Other counts above are files scanned. LeanPhysBench/LeanPhysBench_v0.json and FormalScience/data/FormalPhysics.json each contain 200 problem records; their complete text was scanned, as were the associated corpus files.

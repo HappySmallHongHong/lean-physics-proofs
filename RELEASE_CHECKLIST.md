@@ -33,3 +33,5 @@ lake env lean -DwarningAsError=true path/to/Module.lean
 Inspect the relevant batch verification file for the stored SHA-256 and dependency report. Tests check the formal statement; source review and empirical/mathematical interpretation remain separate tasks.
 
 中文：每批发布前检查来源、查重、严格编译、独立轻审、总清单、远端完整性、CI 与本地可恢复备份；失败项保留记录但不冒充完成。
+
+Batch06 checklist addition: audit every named substantive theorem with explicit print axioms; separate source-local physical-scope clarifications and sign errors from counted main models; exact source-index verification and independent light review precede public merge.
