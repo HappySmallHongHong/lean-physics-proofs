@@ -42,3 +42,8 @@ The preprint wording says the positive reciprocal-resistance Fibonacci sequence 
 - Q49, [official solution p3](https://aapt.org/Programs/PhysicsBowl/upload/2026-Answers-solutions.pdf#page=3): the official solutions explicitly acknowledge the sign switch in option C. PB2026Q49Erratum independently verifies P1−P2=ρv1²((A1/A2)²−1)/2 positive for narrowing with positive flux. This is not a newly discovered source error. These are conditioned mathematical deductions, not experimental validation.
 
 [Q31 Lean](PhysicsPilot/Batch03/PB2026Q31Erratum.lean) · [Q49 Lean](PhysicsPilot/Batch03/PB2026Q49Erratum.lean).
+
+## Batch 04 independently checked corrections
+
+- [PB2024Q37Erratum](PhysicsPilot/Batch04/PB2024Q37Erratum.lean) — v²=TLs²/m, v=s√(TL/m), v<√(TLs/m) for 0<s<1; [primary source](https://aapt.org/Programs/PhysicsBowl/upload/PB-Exam-Draft-I-Final-version-2024.pdf#page=8) and [precise source account](Batch04/PRIOR_ART.md).
+- [MathurThermalSlopeErratum](PhysicsPilot/Batch04/MathurThermalSlopeErratum.lean) — After correct Eq.(9) the published prose calls slope τ; actual slope is −1/τ, never equals positive τ; proof and τ=2 counterexample. Not counted.; [primary source](https://strathprints.strath.ac.uk/55367/1/Mathur_Glesk_Buis_IETHTL2016_thermal_time_constant_optimizing_the_skin_temperature_predictive_modelling.pdf#page=3) and [precise source account](Batch04/PRIOR_ART.md).

@@ -1,0 +1,144 @@
+Batch 04 Lean 4.19.0 c44e0c8ee63ca166450922a373c7409c5d26b00b Mathlib. 22 strict source files, 55 actual audited declarations; integrated project lake build EXIT=0 (2894 jobs).
+
+=== PhysicsPilot/Batch04/PB2024Q12.lean ===
+SHA256 7efdb68a7200e57982541a811390f4ed15411c43bf5888d64e395ac9db943c20
+'PhysicsBatch04.PB2024Q12.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch04.PB2024Q12.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q17.lean ===
+SHA256 7082fa618ab30a51fae35f01fcf900d7b800d49271cbc2648e66dcef3897c538
+'PhysicsBatch04.PB2024Q17.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch04.PB2024Q17.threshold_is_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q18.lean ===
+SHA256 048abf8d9240d64a28d33e8144e553f575a77391f46f30b5cdb600164aae4e6d
+'PhysicsBatch04.PB2024Q18.modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch04.PB2024Q18.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q22.lean ===
+SHA256 09d039351d1d3106e6f550e3899b52246490ca50f17894c4ea04c6d6eaad984d
+'PhysicsBatch04.PB2024Q22.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q25.lean ===
+SHA256 a13624c0e8a879fdfa5d7154e72851f25427052d246da9675eff60f2d68609f2
+'PhysicsBatch04.PB2024Q25.ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch04.PB2024Q25.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q31.lean ===
+SHA256 9a403a357a881d678a7845ef2885921a9f6dabd5de0d79e2cabcaeb12b0345ea
+'PhysicsBatch04.PB2024Q31.heatRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch04.PB2024Q31.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch04.PB2024Q31.doubled_thickness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q33.lean ===
+SHA256 56dca28650339537596c763ecddee3230576c0eb15c9550f232ad6be0771f752
+'PhysicsBatch04.PB2024Q33.two_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch04.PB2024Q33.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q38.lean ===
+SHA256 132560dc7079f7506becc01365d86f822f5519b2b7c36017115774cc8f73244c
+'PhysicsBatch04.PB2024Q38.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q48.lean ===
+SHA256 b400f0224699ce4ca1d10149afc44a1f972cb9bd1c542b60b7fc5ceaaa648ee5
+'PhysicsBatch04.PB2024Q48.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q50.lean ===
+SHA256 0a80ca231f18216e8ec41575c2ac968279646dc052c6bf997e975fabd47c45d4
+'PhysicsBatch04.PB2024Q50.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/PB2024Q37Erratum.lean ===
+SHA256 a427f2748104e9b46efe285ff51b91032272c78f94131458d1d562febf45f560
+'PhysicsBatch04.PB2024Q37Erratum.corrected_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/CapillaryPressureResolution.lean ===
+SHA256 efeaec17c60ef6d6dc16dacfdc187cf8bd32f719d1db3d0bfd4bcdf11dad72ab
+'CapillaryPressureResolution.inverse_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryPressureResolution.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryPressureResolution.resolution_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/CoaxialEllipticFlow.lean ===
+SHA256 3dd9b0452774299ad5686c501c260f6d225d8b438e886d1dad56d900ebc5010e
+'CoaxialEllipticFlow.pressure_match_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoaxialEllipticFlow.shape_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoaxialEllipticFlow.fixed_aspect_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/CrossCounterNTU.lean ===
+SHA256 db2049d9d104c24174ba7e25c17dcce7ecd634f4a398c873d1263a78e2ae1c96
+'CrossCounterNTU.cross_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCounterNTU.cross_strict_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCounterNTU.counter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCounterNTU.outlet_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCounterNTU.outlet_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/FlowBalancedManifold.lean ===
+SHA256 bd7596c280510b81c03e531f3220737d7fe19d62f36063607dd27e0900553e11
+'FlowBalancedManifold.resistance_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowBalancedManifold.balanced_width_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowBalancedManifold.balanced_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/IdealSolarCellFillFactor.lean ===
+SHA256 e8cd734245abe48c6e4e30b3dba91c34f673e02ffea9301b5e5d465bee623d8e
+'IdealSolarCellFillFactor.maximum_fill_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdealSolarCellFillFactor.voc_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdealSolarCellFillFactor.open_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdealSolarCellFillFactor.current_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdealSolarCellFillFactor.physical_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdealSolarCellFillFactor.positive_interior_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/MathurProstheticThermalLog.lean ===
+SHA256 34f0bfbbdf4207cd1c6995d3ccc2e56e02f960e853454e7ba99a1a1d00423bcc
+'MathurProstheticThermalLog.log_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathurProstheticThermalLog.logarithmic_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathurProstheticThermalLog.identify_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/RooftopRadiativeEquilibrium.lean ===
+SHA256 fa7f3e232bf35d8835e3eafaa6f2fd1a17864f10393c094474be646f595c6fac
+'RooftopRadiativeEquilibrium.equilibrium_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RooftopRadiativeEquilibrium.mixture_cooling_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/RTDQuadraticCalibration.lean ===
+SHA256 a03ff6a4dac9c0a1359f01431cdc8a3b1d673456845980f807a7d8a50ee21a15
+'RTDQuadraticCalibration.calibration_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTDQuadraticCalibration.calibration_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTDQuadraticCalibration.standard_range_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/SolarCollectorRemovalBound.lean ===
+SHA256 13d867de1f8d089437d242ae039596bcec9b3663f7a6492be5dcdd82b42fbcfa
+'SolarCollectorRemovalBound.removal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SolarCollectorRemovalBound.useful_gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/ThickWallCompliantFlow.lean ===
+SHA256 fc44dde5dbf597dc7ed43c8a6d09260529d929e79f4c89a8a52b7b9739e4445d
+'ThickWallCompliantFlow.flow_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThickWallCompliantFlow.rigid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThickWallCompliantFlow.compliant_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThickWallCompliantFlow.matched_flow_pressure_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== PhysicsPilot/Batch04/MathurThermalSlopeErratum.lean ===
+SHA256 a05d79c6e67047aee8a5adc2a94e8e9ece4f3a61579e0b14a4adb8e43e27d6bf
+'MathurThermalSlopeErratum.slope_from_equation9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathurThermalSlopeErratum.printed_slope_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathurThermalSlopeErratum.concrete_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
