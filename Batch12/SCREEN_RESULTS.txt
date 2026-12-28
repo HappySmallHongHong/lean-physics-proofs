@@ -1,0 +1,268 @@
+prior-physics disks LIGHT_REVIEW.md
+prior-physics disks PRIOR_ART.md
+prior-physics helium CATALOG.csv
+prior-physics forces CATALOG.csv
+prior-physics lenses CATALOG.csv
+prior-physics disks CATALOG.csv
+prior-physics film CATALOG.csv
+prior-physics conical CATALOG.csv
+prior-physics capacitor CATALOG.csv
+prior-physics fresnel CATALOG.csv
+prior-physics conical Batch04/PRIOR_ART.md
+prior-physics pv Batch04/PRIOR_ART.md
+prior-physics capacitor QualityAudit/ProposedExtraAxiomAudit.lean
+prior-physics film QualityAudit/STATIC_INVENTORY.csv
+prior-physics capacitor Batch11/SCREEN_PATTERNS.txt
+prior-physics helium Batch11/PRIOR_ART.md
+prior-physics helium Batch11/README.md
+prior-physics helium Batch05/PRIOR_ART.md
+prior-physics steinhart Batch05/PRIOR_ART.md
+prior-physics manning Batch10/SCREEN_PATTERNS.txt
+prior-physics capacitor Batch10/PRIOR_ART.md
+prior-physics manning Batch10/PRIOR_ART.md
+prior-physics forces Batch10/README.md
+prior-physics fresnel Batch10/README.md
+prior-physics disks PhysicsPilot/PB2025Q36.lean
+prior-physics fresnel PhysicsPilot/Batch10/BrixSugarSpecificGravity.lean
+prior-physics lenses PhysicsPilot/Batch06/PB2022Q35.lean
+prior-physics film Topics/TOPICS.csv
+prior-physics helium Topics/README.md
+prior-physics forces Topics/README.md
+prior-physics disks Topics/README.md
+prior-physics fresnel Topics/README.md
+prior-physics helium Batch06/SCREEN_PATTERNS.txt
+prior-physics helium Batch06/PRIOR_ART.md
+prior-physics lenses Batch06/PRIOR_ART.md
+prior-physics capacitor Batch06/PRIOR_ART.md
+prior-physics helium Batch06/README.md
+prior-physics capacitor Batch06/README.md
+prior-physics eligible_files 294 hit_totals {'disks': 5, 'helium': 8, 'forces': 3, 'lenses': 3, 'film': 3, 'conical': 2, 'capacitor': 6, 'fresnel': 4, 'pv': 1, 'steinhart': 1, 'manning': 2}
+Pinned-Mathlib reversal Topology/MetricSpace/Closeds.lean
+Pinned-Mathlib reversal Topology/Metrizable/Uniformity.lean
+Pinned-Mathlib reversal Geometry/Euclidean/Angle/Unoriented/Affine.lean
+Pinned-Mathlib lenses Analysis/Seminorm.lean
+Pinned-Mathlib reversal Analysis/InnerProductSpace/Basic.lean
+Pinned-Mathlib reversal Analysis/ODE/Gronwall.lean
+Pinned-Mathlib lenses Algebra/MonoidAlgebra/Defs.lean
+Pinned-Mathlib lenses Algebra/Group/Hom/End.lean
+Pinned-Mathlib lenses Algebra/Group/Action/End.lean
+Pinned-Mathlib lenses NumberTheory/LSeries/Deriv.lean
+Pinned-Mathlib reversal Combinatorics/SimpleGraph/Metric.lean
+Pinned-Mathlib reversal Data/List/EditDistance/Estimator.lean
+Pinned-Mathlib film Data/Real/Pi/Bounds.lean
+Pinned-Mathlib reversal Tactic/RewriteSearch.lean
+Pinned-Mathlib eligible_files 6310 hit_totals {'reversal': 8, 'lenses': 5, 'film': 1}
+Englib helium CHANGELOG.md
+Englib reversal CHANGELOG.md
+Englib pv CHANGELOG.md
+Englib reversal Englib.lean
+Englib pv Englib.lean
+Englib reversal Englib/Cert/Basic.lean
+Englib forces Englib/Cert/Civil/Frame/Space.lean
+Englib doolittle Englib/Cert/Core/Float/Error.lean
+Englib doolittle Englib/Cert/Core/Float/Error/Meaning.lean
+Englib capacitor Englib/Cert/Electrical/PlateCapacitor.lean
+Englib pv Englib/Cert/Electrical/Power/Photovoltaic.lean
+Englib pv Englib/Cert/Electrical/Power/Photovoltaic/Meaning.lean
+Englib reversal Englib/Cert/Fields.lean
+Englib film Englib/Cert/Materials/SpaceCharge.lean
+Englib film Englib/Cert/Nanotechnology/AtomicLayer.lean
+Englib film Englib/Cert/Nanotechnology/Bragg.lean
+Englib film Englib/Cert/Nanotechnology/FilmThickness.lean
+Englib pv Englib/Cert/Registry.lean
+Englib manning Englib/Civil/Hydraulic/HeadLossLaw.lean
+Englib manning Englib/Civil/Hydraulic/HeadLossLaw/Defs.lean
+Englib manning Englib/Civil/Hydraulic/PipeNetwork.lean
+Englib gap Englib/Civil/Steel/Profiles/Defs.lean
+Englib doolittle Englib/Core/Float/Error.lean
+Englib doolittle Englib/Core/Float/Error/Defs.lean
+Englib film Englib/Core/Gas/Nasa/Defs.lean
+Englib reversal Englib/Core/NeuralNet/Onnx/Defs.lean
+Englib reversal Englib/Core/NeuralNet/OnnxFile/Defs.lean
+Englib lenses Englib/Core/Poly/Tri.lean
+Englib reversal Englib/Core/Water/Defs.lean
+Englib film Englib/Core/Water/Defs.lean
+Englib pv Englib/Electrical/Power/Photovoltaic.lean
+Englib pv Englib/Electrical/Power/Photovoltaic/Defs.lean
+Englib pv Englib/Electrical/Power/Storage.lean
+Englib pv Englib/Electronics/SolarCell.lean
+Englib forces Englib/Mechanical/Machine/Parts.lean
+Englib film Englib/Nanotechnology/AtomicLayer.lean
+Englib film Englib/Nanotechnology/Bragg.lean
+Englib film Englib/Nanotechnology/Deposition.lean
+Englib pv Tests/EverydayModels.lean
+Englib film Tests/FloatError.lean
+Englib film Tests/Water.lean
+Englib helium docs/certificate-format.md
+Englib reversal docs/certificate-format.md
+Englib helium docs/certificate-kinds.md
+Englib reversal docs/certificate-kinds.md
+Englib pv docs/classification.md
+Englib film docs/examples-by-problem.md
+Englib reversal docs/fields/checkers.md
+Englib pv docs/fields/checkers.md
+Englib pv docs/fields/electrical.md
+Englib doolittle docs/kinds/float-error-bound.md
+Englib manning docs/kinds/pipe-network.md
+Englib fresnel docs/kinds/radio-link.md
+Englib reversal docs/kinds/tree-ensemble-proof.md
+Englib lenses docs/machine-learning.md
+Englib reversal docs/roadmap.md
+Englib eligible_files 2742 hit_totals {'helium': 3, 'reversal': 12, 'pv': 13, 'forces': 2, 'doolittle': 5, 'capacitor': 1, 'film': 12, 'manning': 4, 'gap': 1, 'lenses': 2, 'fresnel': 1}
+archive Englib 5772 3b9c1045fddc1ba9e1d6dabc55885942a19288b133afccd70986091c9166e510
+FormalScience eligible_files 123 hit_totals {}
+archive FormalScience 11177 d01883dc3758278bf1c2add37ddc73ed891f43ca645e469873d73cbee64284eb
+Lean4PHYS reversal PhysLib_v1/PHYSlib/Foundations/SIDeriv.lean
+Lean4PHYS reversal eval/prompts/PhysLib_Prompt_v1.txt
+Lean4PHYS eligible_files 35 hit_totals {'reversal': 2}
+archive Lean4PHYS 57 d709e21bfb822eba90843ec07a0126bc4857ab89954eef52944f4df40db8152d
+Physlib lenses .agents/skills/handbook-alignment/SKILL.md
+Physlib fresnel Physlib.lean
+Physlib reversal Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean
+Physlib fresnel Physlib/Optics/Interface/Fresnel.lean
+Physlib lenses Physlib/StringTheory/FTheory/SU5/Charges/AnomalyFree.lean
+Physlib reversal PhyslibAlpha.lean
+Physlib lenses PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean
+Physlib reversal PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean
+Physlib helium PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean
+Physlib helium PhyslibAlpha/KineticTheory/VelocityDistribution/Entropy.lean
+Physlib helium PhyslibAlpha/Mathematics/TauCeti/Analysis/InnerProductSpace/CourantFischer.lean
+Physlib lenses PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimEight.lean
+Physlib lenses PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean
+Physlib reversal PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/GeneratedByOne/PosInvertibility.lean
+Physlib lenses PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean
+Physlib shells PhyslibAlpha/SpaceAndTime/Space/Surfaces/SolidCylinder.lean
+Physlib shells PhyslibAlpha/SpaceAndTime/Space/Surfaces/SphericalShell.lean
+Physlib reversal scripts/lint/exemptions/spellingWords.txt
+Physlib eligible_files 2070 hit_totals {'lenses': 6, 'fresnel': 2, 'reversal': 5, 'helium': 3, 'shells': 2}
+archive Physlib 2124 4788b7654d19f263853665443fca9f2e52e9c21b26c405ad08f1db4b2db0d4e3
+ProofNet reversal benchmark/test.jsonl
+ProofNet reversal benchmark/valid.jsonl
+ProofNet film calc_perplexity/results/gptj_all.txt
+ProofNet film calc_perplexity/results/gptj_arxiv.txt
+ProofNet film calc_perplexity/results/proofgpt-1.3b_all.txt
+ProofNet film calc_perplexity/results/proofgpt-1.3b_arxiv.txt
+ProofNet film calc_perplexity/results/proofgpt-6.7b_all.txt
+ProofNet film calc_perplexity/results/proofgpt-6.7b_arxiv.txt
+ProofNet film calc_perplexity/results/pythia-1.4b_arxiv.txt
+ProofNet film calc_perplexity/results/pythia-6.7b_all.txt
+ProofNet film calc_perplexity/results/pythia-6.7b_arxiv.txt
+ProofNet reversal eval/results/codex_12shot_formalize/out.jsonl
+ProofNet reversal eval/results/codex_12shot_informalize/out.jsonl
+ProofNet reversal eval/results/gpt4_12shot_formalize/out.jsonl
+ProofNet reversal eval/results/proofgpt-1.3b_6shot_formalize/out.jsonl
+ProofNet reversal eval/results/proofgpt-1.3b_6shot_informalize/out.jsonl
+ProofNet reversal eval/results/proofgpt-6.7b_6shot_formalize/out.jsonl
+ProofNet reversal eval/results/proofgpt-6.7b_6shot_informalize/out.jsonl
+ProofNet reversal eval/results/proofgpt_backtranslate/out.jsonl
+ProofNet reversal eval/results/pythia-1.4b_6shot_formalize/out.jsonl
+ProofNet reversal eval/results/pythia-1.4b_6shot_informalize/out.jsonl
+ProofNet reversal eval/results/pythia-6.9b_6shot_formalize/out.jsonl
+ProofNet reversal eval/results/pythia-6.9b_6shot_informalize/out.jsonl
+ProofNet reversal eval/results/pythia_backtranslate/out.jsonl
+ProofNet reversal eval/results/retrieval/out.jsonl
+ProofNet reversal eval/results/valid_codex_12shot_formalize/out.jsonl
+ProofNet reversal eval/results/valid_retrieval/out.jsonl
+ProofNet reversal train_backtranslation/make_data/docgen_export_parsed/docgen_export_full_parsed.jsonl
+ProofNet reversal train_backtranslation/make_data/finetune_splits/docgen_export_test.jsonl
+ProofNet reversal train_backtranslation/make_data/finetune_splits/docgen_export_valid.jsonl
+ProofNet eligible_files 176 hit_totals {'reversal': 21, 'film': 9}
+archive ProofNet 316 0194767e3ece6b6c76f4f71677f29db4bec5b1671d47e1375a59ec44fb2f87cf
+QuantumLean-Bench eligible_files 56 hit_totals {}
+archive QuantumLean-Bench 100 e3ff6c04ae951d3dc4f45f71e729db9b223cb9f3586e4517e5fc89adaf64834b
+compfiles reversal Compfiles/Imo2008P6.lean
+compfiles eligible_files 685 hit_totals {'reversal': 1}
+archive compfiles 702 8cdab644ade2648cf041b5608c3755febc0617effef59b62f93d2778d7d80f1b
+math reversal Batch02/VERIFICATION.txt
+math reversal Batch02/axiom-studies-sources.md
+math reversal Batch03/LIGHT_REVIEW.md
+math film Batch03/VERIFICATION.txt
+math reversal Batch05/LIGHT_REVIEW.md
+math reversal Batch06/LIGHT_REVIEW.md
+math forces Batch06/VERIFICATION.txt
+math reversal Batch06/VERIFICATION.txt
+math forces Batch06/axiom-local-screen.md
+math reversal Batch07/LIGHT_REVIEW.md
+math film Batch07/VERIFICATION.txt
+math reversal Batch07/axiom-studies-sources.md
+math reversal Batch07/geometry-sources.md
+math reversal Batch08/LIGHT_REVIEW.md
+math reversal Batch08/README.md
+math reversal Batch08/VERIFICATION.txt
+math reversal Batch08/axiom-studies-sources.md
+math film Batch10/VERIFICATION.txt
+math reversal Batch12/LIGHT_REVIEW.md
+math reversal Batch13/LIGHT_REVIEW.md
+math reversal Batch13/README.md
+math reversal Batch13/VERIFICATION.txt
+math film Batch13/VERIFICATION.txt
+math reversal Batch14/LIGHT_REVIEW.md
+math reversal Batch14/axiom-studies-sources.md
+math reversal Batch15/LIGHT_REVIEW.md
+math reversal Batch16/LIGHT_REVIEW.md
+math film Batch17/VERIFICATION.txt
+math film Batch20/LIGHT_REVIEW.md
+math film Batch20/VERIFICATION.txt
+math reversal Batch21/LIGHT_REVIEW.md
+math reversal Batch21/axiom-studies-sources.md
+math reversal Batch21/geometry-sources.md
+math reversal Batch23/README.md
+math reversal Batch23/VERIFICATION.txt
+math film Batch23/VERIFICATION.txt
+math film Batch23/contest-source-sha256.txt
+math film Batch23/contest-sources.md
+math film Batch23/contest-verification.txt
+math reversal Batch24/axiom-studies-sources.md
+math reversal Batch24/contest-notes.md
+math film Batch24/journal-author-SHA256SUMS.txt
+math forces CATALOG.csv
+math reversal CATALOG.csv
+math film CATALOG.csv
+math reversal Errata/GaoHouRadiusDistanceErratum.lean
+math reversal Errata/VERIFICATION.txt
+math film Errata/VERIFICATION.txt
+math reversal HistoricalAudit/formal-targets.csv
+math reversal HistoricalAudit/missing-formal-targets.md
+math reversal LeanMathProofs.lean
+math reversal LeanMathProofs/Batch08/FNormSpace.lean
+math reversal LeanMathProofs/Batch14/TreeLocationRule.lean
+math forces QualityAudit/inventory.csv
+math reversal QualityAudit/inventory.csv
+math film QualityAudit/inventory.csv
+math reversal README.md
+math reversal SOURCES.md
+math forces Topics/TOPICS.csv
+math reversal Topics/TOPICS.csv
+math film Topics/TOPICS.csv
+math forces Topics/algebra-structures.md
+math reversal Topics/analysis-inequalities.md
+math reversal Topics/assignments.csv
+math reversal Topics/decision-economics.md
+math reversal Topics/discrete-combinatorics.md
+math reversal Topics/geometry-topology.md
+math reversal Topics/number-algebra.md
+math eligible_files 1928 hit_totals {'reversal': 46, 'film': 16, 'forces': 6}
+archive math 1993 eb2f9bbb8bba8bbbf4762e0dbd5a938c5257b4b9704694bdb9c56eecb317ab81
+miniF2F eligible_files 493 hit_totals {}
+archive miniF2F 497 b2015c6a2f33b575472bc092dc9e461afb62e17043948ec2f2a0c49b271a48d0
+Workbook 140214 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c
+Workbook gap 1 [67612]
+Workbook helium 0 []
+Workbook forces 0 []
+Workbook reversal 0 []
+Workbook lenses 0 []
+Workbook disks 0 []
+Workbook film 1 [82132]
+Workbook conical 0 []
+Workbook capacitor 0 []
+Workbook shells 0 []
+Workbook cement 0 []
+Workbook steinhart 0 []
+Workbook pv 0 []
+Workbook doolittle 0 []
+Workbook fresnel 0 []
+Workbook casson 0 []
+Workbook oswin 0 []
+Workbook parker 0 []
+Workbook ostwald 0 []
+Workbook manning 0 []
