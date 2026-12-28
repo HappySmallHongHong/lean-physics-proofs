@@ -1,0 +1,84 @@
+Batch12: exact Lean 4.19.0 compiler 6caaee842e94, Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
+Source manifest SHA-256 d956443dafc3b912bdec35b109eee0472fe9507a93ca43bb83b76aa97c0a495b. 21 exact source modules; 20 main, one correction not counted. 31 direct named reports, all standard-only, strict exit0. Independent root replay all 21 exact source/log bytes match, raw archive SHA054945055004641b04fccc6824bf7de6606b1abc6f30192642ebdc176ce632a4. Independent reviewer final archive SHAe3f8fb2b768ad3513140939603912867cd6c1cff00d44a3f681eca833f7775bd.
+
+=== PB2015Q09 SHA256 7896f3e14b892730f57f9bdd3c48eb9792e974ba90d53f577d19665c5156e807 | STRICT EXIT=0 | 4 direct named audits | raw log SHA256 611e63702f89c1e39ca24c0a5340fdf8f12c5938d815d546a5537ee25f3c082b ===
+'PhysicsBatch12.PB2015Q09.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q09.falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q09.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q09.source_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q19 SHA256 bfe7250097248450a1838c5dba189ea813ad465a1d5c11c397f3c109e044b926 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 b059554f01e9f4b17fac585e6ec8d5c97140b2ba5cf542d735cc7be6a1ef0521 ===
+'PhysicsBatch12.PB2015Q19.helium_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q24 SHA256 251a0ddfa724493fca50994f6ff9962713a1b77f3ea68915885c8da0a38b77e6 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 1c4f94c533c56d8171af76328a0d5fd030d37c6b9552712b50ae75fa1e64dc98 ===
+'PhysicsBatch12.PB2015Q24.force_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q32 SHA256 f1204ea01ce5fc56d7affb646d17408c76d3c064f0af4079adfffb07ebee1ec1 | STRICT EXIT=0 | 3 direct named audits | raw log SHA256 d57b13937ad026c95267af3df035898b8eb1a21903ebbd5e863d323784a33777 ===
+'PhysicsBatch12.PB2015Q32.no_reversal_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q32.turn_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q32.unique_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q34 SHA256 95e3624bef344c0cb900e2681f80640af346b76e4cbf7a7565c32e25234e290b | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 d0d1442c32a72fb6694cbc6f7be5e4cd301205c4300f930668a6b4c98bbbd7fa ===
+'PhysicsBatch12.PB2015Q34.regimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q35 SHA256 9de0a65f71e39558d662fccff6951bec80f73ff7cc58c9d2f834a4ca5138b0b2 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 2ad0edd6024f5dcd540a5f9d8d22f395402f6dccc8e697a8e0aff4b47019a7d1 ===
+'PhysicsBatch12.PB2015Q35.equal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q38 SHA256 d3077568a0ea375bb4ff43d11a5a3dc8d63d7d09110279bfef3e6b930a525191 | STRICT EXIT=0 | 2 direct named audits | raw log SHA256 2a11a80b6539715f35bfcafb7f7143db9ef424103764b3be6b504fa8fc59bda9 ===
+'PhysicsBatch12.PB2015Q38.thickness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q38.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q40 SHA256 ece5d10f9cc147c12d3eaf17fb2eca39ba73d26cec061e242fc91ea64ce1f9bc | STRICT EXIT=0 | 2 direct named audits | raw log SHA256 b811cb6396090978b8ee88b73d74dd956d8d0b9eab434b57a619d842220d7ff8 ===
+'PhysicsBatch12.PB2015Q40.tension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q40.unique_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q45 SHA256 5739bc174ffa12e3f2e873cc3e702cab2ff28087413b55db8e0411f1cfad1333 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 a087e1ac6b5651154ce885d97f0d4e4bc9cfb9d36890599f5b1ad9a7798b386b ===
+'PhysicsBatch12.PB2015Q45.insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q48 SHA256 27d5e09c8b3e7cfd0f7f895888472bb143c30d7797e7320c09f78bb39a22b996 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 60046e64452dc3f9c9379316da4703dd08c4ee07abdeae55503bbf4d0df98485 ===
+'PhysicsBatch12.PB2015Q48.charge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PB2015Q43Erratum SHA256 7dabe78415963159dcc41228cc3df075a4097094fc47fb6438ee4fe67781ea9e | STRICT EXIT=0 | 2 direct named audits | raw log SHA256 370b9d5dfa789980387566a6bc1161af15451a3f721dc100588c69b49f51b640 ===
+'PhysicsBatch12.PB2015Q43Erratum.sign_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.PB2015Q43Erratum.both_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== CementSorptivity SHA256 23459551599753cc5c4804efe5ee9fa322989a4bf320099260477dad04c9df0d | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 47d86d332dde5c979d21b16f9d7dd1ed46907f429c254eedc0fbed8e9538ca8d ===
+'PhysicsBatch12.CementSorptivity.two_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SteinhartHartCalibration SHA256 880bafed002571ab19f4c927c5518b1705d2fa4e0ca50ebea82aabb361bd3fcc | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 9387e5bb161218b732da11f003e402bc335911ee61cd1972cdb565bbf371d2f8 ===
+'PhysicsBatch12.SteinhartHartCalibration.unique_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PVNOCTConcavity SHA256 dc576c7275c8c3b0644164418fdc20c8936faf8467ea2c170c725c2ec56d86ed | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 2e4121d1d02959e323f1e667734975dc74e95b961d03b22e1a30cbb4a8d7a731 ===
+'PhysicsBatch12.PVNOCTConcavity.midpoint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== DoolittleWaldenHumidity SHA256 d502a6accb1d1b473920c44fc5b94c4c1991b8a08b2d96538f973340f0026dd2 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 e0098f7a0a8d7e368f5780e1a8fdbf10c11021ad9183f5e5e7f57ecb62af56ca ===
+'PhysicsBatch12.DoolittleWaldenHumidity.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FresnelFruitInverse SHA256 61dc029f57de81ba2ac10c7d9dda1bb292346435a6ca825b7a0e2180d86fc295 | STRICT EXIT=0 | 2 direct named audits | raw log SHA256 c28ffce835be136fed7d3d6fdc6017f9665feb92076c99903eef0045733ae77a ===
+'PhysicsBatch12.FresnelFruitInverse.reciprocal_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.FresnelFruitInverse.lower_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== CassonChocolateCalibration SHA256 5bea483eb535338c5798bff054400d8f50f5db084430657c3a97ca135298aca0 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 419fbad3f4a5ab9231d05019acc00fc0a7a175b511829bf375b4576ba58128ff ===
+'PhysicsBatch12.CassonChocolateCalibration.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== OswinPeaStarch SHA256 d29d19e803b3cfc529ee689bf31ceba4420c8579bcebf98c8d77659134d43b89 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 34bcd3f61fc82670db1762c9e54cf526b62203876994ff0e98cbaa51c73537ee ===
+'PhysicsBatch12.OswinPeaStarch.reciprocal_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ParkerSurfaceThickness SHA256 2d5ab78a8a8881436a68ed5c2fb1ed1ab41c712d42cccd3a090cb872ca7c5970 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 775a87bcd34376687043a4dcb276e07eab2a66d404702ff29c69850100d09f52 ===
+'PhysicsBatch12.ParkerSurfaceThickness.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== OstwaldWineDensity SHA256 01354f26df387f2ce23c09adb51057acf02c00992f1ee119f91f39aca2eccb51 | STRICT EXIT=0 | 2 direct named audits | raw log SHA256 3a26e15ac797cf8ee6137e9abae891b67dfc90492f00f51f412f162a4688725d ===
+'PhysicsBatch12.OstwaldWineDensity.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsBatch12.OstwaldWineDensity.reversal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== RiverManningComparison SHA256 01e75340bbc0198737a9bad545d51272a59a29cb88678a6801e0dc016937e5b1 | STRICT EXIT=0 | 1 direct named audits | raw log SHA256 e38c1135198603e7947f531f16df12c747fc22695bedbcbf0914f03c4505fd35 ===
+'PhysicsBatch12.RiverManningComparison.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+## Local aggregate status
+Actual full local `lake build` EXIT=0, [3060/3061] Built PhysicsPilot; Build completed successfully. 238 catalogued source .olean files and one aggregate PhysicsPilot.olean exist. Pinned compiler and existing exact Mathlib.Tactic official cache (2781/2781 downloads) restored once; seven historical missing imports supplemented using the same exact official cache (29/29 success). Build ran CPUs6–8, LEAN_NUM_THREADS=3, minimum-available-memory guard 2GiB not triggered. Actual full log 483 standard-only report instances +1 axiom-free, zero errors/warnings/sorryAx/Lean.ofReduceBool; all 31 B12 unique direct reports included. Raw full build and cache output in INTEGRATED_BUILD_LOGS.zip. Hosted verification not yet run, do not claim GitHub publication.
+
+4043b30b97baf0c09383d4f42eebb19c3bf2f05284dd6d5c5376806090f1e173  B12_FULL_BUILD.actual.log
+98411a4b71aec37e22d43d24bfb97138cc844f0268c165ec64b0c4bc4a84a74d  B12_SUPPLEMENTAL_CACHE.actual.log
+
+Both actual catalogue/topic guards PASS, 224 main +14 separate corrections; all 217 old source and prior QualityAudit bytes unchanged.
