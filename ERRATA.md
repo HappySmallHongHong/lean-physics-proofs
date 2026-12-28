@@ -69,3 +69,7 @@ These are independently proven source-local observations, not organizer-issued c
 ## Batch08 — linked 2019 source observation (not separately counted)
 
 - AAPT 2019 Q24 [exam p6](https://www.aapt.org/Programs/PhysicsBowl/upload/2019-PhysicsBowl-Exam.pdf#page=6) and [official p2](https://www.aapt.org/Programs/PhysicsBowl/upload/2019-PhysicsBowl-Answers-with-solutions_Revised-2.pdf#page=2): bottom-right 36mA is associated with the 200Ω resistor, not the 400Ω upper resistor mistakenly repeated in the explanation. The diagram, KCL and Ohm-law derivation yield correct answer B. [Lean model](PhysicsPilot/Batch08/PB2019Q24Q25.lean). Not an organizer-issued correction.
+
+## Batch 12 — separate signed-component ambiguity (not counted)
+
+- [PB2015Q43Erratum](PhysicsPilot/Batch12/PB2015Q43Erratum.lean): [original exam p10](https://aapt.org/Programs/PhysicsBowl/upload/2015-PhysicsBowl-Final.pdf#page=10), [official p6](https://www.aapt.org/Programs/PhysicsBowl/upload/PhysicsBowl_2015_Solutions.pdf#page=6). The data determine y-momentum square224, so both ±√224 satisfy the stated model; B≈15 is the positive magnitude. No y-direction premise, hence signed ambiguity only; not a claim that multiple-choice magnitude or official key is false. See [scope](Batch12/SOURCES.md).
