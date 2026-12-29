@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0360.lean
+SHA256: 640826daa245e9778ee72cc10d26ff3497535388662a83de02d7d0d0d6f67b84
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0360.olean PhysicsPilot/Range0351_0400/N0360.lean
+'PhysicsPilot.Range0351_0400.N0360.odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0360.fraction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0360.clarity_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

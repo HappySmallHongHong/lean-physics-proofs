@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0361.lean
+SHA256: 9a9a562b52e9c81e8e62eb37f59a78ceeabe75e8dda6f5c8dcf1f31c0e977c2c
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0361.olean PhysicsPilot/Range0351_0400/N0361.lean
+'PhysicsPilot.Range0351_0400.N0361.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0361.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0361.epicenter_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

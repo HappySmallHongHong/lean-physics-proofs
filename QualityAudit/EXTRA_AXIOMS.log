@@ -1,4 +1,4 @@
-Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
 Source: QualityAudit/ExtraAxiomAudit.lean
 SHA256: ad491c42dc07cf0d0ff86419f50c837d14f28ef7b419fec7a5ccb2999ca7eb3f

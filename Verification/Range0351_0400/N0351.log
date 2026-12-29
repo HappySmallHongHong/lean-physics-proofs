@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0351.lean
+SHA256: 2156cb5bd2f91da84ad2ad205a0f473c65570b81e118135a610c6a0855457f98
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0351.olean PhysicsPilot/Range0351_0400/N0351.lean
+'PhysicsPilot.Range0351_0400.N0351.gamma_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0351.ratio_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0351.ratio_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

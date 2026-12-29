@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0350.lean
+SHA256: 78479505c22b01814e473e1128be921986485189fd0bd15b90fe61949a70107d
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0350.olean PhysicsPilot/Range0301_0350/N0350.lean
+'PhysicsPilot.Range0301_0350.N0350.simplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0350.source_voltage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0350.positive_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

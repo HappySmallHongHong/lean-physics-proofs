@@ -1,0 +1,11 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0364.lean
+SHA256: bcbfb04b311cdeddf1197cc39c542f0a17bdb30afd8b473e80b7b97b627c02b6
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0364.olean PhysicsPilot/Range0351_0400/N0364.lean
+'PhysicsPilot.Range0351_0400.N0364.fit_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0364.anisotropy_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0364.directional_ratio_increasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
