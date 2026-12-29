@@ -34,3 +34,5 @@ Renumbering uses a private one-to-one mapping and exact inverse byte comparison 
 [Source fidelity and bounded public prior-art review for N0285–N0304](N0285_N0304.md) documents 20 further conditional mathematical models, current actual public math/physics search snapshots and conservative exclusions. Earlier 284 main models and 14 independent correction sources and their logs remain exact.
 
 [Source fidelity and bounded public prior-art review for N0305–N0324](N0305_N0324.md) documents 20 further source-specific conditional models, refreshed corpus comparisons and conservative exclusions. Earlier 304 main and 14 correction sources and logs remain exact.
+
+[Source fidelity and bounded public-prior-art review for N0325–N0344](N0325_N0344.md) documents 20 conditional source-specific models, refreshed exact current corpus scans, and conservative exclusions including the overlapping Fox draft. Earlier 324 main and 14 correction source/log bytes remain exact.
