@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0264.lean
+SHA256: 670d2ceff7edb2dd66eb2b9c1c169d10366d9505bab88596e62a918fa35c3c4f
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0264.olean PhysicsPilot/Range0251_0300/N0264.lean
+'PhysicsPilot.Range0251_0300.N0264.temperature_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0264.moisture_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0264.moisture_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

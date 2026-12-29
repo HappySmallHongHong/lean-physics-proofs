@@ -1,14 +1,14 @@
 # 当前编号核验 / Current numbered verification
 
-The 244 main models and 14 correction modules were freshly compiled from their numbered source files, with Lean 4.19.0 (commit 6caaee842e94) and pinned Mathlib (c44e0c8ee63ca166450922a373c7409c5d26b00b). Every per-ID log is actual compiler output from a clean isolated object directory, with the exact source SHA and EXIT=0. The full numbered aggregate imports all 258 freshly compiled modules and also compiled successfully. This local run used direct Lean compiler invocations with the pinned mathlib dependency cache; the hosted workflow reproduces the aggregate via Lake and rechecks the individual modules.
+The 264 main models and 14 separate correction modules were compiled freshly from the exact numbered sources in a clean isolated object directory. Lean 4.19.0 (commit 6caaee842e94), pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b. The 258 previously accepted module logs exactly reproduce their earlier compiler output; the 20 new modules and all of their 50 named theorem reports are newly generated. The full aggregate imports all 278 freshly compiled modules; additional public helper audit was also executed. This local run uses direct Lean invocation with the pinned dependency cache; the hosted workflow reproduces the aggregate via Lake and checks individual modules.
 
 - [Canonical catalog](../CATALOG.csv)
 - [Actual aggregate compile log](AGGREGATE.log)
 - [Actual supplementary QA log](../QualityAudit/EXTRA_AXIOMS.log)
 - [All log hashes](MANIFEST.sha256)
 - [Named theorem inventory](../QualityAudit/AXIOM_INVENTORY.csv)
+- [Source and public-prior-art review](../Provenance/N0245_N0264.md)
 
-All 535 named theorem reports: 534 standard-only, 1 axiom-free. This includes the 11 additional non-semantic print statements for pre-existing helper theorems. The supplemental seven reports are repeat checks; neither helper audits nor corrections increase the main count. No nonstandard axiom dependency and no warning or error in the successful proof compiler outputs.
+All 585 named theorem reports: 584 standard-only, 1 axiom-free. The supplementary seven reports repeat previously counted helper checks. Neither a helper declaration nor a correction increases the main count. No warning or error, no nonstandard axiom. Conditional proof validation, not empirical confirmation.
 
-Run the catalogue and recorded-verification checkers to cross-check current logs and hashes. The compiler emits long axiom dependency lists across line breaks; our parser validates multiline output without skipping declarations or modifying raw compiler logs.
-
+The Python checker validates exact declaration coverage, multiline axiom lists, source and log SHA-256, aggregate hash, and inventory. Hosted CI is the subsequent acceptance step.

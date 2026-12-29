@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0254.lean
+SHA256: 35ab1d6b3c7609955633de0ab256d942cffd186aca2229c95d8b9656de5058a6
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0254.olean PhysicsPilot/Range0251_0300/N0254.lean
+'PhysicsPilot.Range0251_0300.N0254.flux_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0254.interior_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
