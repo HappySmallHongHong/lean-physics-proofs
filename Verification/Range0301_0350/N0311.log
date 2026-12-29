@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0311.lean
+SHA256: 6ce4b3d381408916d09afc33482ba54862ab2f46eefd6540b01b45cca2d83809
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0311.olean PhysicsPilot/Range0301_0350/N0311.lean
+'PhysicsPilot.Range0301_0350.N0311.initial_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0311.final_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
