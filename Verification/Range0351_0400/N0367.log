@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0367.lean
+SHA256: 42a055261e8170032c63e2fbc05184431d0f2782cb6fcebfa360a4dd4b042c96
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0367.olean PhysicsPilot/Range0351_0400/N0367.lean
+'PhysicsPilot.Range0351_0400.N0367.melted_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0367.unique_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0367.source_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

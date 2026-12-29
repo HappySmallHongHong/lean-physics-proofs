@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0366.lean
+SHA256: e727c6831c7390ce7c76cb96c34de69a9a869473f747e298b39d0d3c05bfb1e4
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0366.olean PhysicsPilot/Range0351_0400/N0366.lean
+'PhysicsPilot.Range0351_0400.N0366.adjacent_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0366.source_wavelength_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

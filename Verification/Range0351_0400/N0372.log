@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0372.lean
+SHA256: 53f25b1e5011c83732c8d5a0d7dcd0804216d90b2cbcaabf668c6c6fda0d7c7b
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0372.olean PhysicsPilot/Range0351_0400/N0372.lean
+'PhysicsPilot.Range0351_0400.N0372.upper_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0372.join_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0372.rounded_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0372.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

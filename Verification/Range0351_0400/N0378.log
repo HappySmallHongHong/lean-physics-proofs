@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0378.lean
+SHA256: 6a40b8deed35135290eddd7a00494cf554d6b78a7322a71f7581919313dc8a62
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0378.olean PhysicsPilot/Range0351_0400/N0378.lean
+'PhysicsPilot.Range0351_0400.N0378.positive_difference_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0378.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0378.rounded_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

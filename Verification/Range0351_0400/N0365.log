@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0365.lean
+SHA256: ed48ba80d0e25be3a08eaaa2d56119ebf70ffe4fbc3a02380de546b5efbc1064
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0365.olean PhysicsPilot/Range0351_0400/N0365.lean
+'PhysicsPilot.Range0351_0400.N0365.horizontal_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0365.vertical_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0365.increasing_descent_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

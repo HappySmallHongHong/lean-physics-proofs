@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0382.lean
+SHA256: 1ec0763ae47125db0af52e54533a9c24d7db99008468a030740793b83d8337d3
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0382.olean PhysicsPilot/Range0351_0400/N0382.lean
+'PhysicsPilot.Range0351_0400.N0382.reciprocal_or_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0382.upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0382.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
