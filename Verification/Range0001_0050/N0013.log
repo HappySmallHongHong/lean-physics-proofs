@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0013.lean
+SHA256: 6514a1ff18196954a960c209add85801047afd13e716265e5c1adaed0ec3318d
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0013.olean PhysicsPilot/Range0001_0050/N0013.lean
+'PhysicsPilot.Range0001_0050.N0013.power_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0013.fourfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

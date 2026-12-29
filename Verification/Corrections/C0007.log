@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Corrections/C0007.lean
+SHA256: 48d412798c6b26213f46d3b76f9c249989930491501b006399fb34c74fe89d62
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Corrections/C0007.olean PhysicsPilot/Corrections/C0007.lean
+'PhysicsPilot.Corrections.C0007.slope_from_equation9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Corrections.C0007.printed_slope_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Corrections.C0007.concrete_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

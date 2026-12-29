@@ -1,0 +1,13 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0092.lean
+SHA256: 69bb6bf7d861f654aea4439a6951c79ff80d671020949552d62147ada68da375
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0092.olean PhysicsPilot/Range0051_0100/N0092.lean
+'PhysicsPilot.Range0051_0100.N0092.reaction_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0092.reaching_minimum_before_stops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsPilot.Range0051_0100.N0092.gap_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0092.grazing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0092.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

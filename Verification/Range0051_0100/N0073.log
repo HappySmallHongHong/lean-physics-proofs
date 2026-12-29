@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0073.lean
+SHA256: 57969533af9f1789a96416267961b49edda6a221b7660e884c8147f8a7979f09
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0073.olean PhysicsPilot/Range0051_0100/N0073.lean
+'PhysicsPilot.Range0051_0100.N0073.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0073.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

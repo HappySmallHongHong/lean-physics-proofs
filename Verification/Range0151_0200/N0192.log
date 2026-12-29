@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0151_0200/N0192.lean
+SHA256: eb9b4946086f6fc51322741e9dae4be3be434542f3131ca21dc4931dbe314a79
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0151_0200/N0192.olean PhysicsPilot/Range0151_0200/N0192.lean
+'PhysicsPilot.Range0151_0200.N0192.source_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0151_0200.N0192.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0151_0200.N0192.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

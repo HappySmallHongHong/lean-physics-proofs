@@ -5,11 +5,20 @@ on:
     paths:
       - 'PhysicsPilot.lean'
       - 'PhysicsPilot/**'
+      - 'Verification/**'
+      - 'QualityAudit/**'
+      - 'Topics/**'
+      - 'Provenance/**'
+      - '编号目录.md'
+      - '编号文件夹.zip'
       - 'lean-toolchain'
       - 'lakefile.toml'
       - 'lake-manifest.json'
       - 'check.sh'
       - 'check_catalog.py'
+      - 'check_verification.py'
+      - 'generate_topics.py'
+      - 'generate_numbered.py'
       - 'CATALOG.csv'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
@@ -21,7 +30,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -43,5 +52,5 @@ jobs:
           lake exe cache get "${modules[@]}"
       - name: Build all modules
         run: lake build
-      - name: Strict individual checks
+      - name: Strict numbered module and evidence checks
         run: bash check.sh

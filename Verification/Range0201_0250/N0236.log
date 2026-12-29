@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0236.lean
+SHA256: d2de0c0d9b5b5686356ccf37082c6540bfbfd7c03103dae83dd9bfcc1601408d
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0236.olean PhysicsPilot/Range0201_0250/N0236.lean
+'PhysicsPilot.Range0201_0250.N0236.image_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0236.unique_object' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

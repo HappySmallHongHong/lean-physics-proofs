@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Corrections/C0014.lean
+SHA256: 53d55c65326ff54c7c6c4eeecba8e539b6dc68bc0994687761ccc4d9d3626cdf
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Corrections/C0014.olean PhysicsPilot/Corrections/C0014.lean
+'PhysicsPilot.Corrections.C0014.sign_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Corrections.C0014.both_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

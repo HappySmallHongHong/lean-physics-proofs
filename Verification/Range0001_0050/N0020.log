@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0020.lean
+SHA256: dfff00461f5d29485961e5399c3eb4cc8551f384b4a609e9f545e8284dd7b2a5
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0020.olean PhysicsPilot/Range0001_0050/N0020.lean
+'PhysicsPilot.Range0001_0050.N0020.effProperties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0020.exactMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0020.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

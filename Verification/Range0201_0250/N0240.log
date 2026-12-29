@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0240.lean
+SHA256: f3c3d5819fc7d4496ec7fb9a4cb61ddfb06be715108a8ad8566a59ab85cbda3a
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0240.olean PhysicsPilot/Range0201_0250/N0240.lean
+'PhysicsPilot.Range0201_0250.N0240.observed_not_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0240.retarded_rate_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

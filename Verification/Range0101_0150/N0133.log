@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0133.lean
+SHA256: 8b20e74807fa7cc3a0a52236f68cba1787fd3b585d422c129de69dc2e2b0cebb
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0133.olean PhysicsPilot/Range0101_0150/N0133.lean
+'PhysicsPilot.Range0101_0150.N0133.first_order_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

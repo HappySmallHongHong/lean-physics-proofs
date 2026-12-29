@@ -1,0 +1,12 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0043.lean
+SHA256: b3450221856803772fe3d61a7357d2cef1bae54740060f756fcc8bfe09995343
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0043.olean PhysicsPilot/Range0001_0050/N0043.lean
+'PhysicsPilot.Range0001_0050.N0043.common_voltage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0043.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0043.dissipative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0043.initially_uncharged_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

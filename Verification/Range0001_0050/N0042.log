@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0042.lean
+SHA256: 279ca9eeb0e3667869705a8266b8987306e12ae817b37bb150b583608a7ae414
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0042.olean PhysicsPilot/Range0001_0050/N0042.lean
+'PhysicsPilot.Range0001_0050.N0042.rate_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0042.simplified_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0042.relaxation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0042.absolute_relaxation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

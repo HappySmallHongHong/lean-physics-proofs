@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0110.lean
+SHA256: 405ec906d42a049b6d223760d7940aa19d38590f07e4f2815cc4b870369fbf34
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0110.olean PhysicsPilot/Range0101_0150/N0110.lean
+'PhysicsPilot.Range0101_0150.N0110.mass_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0110.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

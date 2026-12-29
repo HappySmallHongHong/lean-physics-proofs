@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0151_0200/N0189.lean
+SHA256: 0033351065e6c083dc21964499f9f4f34db85939d9b1243bb660667afded09a4
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0151_0200/N0189.olean PhysicsPilot/Range0151_0200/N0189.lean
+'PhysicsPilot.Range0151_0200.N0189.same_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0151_0200.N0189.mass_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0151_0200.N0189.not_sticking_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

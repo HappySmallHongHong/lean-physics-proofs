@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0086.lean
+SHA256: 93fd80d6fda99fbd417a1b295ed48f8cd0a1f70b38a430dd51177491a7675169
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0086.olean PhysicsPilot/Range0051_0100/N0086.lean
+'PhysicsPilot.Range0051_0100.N0086.time_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0086.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

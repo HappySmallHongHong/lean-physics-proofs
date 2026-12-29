@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0151_0200/N0157.lean
+SHA256: 29e0ef708c87f30a9ea909d8249dcb6a93240b17d29e399f69cf32f30bf225fa
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0151_0200/N0157.olean PhysicsPilot/Range0151_0200/N0157.lean
+'PhysicsPilot.Range0151_0200.N0157.gap_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

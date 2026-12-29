@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0096.lean
+SHA256: fa4cd4475bab6ab232eaf597d866c52da7f733670c995b9fbd2be2d0e73a4761
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0096.olean PhysicsPilot/Range0051_0100/N0096.lean
+'PhysicsPilot.Range0051_0100.N0096.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0096.physical_cosines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0096.strict_wetting_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0096.equal_cosines_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,12 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0064.lean
+SHA256: 4a9a4423da787189ea14423cb66d5f6e3bf0107c0f9385df7a909f8f67df5194
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0064.olean PhysicsPilot/Range0051_0100/N0064.lean
+'PhysicsPilot.Range0051_0100.N0064.flow_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0064.rigid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0064.compliant_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0064.matched_flow_pressure_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

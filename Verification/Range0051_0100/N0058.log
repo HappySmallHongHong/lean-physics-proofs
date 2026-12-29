@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0058.lean
+SHA256: 690dc32376e8e7a7f82cb3cb87c0ca5867eca3555e60b3e3e6ac34b1024ccfb0
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0058.olean PhysicsPilot/Range0051_0100/N0058.lean
+'PhysicsPilot.Range0051_0100.N0058.resistance_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0058.balanced_width_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0058.balanced_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

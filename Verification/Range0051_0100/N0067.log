@@ -1,0 +1,19 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0067.lean
+SHA256: 0a7c53cececcc363b436ee54435bd09fc727a56dd8206eb85a740ebd94ef3d91
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0067.olean PhysicsPilot/Range0051_0100/N0067.lean
+'PhysicsPilot.Range0051_0100.N0067.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PhysicsPilot.Range0051_0100.N0067.0.PhysicsPilot.Range0051_0100.N0067.bounds5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.PhysicsPilot.Range0051_0100.N0067.0.PhysicsPilot.Range0051_0100.N0067.sqrt2bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.PhysicsPilot.Range0051_0100.N0067.0.PhysicsPilot.Range0051_0100.N0067.sqrt3bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.PhysicsPilot.Range0051_0100.N0067.0.PhysicsPilot.Range0051_0100.N0067.bounds35' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

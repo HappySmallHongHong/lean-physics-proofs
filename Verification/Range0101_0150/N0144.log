@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0144.lean
+SHA256: 82fd24cb9ac84042277dc2c5a80c86b0efa7490ed07ec80841b3fb0bcf32e457
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0144.olean PhysicsPilot/Range0101_0150/N0144.lean
+'PhysicsPilot.Range0101_0150.N0144.excess_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0117.lean
+SHA256: e70086db224bd9069fe203f8b3e2322804b6ce89cbe574d65262de19810634ee
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0117.olean PhysicsPilot/Range0101_0150/N0117.lean
+'PhysicsPilot.Range0101_0150.N0117.saturation_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0117.monotone_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0117.half_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0233.lean
+SHA256: 27793e3239fe5bdb790021f52e5f713956843c6a025106f7116a1b40667ebcc3
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0233.olean PhysicsPilot/Range0201_0250/N0233.lean
+'PhysicsPilot.Range0201_0250.N0233.velocity_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0233.averages_and_nonuniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0233.explicit_motion_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0124.lean
+SHA256: 8783b09d2b5bc3cc91e49735ebea34d0f41ca8d711c9c588d6293545f6977e69
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0124.olean PhysicsPilot/Range0101_0150/N0124.lean
+'PhysicsPilot.Range0101_0150.N0124.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0124.decreasing_same_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0124.full_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

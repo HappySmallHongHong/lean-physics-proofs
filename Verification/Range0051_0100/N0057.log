@@ -1,0 +1,11 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0057.lean
+SHA256: a1624279676022b1156da3878b83c648f1a41000b7a4f0f01ee5c0508bc6fce7
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0057.olean PhysicsPilot/Range0051_0100/N0057.lean
+'PhysicsPilot.Range0051_0100.N0057.cross_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0057.cross_strict_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0057.counter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0057.outlet_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0057.outlet_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

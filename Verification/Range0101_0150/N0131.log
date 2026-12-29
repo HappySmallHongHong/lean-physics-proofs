@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0131.lean
+SHA256: 1938d3e40f03e40972f1cd95f5b766660373d50b08d023d3a04d9abc0dbeaba0
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0131.olean PhysicsPilot/Range0101_0150/N0131.lean
+'PhysicsPilot.Range0101_0150.N0131.intensity_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0131.decibel_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

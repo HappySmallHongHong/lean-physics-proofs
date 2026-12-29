@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0022.lean
+SHA256: 174b98cd7b84ab56287d1f2061b54106ee475ca141d34f24ab607700eb886b6b
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0022.olean PhysicsPilot/Range0001_0050/N0022.lean
+'PhysicsPilot.Range0001_0050.N0022.blurFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0022.nearFar' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

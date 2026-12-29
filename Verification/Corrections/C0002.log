@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Corrections/C0002.lean
+SHA256: b61949f019ca661ecec255e76cc55980139868af34991541cafa09c327710152
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Corrections/C0002.olean PhysicsPilot/Corrections/C0002.lean
+'PhysicsPilot.Corrections.C0002.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Corrections.C0002.fieldDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

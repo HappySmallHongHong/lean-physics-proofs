@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Corrections/C0013.lean
+SHA256: ecfe1b0fb65dbe04cf72a406e468673e98ad9014335667182ad40c8da9f4ea20
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Corrections/C0013.olean PhysicsPilot/Corrections/C0013.lean
+'PhysicsPilot.Corrections.C0013.intended_temperature_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Corrections.C0013.exact_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

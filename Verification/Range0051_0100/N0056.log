@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0056.lean
+SHA256: 55a07b2e98373e5c23e09acbcf27813e62215d917763913e2bfc495d9303940d
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0056.olean PhysicsPilot/Range0051_0100/N0056.lean
+'PhysicsPilot.Range0051_0100.N0056.pressure_match_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0056.shape_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0056.fixed_aspect_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

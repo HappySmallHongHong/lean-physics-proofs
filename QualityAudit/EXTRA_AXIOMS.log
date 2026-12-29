@@ -1,0 +1,13 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: QualityAudit/ExtraAxiomAudit.lean
+SHA256: ad491c42dc07cf0d0ff86419f50c837d14f28ef7b419fec7a5ccb2999ca7eb3f
+Command: lean -DwarningAsError=true -o <isolated-build>/QualityAudit/ExtraAxiomAudit.olean QualityAudit/ExtraAxiomAudit.lean
+'PhysicsPilot.Range0001_0050.N0015.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0025.stored_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0026.positive_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.g_hasDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.g_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.g_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.pair_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0228.lean
+SHA256: 87bae7d0905e8a3b227e077612754991060e3a816ef9505a5f35c0755037995c
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0228.olean PhysicsPilot/Range0201_0250/N0228.lean
+'PhysicsPilot.Range0201_0250.N0228.mass_density_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0228.positive_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0228.mixture_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

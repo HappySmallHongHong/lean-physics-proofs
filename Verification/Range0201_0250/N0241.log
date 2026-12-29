@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0241.lean
+SHA256: d82d1f00241644bff7a740dd3c0871e1bf9fb9fdde5c32bad15e2574aa9a8bef
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0241.olean PhysicsPilot/Range0201_0250/N0241.lean
+'PhysicsPilot.Range0201_0250.N0241.mirrored_reflectance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0241.positive_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0241.inverse_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,11 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0074.lean
+SHA256: 215c1d76f94073e0b1fea5c68a29cc75c1799c9c9d7f18cf5fe21bc87743103a
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0074.olean PhysicsPilot/Range0051_0100/N0074.lean
+'PhysicsPilot.Range0051_0100.N0074.phase_and_inductive_reactance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsPilot.Range0051_0100.N0074.reactance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0074.regime' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

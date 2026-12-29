@@ -1,0 +1,11 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0128.lean
+SHA256: af8e89a2fabc0ddde2c95c334d225b5951b023482bd1ea8871b9c163f298bbf0
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0128.olean PhysicsPilot/Range0101_0150/N0128.lean
+'PhysicsPilot.Range0101_0150.N0128.decimal_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0128.endpoint_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0128.normalized_linear_uncertainty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

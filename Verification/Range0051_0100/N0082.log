@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0082.lean
+SHA256: 46761a17ccde33847f8fc5f96196ad7499d424235749b2725d642fff53b43813
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0082.olean PhysicsPilot/Range0051_0100/N0082.lean
+'PhysicsPilot.Range0051_0100.N0082.density_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0082.squared_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0082.equal_area_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0082.dark_density_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

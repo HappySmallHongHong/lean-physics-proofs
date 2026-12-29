@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0142.lean
+SHA256: 60f7ca22676829923d5212817178e67e094b0848cd43bdc54b039357fa6f2977
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0142.olean PhysicsPilot/Range0101_0150/N0142.lean
+'PhysicsPilot.Range0101_0150.N0142.identify_from_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0142.common_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

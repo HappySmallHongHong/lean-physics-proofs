@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0129.lean
+SHA256: 170c2d79627483be3406e30d62005523144da6ff6e2b168a902d5315189ce7ed
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0129.olean PhysicsPilot/Range0101_0150/N0129.lean
+'PhysicsPilot.Range0101_0150.N0129.average_resistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

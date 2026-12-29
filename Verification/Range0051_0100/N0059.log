@@ -1,0 +1,12 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0059.lean
+SHA256: 4e4260c2267b051ec82f5f0a634084c426a03de7578b872a77e9e0acf9f78e59
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0059.olean PhysicsPilot/Range0051_0100/N0059.lean
+'PhysicsPilot.Range0051_0100.N0059.maximum_fill_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0059.voc_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0059.open_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0059.current_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0059.physical_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0059.positive_interior_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
