@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0339.lean
+SHA256: acd752661d80e37aa5be6593146d113a5d2fdfd9781a915b446cf410b8c708ec
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0339.olean PhysicsPilot/Range0301_0350/N0339.lean
+'PhysicsPilot.Range0301_0350.N0339.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0339.saturation_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

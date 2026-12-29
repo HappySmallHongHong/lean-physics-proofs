@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0336.lean
+SHA256: cf0db7b0538ecddd09e9f82f8e01c688a3451e8cbadd21c7758f399d03cc46e2
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0336.olean PhysicsPilot/Range0301_0350/N0336.lean
+'PhysicsPilot.Range0301_0350.N0336.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0336.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0336.bound_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
