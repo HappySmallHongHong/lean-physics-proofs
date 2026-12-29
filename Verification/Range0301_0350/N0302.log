@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0302.lean
+SHA256: a9c1fc3736b58d69614356f1fda806e085353335064f7f03e1efebe60b6d022d
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0302.olean PhysicsPilot/Range0301_0350/N0302.lean
+'PhysicsPilot.Range0301_0350.N0302.reciprocal_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0302.wavelength_asymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

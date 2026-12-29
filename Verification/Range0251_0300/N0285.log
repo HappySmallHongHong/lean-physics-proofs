@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0285.lean
+SHA256: a50fa697576f2e8ca8290d7a09fbb3c4a805064a70cfecd9efdf59d10c72fea2
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0285.olean PhysicsPilot/Range0251_0300/N0285.lean
+'PhysicsPilot.Range0251_0300.N0285.joined_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

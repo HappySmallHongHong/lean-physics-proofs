@@ -6,16 +6,16 @@
 
 ## 当前内容 / Contents
 
-284 个主模型（1–284）及 14 个独立勘误（C0001–C0014，不计入主项）。总计 298 个模型或勘误 Lean 模块。每个模型的文件名、命名空间、导入路径及当前真实编译日志共用同一编号。例如 1 对应 [N0001 源码](PhysicsPilot/Range0001_0050/N0001.lean) 和 [N0001 日志](Verification/Range0001_0050/N0001.log)，主项每 50 个为一组，最后一个组目前到 284。勘误另见 [ERRATA](ERRATA.md)，不会占用主编号。
+304 个主模型（1–304）及 14 个独立勘误（C0001–C0014，不计入主项）。总计 318 个模型或勘误 Lean 模块。每个模型的文件名、命名空间、导入路径及当前真实编译日志共用同一编号。例如 1 对应 [N0001 源码](PhysicsPilot/Range0001_0050/N0001.lean) 和 [N0001 日志](Verification/Range0001_0050/N0001.log)，主项每 50 个为一组，最后一个组目前到 304。勘误另见 [ERRATA](ERRATA.md)，不会占用主编号。
 
-The mathematical deductions are conditional on explicit idealized physical hypotheses. Original source labels and source URLs remain attached to each ID; The earlier 264 main models and 14 corrections remain byte-identical; the 20 new entries have distinct source-specific conditional statements.
+The mathematical deductions are conditional on explicit idealized physical hypotheses. Original source labels and source URLs remain attached to each ID; The earlier 284 main models and 14 corrections remain byte-identical; the 20 new entries have distinct source-specific conditional statements.
 
 ## Browse
 
-- [1–284 numbered index](编号目录.md)
+- [1–304 numbered index](编号目录.md)
 - [Subject classification](Topics/README.md) and [machine-readable topic index](Topics/TOPICS.csv)
 - [Current verification](Verification/README.md) and [QA](QualityAudit/README.md)
-- [Source and prior-art provenance](Provenance/PRIOR_ART.md), [historical source-lock digest index](Provenance/HISTORICAL_SOURCE_LOCK.csv), [N0245–N0264 source review](Provenance/N0245_N0264.md), [N0265–N0284 source review](Provenance/N0265_N0284.md)
+- [Source and prior-art provenance](Provenance/PRIOR_ART.md), [historical source-lock digest index](Provenance/HISTORICAL_SOURCE_LOCK.csv), [N0245–N0264 source review](Provenance/N0245_N0264.md), [N0265–N0284 source review](Provenance/N0265_N0284.md), [N0285–N0304 source review](Provenance/N0285_N0304.md)
 - [Contribution instructions](CONTRIBUTING.md), [release checklist](RELEASE_CHECKLIST.md)
 
 ## Reproduce
@@ -26,7 +26,7 @@ Pinned Lean 4.19.0 (6caaee842e94) and Mathlib c44e0c8ee63ca166450922a373c7409c5d
     lake build
     bash check.sh
 
-The current verification records are independently checkable by source hash, recorded compiler output and a deterministic catalog/index checker. All 630 named theorem declarations, including 11 previously separately audited helper theorems, have explicit axiom reports. Standard permitted axioms are propext, Classical.choice and Quot.sound only, or none. No new theorem is counted from helper audits.
+The current verification records are independently checkable by source hash, recorded compiler output and a deterministic catalog/index checker. All 685 named theorem declarations, including 11 previously separately audited helper theorems, have explicit axiom reports. Standard permitted axioms are propext, Classical.choice and Quot.sound only, or none. No new theorem is counted from helper audits.
 
 ## Rights
 

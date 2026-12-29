@@ -1,0 +1,11 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0295.lean
+SHA256: 9a952ae3f3ac705edf43676d3b2807fd3f09030afc663f419ce7b6fd986cb542
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0295.olean PhysicsPilot/Range0251_0300/N0295.lean
+'PhysicsPilot.Range0251_0300.N0295.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0295.strict_monotone_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0295.negative_cubic_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

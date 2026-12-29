@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0291.lean
+SHA256: 3d7d44ed18d9a5530e3b97277fd913164a8c2c3545efded2ff8705e129229ed4
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0291.olean PhysicsPilot/Range0251_0300/N0291.lean
+'PhysicsPilot.Range0251_0300.N0291.adjustment_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0291.equal_when_total_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0291.adjustment_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

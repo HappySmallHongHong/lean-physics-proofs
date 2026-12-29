@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0286.lean
+SHA256: 62507f3e44e42c3ddb3de9497ed28bbbbca80067ac059ce33da4c764b7957f06
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0286.olean PhysicsPilot/Range0251_0300/N0286.lean
+'PhysicsPilot.Range0251_0300.N0286.symmetric_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0286.left_friction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0286.source_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
