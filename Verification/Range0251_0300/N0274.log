@@ -1,0 +1,14 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0274.lean
+SHA256: 197841e46eb04f456393a39b0d09388e418d6b728627c9606ea3a78d59b735ae
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0274.olean PhysicsPilot/Range0251_0300/N0274.lean
+'PhysicsPilot.Range0251_0300.N0274.radius_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0274.positive_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0274.printed_decimal_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsPilot.Range0251_0300.N0274.printed_decimal_boundary_larger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

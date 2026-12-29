@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0278.lean
+SHA256: 52b4fbdb6b79bcc33c49d1e9f061f752b4652fb264e94b3c31380c1edb899dfc
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0278.olean PhysicsPilot/Range0251_0300/N0278.lean
+'PhysicsPilot.Range0251_0300.N0278.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0278.rate_above_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0278.declining_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

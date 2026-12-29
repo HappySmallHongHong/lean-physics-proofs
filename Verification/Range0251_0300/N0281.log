@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0281.lean
+SHA256: 8a98d4c17bec21258ddaa1610ccbd70de34e2f7bf97801fccf9e685fe0078473
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0281.olean PhysicsPilot/Range0251_0300/N0281.lean
+'PhysicsPilot.Range0251_0300.N0281.distance_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0281.equal_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

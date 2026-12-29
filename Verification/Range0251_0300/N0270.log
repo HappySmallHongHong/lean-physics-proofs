@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0270.lean
+SHA256: 44c66be62fcc4f655c49d0dc222631c32695238db01f23862ad48cd1507a3e53
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0270.olean PhysicsPilot/Range0251_0300/N0270.lean
+'PhysicsPilot.Range0251_0300.N0270.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0270.exact_half_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0270.strict_positive_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

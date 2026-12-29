@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0266.lean
+SHA256: 4cd62dc92373f6b9abaca10f029e6e6c84900a953f52973a961bb5f447035d15
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0266.olean PhysicsPilot/Range0251_0300/N0266.lean
+'PhysicsPilot.Range0251_0300.N0266.projected_area_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0266.area_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0266.volume_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
