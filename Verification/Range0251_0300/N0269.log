@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0269.lean
+SHA256: 5b1c61af11d35b0a127975f906e10fcf39e7f20e378ee40ad75b28ee8d703130
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0269.olean PhysicsPilot/Range0251_0300/N0269.lean
+'PhysicsPilot.Range0251_0300.N0269.exponent_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0269.band_transitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

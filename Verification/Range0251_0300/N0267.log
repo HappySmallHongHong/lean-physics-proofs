@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0267.lean
+SHA256: 7eae1962e459d97e291eb4c240590e9aad33f589dc752647567f8999b58132bf
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0267.olean PhysicsPilot/Range0251_0300/N0267.lean
+'PhysicsPilot.Range0251_0300.N0267.unchanged_brightness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0267.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

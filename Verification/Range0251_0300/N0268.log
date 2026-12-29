@@ -1,0 +1,13 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0268.lean
+SHA256: c738313ff627bb81933d3aa83a6d9f19fe536517a4bee75c1cccc4e5162a8e66
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0268.olean PhysicsPilot/Range0251_0300/N0268.lean
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+'PhysicsPilot.Range0251_0300.N0268.heat_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0268.coefficient_performance' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0271.lean
+SHA256: f965909524929ed93f320e6bd7b59673500ded6b37a5a91ec2c3bc355ba745a7
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0271.olean PhysicsPilot/Range0251_0300/N0271.lean
+'PhysicsPilot.Range0251_0300.N0271.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0271.inverse_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
