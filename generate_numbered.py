@@ -5,7 +5,7 @@ import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SUBJECT = "物理"
+SUBJECT = "物理lean形式化建模"
 WIDTH = 50
 
 
