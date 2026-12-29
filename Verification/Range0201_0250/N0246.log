@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0246.lean
+SHA256: fbbad3e61bdfb1efa11298a67f0c2b675831847b256c8fd1123d8f76a0ad83f1
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0246.olean PhysicsPilot/Range0201_0250/N0246.lean
+'PhysicsPilot.Range0201_0250.N0246.unique_rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0246.exam' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

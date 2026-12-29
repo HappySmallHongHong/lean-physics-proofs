@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0258.lean
+SHA256: 243503ecf9875d748ac38c070edf5daa41b4af2e2f8df1172984e4a93c0d2b51
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0258.olean PhysicsPilot/Range0251_0300/N0258.lean
+'PhysicsPilot.Range0251_0300.N0258.second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0258.strict_decrease_in_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

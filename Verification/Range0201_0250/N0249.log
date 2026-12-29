@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0249.lean
+SHA256: 9f145ac122eb86304409ff264197e4b4caf53f87e04c2a247a953d008f1f7c45
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0249.olean PhysicsPilot/Range0201_0250/N0249.lean
+'PhysicsPilot.Range0201_0250.N0249.cycle_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0249.wrong_cycle_overestimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0260.lean
+SHA256: 38c7bd7c6f79d3bbae3cd1e1ca4ada02520cc5a5765f0758cb633c32ada4c49e
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0260.olean PhysicsPilot/Range0251_0300/N0260.lean
+'PhysicsPilot.Range0251_0300.N0260.strict_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0260.half_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
