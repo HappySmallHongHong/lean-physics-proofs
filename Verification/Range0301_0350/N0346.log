@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0346.lean
+SHA256: 2658477daaa72940b7219ac659bf0b549a7962f65c255dcf6e204fb2cde94853
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0346.olean PhysicsPilot/Range0301_0350/N0346.lean
+'PhysicsPilot.Range0301_0350.N0346.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0346.max_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0346.path_and_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

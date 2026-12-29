@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0345.lean
+SHA256: 91dc6b39d6d7b8bb7d07aaa7f05afa1fbbabc0d5cb2b17c42800d2e1ef518f04
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0345.olean PhysicsPilot/Range0301_0350/N0345.lean
+'PhysicsPilot.Range0301_0350.N0345.components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0345.orthogonality_magnitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0345.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

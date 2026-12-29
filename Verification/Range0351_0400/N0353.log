@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0353.lean
+SHA256: 1620ce0d72016f869d21b247982363c60f8a338e4dfbe9de20dd3f8249abfa4a
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0353.olean PhysicsPilot/Range0351_0400/N0353.lean
+'PhysicsPilot.Range0351_0400.N0353.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0353.slope_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0353.increasing_salinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

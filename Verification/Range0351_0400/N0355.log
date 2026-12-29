@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0355.lean
+SHA256: f9803d39608958a266d60e991cdef1e1e30e0254e53a0e5fa52b017bb4f7565c
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0355.olean PhysicsPilot/Range0351_0400/N0355.lean
+'PhysicsPilot.Range0351_0400.N0355.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0355.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0355.unique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

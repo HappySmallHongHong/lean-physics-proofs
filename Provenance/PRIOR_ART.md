@@ -36,3 +36,5 @@ Renumbering uses a private one-to-one mapping and exact inverse byte comparison 
 [Source fidelity and bounded public prior-art review for N0305–N0324](N0305_N0324.md) documents 20 further source-specific conditional models, refreshed corpus comparisons and conservative exclusions. Earlier 304 main and 14 correction sources and logs remain exact.
 
 [Source fidelity and bounded public-prior-art review for N0325–N0344](N0325_N0344.md) documents 20 conditional source-specific models, refreshed exact current corpus scans, and conservative exclusions including the overlapping Fox draft. Earlier 324 main and 14 correction source/log bytes remain exact.
+
+[Source fidelity and bounded public-prior-art review for N0345–N0364](N0345_N0364.md) documents 20 further conditional source-specific models, refreshed exact public corpora, and conservative exclusions including N0130 capacitor-bridge and existing Englib Hall–Petch. Earlier 344 main and 14 corrections retain exact source and active log bytes with fresh independent Linux replay of all named theorem reports.
