@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0014.lean
+SHA256: 9a9eea9aaa2eef4ef1a88334954d28fb7981b7ebdd93e1f4c43798f3846d82ce
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0014.olean PhysicsPilot/Range0001_0050/N0014.lean
+'PhysicsPilot.Range0001_0050.N0014.stationary_interface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0014.wavelength_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

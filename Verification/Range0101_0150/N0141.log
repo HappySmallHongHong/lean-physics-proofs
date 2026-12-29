@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0141.lean
+SHA256: b9fd1e0f273933abe23b3089a51f6cd019d62f691eb1705587b39d956d9f4fb0
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0141.olean PhysicsPilot/Range0101_0150/N0141.lean
+'PhysicsPilot.Range0101_0150.N0141.ratio_measurements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0141.sublinear_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

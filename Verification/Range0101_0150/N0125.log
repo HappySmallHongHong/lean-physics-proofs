@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0125.lean
+SHA256: bcfbcb3a55caa00387aaa74eedee80417228efc76e2a6ef442107b0623768c9f
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0125.olean PhysicsPilot/Range0101_0150/N0125.lean
+'PhysicsPilot.Range0101_0150.N0125.unique_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0125.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0219.lean
+SHA256: 6e8e11d12cb15aa979af87302e4bd7bd61cd37b3779a0b5f830407b928ec4a85
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0219.olean PhysicsPilot/Range0201_0250/N0219.lean
+'PhysicsPilot.Range0201_0250.N0219.reciprocal_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0219.lower_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,13 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0044.lean
+SHA256: fd64c28faef88b2c0b9c24f1d4375cf08457df1514e9bf5af4453e090393e469
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0044.olean PhysicsPilot/Range0001_0050/N0044.lean
+'PhysicsPilot.Range0001_0050.N0044.radius_from_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0044.radius_strict_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0044.resistance_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0044.effectiveness_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0044.effectiveness_liquid_fraction_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

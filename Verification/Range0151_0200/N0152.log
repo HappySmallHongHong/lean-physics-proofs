@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0151_0200/N0152.lean
+SHA256: f0281b3fe1c27c4ee11088541117bb445244fda8f4932c027e53800214e2bfd4
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0151_0200/N0152.olean PhysicsPilot/Range0151_0200/N0152.lean
+'PhysicsPilot.Range0151_0200.N0152.period_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0151_0200.N0152.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

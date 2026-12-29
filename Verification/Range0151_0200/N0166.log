@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0151_0200/N0166.lean
+SHA256: be402bce855e4a0ecfe928c7aba92ad5baf76d5c13cc7c079902b4c7ef6ee00a
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0151_0200/N0166.olean PhysicsPilot/Range0151_0200/N0166.lean
+'PhysicsPilot.Range0151_0200.N0166.possible' depends on axioms: [propext]
+'PhysicsPilot.Range0151_0200.N0166.both_possible' does not depend on any axioms
+EXIT=0

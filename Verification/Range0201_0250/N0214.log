@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0214.lean
+SHA256: e4454789128c84c96f8b000ba601aeaf01f7e47495098e8c4eb93bac90eb3863
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0214.olean PhysicsPilot/Range0201_0250/N0214.lean
+'PhysicsPilot.Range0201_0250.N0214.charge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0121.lean
+SHA256: c5ffe8f5663e38006db7c6a80dd236d77eadd1432d1c901abae6b40dbaed0b51
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0121.olean PhysicsPilot/Range0101_0150/N0121.lean
+'PhysicsPilot.Range0101_0150.N0121.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0121.unique_infiltration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0121.time_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

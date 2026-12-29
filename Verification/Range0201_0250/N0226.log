@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0226.lean
+SHA256: 66f120486adc972bbf70d5b3ce031271e7318cc7aab182c793bb5917980e8348
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0226.olean PhysicsPilot/Range0201_0250/N0226.lean
+'PhysicsPilot.Range0201_0250.N0226.half_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

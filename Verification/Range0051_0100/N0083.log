@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0083.lean
+SHA256: bcdd5309a42e128ca15a6dd5b53cc77f37b1111e7de5ac7109c6233cc93e037d
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0083.olean PhysicsPilot/Range0051_0100/N0083.lean
+'PhysicsPilot.Range0051_0100.N0083.product_identifiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0083.distinct_indistinguishable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

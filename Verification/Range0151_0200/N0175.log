@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0151_0200/N0175.lean
+SHA256: d6a7cff14498260dce0bd9b1d0898c19014073a9bd885d76e54bc929cce6f3fe
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0151_0200/N0175.olean PhysicsPilot/Range0151_0200/N0175.lean
+'PhysicsPilot.Range0151_0200.N0175.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0151_0200.N0175.same_neck_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

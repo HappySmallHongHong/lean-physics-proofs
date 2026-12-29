@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0018.lean
+SHA256: a8eecab66ab31a676f94ef2d563782b8ee0a3eb31eefe7e1d788e67fbfbe7211
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0018.olean PhysicsPilot/Range0001_0050/N0018.lean
+'PhysicsPilot.Range0001_0050.N0018.detIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0018.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

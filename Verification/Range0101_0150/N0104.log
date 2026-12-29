@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0104.lean
+SHA256: 6694ecd705ded25bcdfa5a7015a6f9b974e9161a6629da300b5d4eafc337e301
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0104.olean PhysicsPilot/Range0101_0150/N0104.lean
+'PhysicsPilot.Range0101_0150.N0104.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0104.strict_suction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0104.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

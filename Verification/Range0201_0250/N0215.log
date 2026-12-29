@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0215.lean
+SHA256: bc20d068af642a1e561e87eebb1ea5d2b07646165a80c6edb62658a23e5ece15
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0215.olean PhysicsPilot/Range0201_0250/N0215.lean
+'PhysicsPilot.Range0201_0250.N0215.two_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

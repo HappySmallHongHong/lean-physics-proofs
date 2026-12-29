@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0012.lean
+SHA256: cd01b7bb05df24661b30c4b05da765c02da186ae085c9b76069f945faff2dc26
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0012.olean PhysicsPilot/Range0001_0050/N0012.lean
+'PhysicsPilot.Range0001_0050.N0012.virtual_upright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0012.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

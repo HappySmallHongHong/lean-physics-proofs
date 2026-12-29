@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0101_0150/N0103.lean
+SHA256: 8d56394cefe72ce54bf6eeba7b2dd047048c0e4ff0296e0cfde93aaa6e9b72ab
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0101_0150/N0103.olean PhysicsPilot/Range0101_0150/N0103.lean
+'PhysicsPilot.Range0101_0150.N0103.effective_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0103.same_prefactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0101_0150.N0103.differing_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

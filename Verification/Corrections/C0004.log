@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Corrections/C0004.lean
+SHA256: 6e3afcf9eba0d749c7fe804a4ff2ef20208ff9a0627931121c9e7acc0ae2383f
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Corrections/C0004.olean PhysicsPilot/Corrections/C0004.lean
+'PhysicsPilot.Corrections.C0004.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

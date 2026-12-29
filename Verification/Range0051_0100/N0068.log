@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0068.lean
+SHA256: 71c30bb526dbf31786f06ef86c51e19575520c85e02fd08cdfefd5352d3113fe
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0068.olean PhysicsPilot/Range0051_0100/N0068.lean
+'PhysicsPilot.Range0051_0100.N0068.period_at_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0068.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

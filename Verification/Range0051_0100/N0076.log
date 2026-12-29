@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0076.lean
+SHA256: 95561341b1312d4ab590a503805080d45ca262ae116bdb4fd782114c8df2b952
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0076.olean PhysicsPilot/Range0051_0100/N0076.lean
+'PhysicsPilot.Range0051_0100.N0076.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0076.strict_moisture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0076.zero_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

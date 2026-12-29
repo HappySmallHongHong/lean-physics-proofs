@@ -1,0 +1,13 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0027.lean
+SHA256: 9c7cb229a687749c1cb7e6b824b21edd5f9816f8b2726bcc6d70a75b7982e6d1
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0027.olean PhysicsPilot/Range0001_0050/N0027.lean
+'PhysicsPilot.Range0001_0050.N0027.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.midpoint_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.sparrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.g_hasDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.g_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.g_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0027.pair_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

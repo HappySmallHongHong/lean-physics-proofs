@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0006.lean
+SHA256: cc4ea02b8256a5fe537c80c03ca2099d6725920373e6224d08e6aa733faff208
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0006.olean PhysicsPilot/Range0001_0050/N0006.lean
+'PhysicsPilot.Range0001_0050.N0006.squared_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0006.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

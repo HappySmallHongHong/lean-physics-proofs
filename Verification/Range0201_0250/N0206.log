@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0206.lean
+SHA256: d7157280fd829d6e7ef6de33a70dfed805b403f05f4846ce20257c4d1dd34c4f
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0206.olean PhysicsPilot/Range0201_0250/N0206.lean
+'PhysicsPilot.Range0201_0250.N0206.helium_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

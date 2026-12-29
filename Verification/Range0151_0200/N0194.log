@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0151_0200/N0194.lean
+SHA256: 9d3f5274752492e4dfafe29911430ea30b1e713e2fa3e1146d67c4976ee1a830
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0151_0200/N0194.olean PhysicsPilot/Range0151_0200/N0194.lean
+'PhysicsPilot.Range0151_0200.N0194.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0151_0200.N0194.finite_tilt_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

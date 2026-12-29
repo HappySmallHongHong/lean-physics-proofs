@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0023.lean
+SHA256: 7e776fd43d35b41dc7981f0b5a268642f06c8bef25e28dcd96a1046ebfbfa090
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0023.olean PhysicsPilot/Range0001_0050/N0023.lean
+'PhysicsPilot.Range0001_0050.N0023.temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0023.weightedMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0023.lostWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

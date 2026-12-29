@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0244.lean
+SHA256: d26daf6f6d7df94be9ed9915f5b198c650ecdc58539a4f3d00dfc5e9731e72fc
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0244.olean PhysicsPilot/Range0201_0250/N0244.lean
+'PhysicsPilot.Range0201_0250.N0244.log_ratio_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

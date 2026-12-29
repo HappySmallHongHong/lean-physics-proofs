@@ -1,0 +1,11 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0015.lean
+SHA256: b6814c73f391589589253e71c2bf59ea8c3b3e5bbcdded527b68201c95d98d43
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0015.olean PhysicsPilot/Range0001_0050/N0015.lean
+'PhysicsPilot.Range0001_0050.N0015.diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0015.generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0015.dualCumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0015.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0015.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

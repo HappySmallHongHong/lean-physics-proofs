@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0205.lean
+SHA256: 3a07017c2c7d91e578b91c93877cbb3ed1ba0ea4081beaa8fc94fe3c22d5b43f
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0205.olean PhysicsPilot/Range0201_0250/N0205.lean
+'PhysicsPilot.Range0201_0250.N0205.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0205.falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0205.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0205.source_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

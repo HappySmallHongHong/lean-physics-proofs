@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0231.lean
+SHA256: 8b08983b330c99337c5f26336b4b9c9f4c224156d6afb7afb673f0d22be5974a
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0231.olean PhysicsPilot/Range0201_0250/N0231.lean
+'PhysicsPilot.Range0201_0250.N0231.zero_potential_nonzero_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsPilot.Range0201_0250.N0231.transverse_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

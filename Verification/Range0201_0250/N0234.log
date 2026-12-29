@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0201_0250/N0234.lean
+SHA256: f1d69c0201479af36bcf0ca244bbe8ef0ee83f730274c542059a43a2b954a745
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0201_0250/N0234.olean PhysicsPilot/Range0201_0250/N0234.lean
+'PhysicsPilot.Range0201_0250.N0234.rounding_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0201_0250.N0234.density_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

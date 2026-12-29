@@ -1,0 +1,12 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0001_0050/N0024.lean
+SHA256: f93a08de1eebe72ef3c69e9a23542116e4bedabe6dc7484e4d259f05da4f7617
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0001_0050/N0024.olean PhysicsPilot/Range0001_0050/N0024.lean
+'PhysicsPilot.Range0001_0050.N0024.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0024.evenPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0024.springIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0024.energyReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0024.uniqueEffectiveMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0001_0050.N0024.frequencyLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

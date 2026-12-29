@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0078.lean
+SHA256: 85ba9f84a60ffca776dfc29fde28bce872196711a9c0f562d801b5a5febe5d69
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0078.olean PhysicsPilot/Range0051_0100/N0078.lean
+'PhysicsPilot.Range0051_0100.N0078.view_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0078.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0078.tilt_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0078.constant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0051_0100/N0100.lean
+SHA256: d270c9f56e2c82c4dd27e649ebbbac74cdfe91b1b1e1def80114a8cd72b07bce
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0051_0100/N0100.olean PhysicsPilot/Range0051_0100/N0100.lean
+'PhysicsPilot.Range0051_0100.N0100.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0100.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0051_0100.N0100.unique_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Corrections/C0003.lean
+SHA256: e0afe3880fdb66aa9ae5ac0590a812df723f97cb4689c689b910b1afd0cb443e
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Corrections/C0003.olean PhysicsPilot/Corrections/C0003.lean
+'PhysicsPilot.Corrections.C0003.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
