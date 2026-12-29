@@ -1,6 +1,6 @@
 Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
 Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
 Source: PhysicsPilot.lean
-SHA256: e0ea9019aedfea338531b10143b037f7846e29f5194ba8d48962091507e9758b
+SHA256: b14b887c51d605adfa5d17cb77306aed7962905a8d17e460472df8742b4ee9ae
 Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot.olean PhysicsPilot.lean
 EXIT=0

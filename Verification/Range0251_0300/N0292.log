@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0292.lean
+SHA256: bdf74723c855ea782c449b8186878b8d30f41a6a3e95b5d65c58d9ca3eee973c
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0292.olean PhysicsPilot/Range0251_0300/N0292.lean
+'PhysicsPilot.Range0251_0300.N0292.high_at_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0292.low_at_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0292.low_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0292.high_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

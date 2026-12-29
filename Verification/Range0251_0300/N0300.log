@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0300.lean
+SHA256: d566d69a466aa6e8b693bf7fe822debf28734e4021fdfad8a36a5d18eb5fc840
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0300.olean PhysicsPilot/Range0251_0300/N0300.lean
+'PhysicsPilot.Range0251_0300.N0300.positivity_and_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0300.coefficient_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

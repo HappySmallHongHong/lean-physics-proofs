@@ -1,0 +1,7 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0298.lean
+SHA256: 8b6cd94b00c4e7d2f2ffed8a35556d6e8fa941442f20e80d3a3403dda21e6dd4
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0298.olean PhysicsPilot/Range0251_0300/N0298.lean
+'PhysicsPilot.Range0251_0300.N0298.unique_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

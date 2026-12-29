@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0251_0300/N0294.lean
+SHA256: 781359ac9618ed3cb96a1c82c0a42538339a0c26b1b49bfbbc7cfb7a13316e98
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0251_0300/N0294.olean PhysicsPilot/Range0251_0300/N0294.lean
+'PhysicsPilot.Range0251_0300.N0294.smooth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0294.coefficient_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0251_0300.N0294.direct_alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

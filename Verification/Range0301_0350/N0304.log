@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0304.lean
+SHA256: 3d5d1b200b3777675b4acd5a84dfafda6d32a239ebf707261fbf94662519671c
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0304.olean PhysicsPilot/Range0301_0350/N0304.lean
+'PhysicsPilot.Range0301_0350.N0304.rotation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0304.exact_square_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0304.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0304.source_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
