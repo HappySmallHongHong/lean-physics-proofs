@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0317.lean
+SHA256: aa45f18fd2ebea96d0ef611ecd57d5d606ff018056b21a7120443d623fe8428c
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0317.olean PhysicsPilot/Range0301_0350/N0317.lean
+'PhysicsPilot.Range0301_0350.N0317.denominator_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0317.viscous_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0317.inertial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

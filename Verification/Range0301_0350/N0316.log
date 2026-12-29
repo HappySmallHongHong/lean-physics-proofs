@@ -1,0 +1,8 @@
+Compiler: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0301_0350/N0316.lean
+SHA256: 91d6cf92a4f7d726551c810d8bdb4b0e0cf0f192f86a3ccd26918603a7cba1af
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0301_0350/N0316.olean PhysicsPilot/Range0301_0350/N0316.lean
+'PhysicsPilot.Range0301_0350.N0316.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0301_0350.N0316.increasing_wavenumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
