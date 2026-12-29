@@ -47,3 +47,5 @@ Batch10: distinguish a source-specific combined nonlinear deduction from already
 Batch11: every named theorem/helper gets direct kernel axiom output; retain nondegenerate arithmetic witnesses and explicitly distinguish domain-limited physical interpretation from algebraic extension, exact symbolics from approximate numbers, and necessary relations from existence. Conservative prior-art overlaps excluded before final.
 
 Batch12: keep a durable locked stage before costly aggregate verification, exact primary page/equation anchors and any arithmetic-versus-reciprocal symmetry caveat. Separate signed-component ambiguity from multiple-choice magnitude validity; 20 main versus one separate correction. Actual whole-build result and hosted status are distinct.
+
+Batch13: preserve reviewed exact sources and full source-lock checksums, conservative exclusions of direct public overlap, explicit model fields and assumptions, source-local ambiguities distinguished from errors; compare independent strict replays and actual aggregate build before publication.

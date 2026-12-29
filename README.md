@@ -1,6 +1,6 @@
 # Lean Physics Proofs
 
-[**物理编号目录 / Numbered index**](编号目录.md) · [下载编号文件夹](编号文件夹.zip) · 1-50 · 51-100 · …
+[**物理lean形式化建模 · 编号目录 / Numbered index**](编号目录.md) · [下载编号文件夹](编号文件夹.zip) · 1-50 · 51-100 · …
 
 **A student-led AI-assisted learning experiment / 学生发起的 AI 辅助物理形式化学习尝试**
 
@@ -82,6 +82,10 @@ This project encodes source-specific physics exercises in Lean 4 and checks the 
 
 [20 source-specific conditional deductions and one separate local sign-ambiguity companion](Batch12/README.md), 10 AAPT 2015 and 10 journal sources. Cumulative 224 main models, 14 separate corrections (238 Lean source files), strict standalone checks, independent review, and actual full local aggregate build passed.
 
+## Batch 13 / 第十三批
+
+[20 source-specific conditional deductions](Batch13/README.md), 10 historical AAPT 2014 models and 10 journal model consequences, no additional standalone correction. Cumulative 244 main models and 14 separate corrections (258 Lean source files). Root strict standalone replay, independent review, actual warning-as-error full local cumulative build and exact Batch13 strict replay all passed. Hosted status is recorded separately.
+
 ## Verification / 复验
 
 Lean 4.19.0 (compiler commit 6caaee842e94) and Mathlib pinned at c44e0c8ee63ca166450922a373c7409c5d26b00b. All individual files were compiled with warnings treated as errors. The full project was successfully built locally; only standard Lean logical axioms appear in the actual audits. No `sorry`, `admit`, added global axiom or `native_decide`.
@@ -92,7 +96,7 @@ lake build
 bash check.sh
 ```
 
-- [Actual verification logs and file checksums](VERIFICATION.txt) · [Batch 02](Batch02/VERIFICATION.txt) · [Batch 03](Batch03/VERIFICATION.txt) · [Batch 04](Batch04/VERIFICATION.txt) · [Batch 05](Batch05/VERIFICATION.txt) · [Batch 06](Batch06/VERIFICATION.txt) · [Batch 07](Batch07/VERIFICATION.txt) · [Batch 08](Batch08/VERIFICATION.txt) · [Batch 09](Batch09/VERIFICATION.txt) · [Batch 10](Batch10/VERIFICATION.txt) · [Batch 11](Batch11/VERIFICATION.txt) · [Batch 12](Batch12/VERIFICATION.txt)
+- [Actual verification logs and file checksums](VERIFICATION.txt) · [Batch 02](Batch02/VERIFICATION.txt) · [Batch 03](Batch03/VERIFICATION.txt) · [Batch 04](Batch04/VERIFICATION.txt) · [Batch 05](Batch05/VERIFICATION.txt) · [Batch 06](Batch06/VERIFICATION.txt) · [Batch 07](Batch07/VERIFICATION.txt) · [Batch 08](Batch08/VERIFICATION.txt) · [Batch 09](Batch09/VERIFICATION.txt) · [Batch 10](Batch10/VERIFICATION.txt) · [Batch 11](Batch11/VERIFICATION.txt) · [Batch 12](Batch12/VERIFICATION.txt) · [Batch 13](Batch13/VERIFICATION.txt)
 - [Bounded prior-art screening](PRIOR_ART.md)
 - [Machine-readable screening counts](PRIOR_SCREEN.txt)
 - [Independent lightweight review](LIGHT_REVIEW.md)
