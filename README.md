@@ -1,5 +1,7 @@
 # Lean Physics Proofs
 
+[**物理编号目录 / Numbered index**](编号目录.md) · [下载编号文件夹](编号文件夹.zip) · 1-50 · 51-100 · …
+
 **A student-led AI-assisted learning experiment / 学生发起的 AI 辅助物理形式化学习尝试**
 
 This project encodes source-specific physics exercises in Lean 4 and checks the mathematical deductions **conditional on an explicit idealized physical model**. It does not prove empirical physics laws from pure logic, experimentally validate the models, or claim a global first formalization. Sources are attributed; only independently authored formal statements and proofs are included, not source exam scans or solutions.
