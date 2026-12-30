@@ -1,0 +1,10 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0387.lean
+SHA256: 4ce5582637cc9e77b3149d989468f0e234d683aa0351559d4ac1df8e414ba4b2
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0387.olean PhysicsPilot/Range0351_0400/N0387.lean
+'PhysicsPilot.Range0351_0400.N0387.determinant_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0387.cone_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0387.white_mapping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0387.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

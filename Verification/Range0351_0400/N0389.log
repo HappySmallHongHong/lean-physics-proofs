@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0389.lean
+SHA256: 1bed5686ebdbf9d2f8cc38da4ac97567ee345541407878beebfffb27a4bf63c8
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0389.olean PhysicsPilot/Range0351_0400/N0389.lean
+'PhysicsPilot.Range0351_0400.N0389.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0389.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0389.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

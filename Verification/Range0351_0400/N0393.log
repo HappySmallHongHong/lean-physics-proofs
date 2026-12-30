@@ -1,0 +1,13 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0393.lean
+SHA256: 09ef37457e4c94657f8d853259314de94c195f452695f01431d31d1e6c94bab2
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0393.olean PhysicsPilot/Range0351_0400/N0393.lean
+'PhysicsPilot.Range0351_0400.N0393.positive_short_derivative_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhysicsPilot.Range0351_0400.N0393.derivative_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0393.short_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0393.long_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0393.rounded_join_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
