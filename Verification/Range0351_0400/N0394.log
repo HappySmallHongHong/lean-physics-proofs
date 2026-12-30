@@ -1,0 +1,9 @@
+Compiler: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source: PhysicsPilot/Range0351_0400/N0394.lean
+SHA256: 4ad00d8f0640d9ec9ea9f4a3e0fb1458df11b56033f2728591508a8fdcd74a9d
+Command: lean -DwarningAsError=true -o <isolated-build>/PhysicsPilot/Range0351_0400/N0394.olean PhysicsPilot/Range0351_0400/N0394.lean
+'PhysicsPilot.Range0351_0400.N0394.rounded_joins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0394.bernstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsPilot.Range0351_0400.N0394.mid_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
